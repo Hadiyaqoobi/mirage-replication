@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude Code",
+    "primary_language_or_framework": "Rust"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The speaker describes a situation where they and a colleague tried to remove Hadoop dependencies from Parquet Java, and at a certain point, they had to throw everything out and go back to the whiteboard to figure out how it was actually going to fit together, implying a loss of trust in the AI's ability to manage the complexity and dependencies.",
+      "developer_frustration_quote": "At a certain point, we threw everything out and we actually went back to the whiteboard. We had to actually, once we had learned where all the footguns were, we went back to, okay, how is this actually going to fit together?"
+    }
+  },
+  "_source": {
+    "youtube_id": "rmvDxxNubIg",
+    "title": "No Vibes Allowed: Solving Hard Problems in Complex Codebases – Dex Horthy, HumanLayer",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 6036,
+    "output_tokens": 350,
+    "total_tokens": 6386
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "AMP",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI did not update the icon on the settings page, and the speaker nudged it to investigate why, implying a need for human intervention to guide the AI to the correct solution.",
+      "developer_frustration_quote": "Notice here on this page that this icon didn't update though and so this is actually not surprising to me because this change as many changes in production co-bases are often more nuance than it seems at the surface."
+    }
+  },
+  "_source": {
+    "youtube_id": "F_RyElT_gJk",
+    "title": "The emerging skillset of wielding coding agents — Beyang Liu, Sourcegraph / Amp",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 8034,
+    "output_tokens": 310,
+    "total_tokens": 8344
+  }
+}

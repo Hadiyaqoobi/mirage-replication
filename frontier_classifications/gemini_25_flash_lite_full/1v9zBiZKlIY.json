@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI's interruption of the user was perceived as annoying and detrimental to the user experience, leading to a loss of trust and engagement.",
+      "developer_frustration_quote": "But when you're talking when a patient is talking to a voice AI dental assistant and it interrupts the patient, the patient hangs up and the dentist stops paying the voice AI developer."
+    }
+  },
+  "_source": {
+    "youtube_id": "1v9zBiZKlIY",
+    "title": "Why ChatGPT Keeps Interrupting You — Dr. Tom Shapland, LiveKit",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 5909,
+    "output_tokens": 293,
+    "total_tokens": 6202
+  }
+}

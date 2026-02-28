@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI's inability to generalize across different tools and frameworks led to frustration.",
+      "developer_frustration_quote": "It's like pass JSON blobs back and forth until somebody gives you money"
+    }
+  },
+  "_source": {
+    "youtube_id": "zl4EdALzktU",
+    "title": "AI Engineering 201: The Rest of the Owl",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

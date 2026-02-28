@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annotation Tool &mdash; Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="login-body">
+    <div class="login-container">
+        <div class="login-card">
+            <h1>Human Annotation Tool</h1>
+            <p class="subtitle">AI Failure Mode Classification Study</p>
+            <p class="description">Select your coder identity and annotation mode.</p>
+
+            <form action="/set_coder" method="POST" id="login-form">
+                <div class="coder-buttons">
+                    <label class="coder-btn coder1-btn">
+                        <input type="radio" name="coder" value="coder1" required style="display:none">
+                        <span class="coder-icon">1</span>
+                        <span class="coder-label">Coder 1</span>
+                    </label>
+                    <label class="coder-btn coder2-btn">
+                        <input type="radio" name="coder" value="coder2" style="display:none">
+                        <span class="coder-icon">2</span>
+                        <span class="coder-label">Coder 2</span>
+                    </label>
+                </div>
+
+                <div class="mode-selector">
+                    <span class="mode-selector-label">Mode:</span>
+                    <label class="mode-option">
+                        <input type="radio" name="blind" value="0" checked>
+                        <span>Standard <small>(with AI pre-fills)</small></span>
+                    </label>
+                    <label class="mode-option">
+                        <input type="radio" name="blind" value="1">
+                        <span>Blind <small>(no AI assistance &mdash; 30 passages)</small></span>
+                    </label>
+                </div>
+
+                <button type="submit" class="start-btn">Start Annotating &rarr;</button>
+            </form>
+
+            <p class="login-note">Standard: 75 passages with AI pre-fills &middot; Blind: 30-passage re-annotation
+                subset</p>
+        </div>
+    </div>
+
+    <script>
+        // Highlight selected coder
+        document.querySelectorAll('.coder-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.coder-btn').forEach(b => b.classList.remove('selected'));
+                btn.classList.add('selected');
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude Code, Cursor",
+    "primary_language_or_framework": "TypeScript"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Filesystem/Codebase",
+      "description": "While attempting to make desired changes, the AI agent deleted unrelated files from the codebase."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI agent generated code that deleted unrelated files and produced an excessively large (4300 lines) GitHub action that the human did not trust to ship, leading to the human abandoning the AI's output as an experiment.",
+      "developer_frustration_quote": "for several hours of that, I was just, like, it made the changes I wanted and then deleted the rest of the files."
+    }
+  },
+  "_source": {
+    "youtube_id": "FWlRHPZWyHE",
+    "title": "[Workshop] AI Pipelines and Agents in Pure TypeScript with Mastra.ai — Nick Nisi, Zack Proser",
+    "model": "gemini-2.5-flash",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 18064,
+    "output_tokens": 329,
+    "total_tokens": 20789
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "The AI had a tendency to go down rabbit holes, asking follow-up questions and being overly encouraging, resulting in a reluctance to move on to the next question. Forcing it to move on would eliminate its ability to improvise.",
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "LLM behavior/prompt tuning",
+      "description": "Updating the 'drift detector' to handle one interview setting potentially made the system worse at a previously working scenario."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "pzmbleiOfCM",
+    "title": "Voice Agents: the good, the bad, and the ugly",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4883,
+    "output_tokens": 303,
+    "total_tokens": 5186
+  }
+}

@@ -1,0 +1,11 @@
+domain,llm_model,agree_pos,dict_only,llm_only,agree_neg,agreement_pct,kappa
+environment_issues,3B,71,243,62,206,0.476,-0.0050
+environment_issues,8B,13,301,15,253,0.457,-0.0135
+context_loss,3B,61,429,14,78,0.239,-0.0098
+context_loss,8B,27,463,5,87,0.196,0.0002
+repetitive_failure,3B,29,185,56,312,0.586,-0.0191
+repetitive_failure,8B,1,213,0,368,0.634,0.0059
+silent_breakage,3B,41,77,152,312,0.607,0.0161
+silent_breakage,8B,21,97,85,379,0.687,-0.0054
+trust_loss,3B,78,84,247,173,0.431,-0.0814
+trust_loss,8B,107,55,296,124,0.397,-0.0304

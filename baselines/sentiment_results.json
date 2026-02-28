@@ -1,0 +1,5548 @@
+[
+  {
+    "youtube_id": "-OXiljTJxQU",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.16,
+    "sentiment_neg": 0.017,
+    "frustration_density": 1.4806,
+    "top_tools_sentiment": {
+      "continue": 0.3384
+    }
+  },
+  {
+    "youtube_id": "-T6uZYYzkWw",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.135,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.5079,
+    "top_tools_sentiment": {
+      "cursor": 0.296
+    }
+  },
+  {
+    "youtube_id": "-cKUW6n8hBU",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.157,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.7826,
+    "top_tools_sentiment": {
+      "claude": 0.7717
+    }
+  },
+  {
+    "youtube_id": "-hYqt8M9u_M",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.158,
+    "sentiment_neg": 0.02,
+    "frustration_density": 1.9225,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "-mRi-B3t6fA",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.156,
+    "sentiment_neg": 0.031,
+    "frustration_density": 0.7329,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "-rsTkYgnNzM",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.114,
+    "sentiment_neg": 0.019,
+    "frustration_density": 1.0933,
+    "top_tools_sentiment": {
+      "continue": 0.657
+    }
+  },
+  {
+    "youtube_id": "-tgQa8Fzf80",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.8961,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "-zzP0EUsZz4",
+    "sentiment_compound": 0.9952,
+    "sentiment_pos": 0.095,
+    "sentiment_neg": 0.009,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "08mH36_NVos",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.149,
+    "sentiment_neg": 0.013,
+    "frustration_density": 0.2912,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "0F8mnGPUycY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.165,
+    "sentiment_neg": 0.037,
+    "frustration_density": 1.4518,
+    "top_tools_sentiment": {
+      "cursor": 0.9065
+    }
+  },
+  {
+    "youtube_id": "0ML7ZLMdcl4",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.111,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.5977,
+    "top_tools_sentiment": {
+      "continue": 0.7506
+    }
+  },
+  {
+    "youtube_id": "0MqYA52iWQU",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.174,
+    "sentiment_neg": 0.046,
+    "frustration_density": 2.3148,
+    "top_tools_sentiment": {
+      "cursor": 0.7003
+    }
+  },
+  {
+    "youtube_id": "0NHCyq8bBcM",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.7812,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "0ZPAvzhpGjw",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.5318,
+    "top_tools_sentiment": {
+      "devin": 0.8642,
+      "bolt": 0.0516
+    }
+  },
+  {
+    "youtube_id": "0oTlgBfzNJ0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.154,
+    "sentiment_neg": 0.03,
+    "frustration_density": 1.2733,
+    "top_tools_sentiment": {
+      "cody": 0.6998
+    }
+  },
+  {
+    "youtube_id": "0tVu-V3_fFw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.175,
+    "sentiment_neg": 0.046,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.9174
+    }
+  },
+  {
+    "youtube_id": "0uj9lMI-sIo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.104,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.495,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "0vBKv9yAQi4",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.112,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.3018,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "12v5S1n1eOY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.161,
+    "sentiment_neg": 0.032,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.8895
+    }
+  },
+  {
+    "youtube_id": "1B9i7FBsRVQ",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.111,
+    "sentiment_neg": 0.006,
+    "frustration_density": 0.7573,
+    "top_tools_sentiment": {
+      "claude": 0.4321
+    }
+  },
+  {
+    "youtube_id": "1C2TdPkj6aQ",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.192,
+    "sentiment_neg": 0.023,
+    "frustration_density": 1.3145,
+    "top_tools_sentiment": {
+      "cursor": 0.7086,
+      "claude": 0.9253,
+      "continue": 0.7506
+    }
+  },
+  {
+    "youtube_id": "1C3sZbaxOmw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.148,
+    "sentiment_neg": 0.016,
+    "frustration_density": 1.3369,
+    "top_tools_sentiment": {
+      "continue": -0.1779
+    }
+  },
+  {
+    "youtube_id": "1MVh05GDydE",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.118,
+    "sentiment_neg": 0.035,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cursor": 0.4118,
+      "codex": 0.502,
+      "lovable": 0.7799,
+      "continue": 0.395
+    }
+  },
+  {
+    "youtube_id": "1XvN5EBDnDw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.136,
+    "sentiment_neg": 0.017,
+    "frustration_density": 0.8881,
+    "top_tools_sentiment": {
+      "cursor": 0.4088,
+      "copilot": 0.4517,
+      "github copilot": 0.4517,
+      "continue": 0.9001
+    }
+  },
+  {
+    "youtube_id": "1__V4KTv_Gw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.16,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.8224,
+    "top_tools_sentiment": {
+      "continue": 0.5956
+    }
+  },
+  {
+    "youtube_id": "1cQlnfwmIdU",
+    "sentiment_compound": 0.9974,
+    "sentiment_pos": 0.108,
+    "sentiment_neg": 0.019,
+    "frustration_density": 1.1574,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "1izYWsokr9s",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.105,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.9657,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "1nOTQsfe1RU",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.038,
+    "frustration_density": 0.6581,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "1oySeF37SZc",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.116,
+    "sentiment_neg": 0.021,
+    "frustration_density": 2.8662,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "1t-9-s1brcg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.017,
+    "frustration_density": 0.4694,
+    "top_tools_sentiment": {
+      "continue": 0.6872
+    }
+  },
+  {
+    "youtube_id": "1v9zBiZKlIY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.045,
+    "frustration_density": 1.7723,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "2CXn-CByNoo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.122,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "2DyHW23L6Cs",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.112,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.5363,
+    "top_tools_sentiment": {
+      "bolt": 0.5659,
+      "continue": 0.7003
+    }
+  },
+  {
+    "youtube_id": "2Ey275TX4ZU",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.078,
+    "sentiment_neg": 0.006,
+    "frustration_density": 1.1834,
+    "top_tools_sentiment": {
+      "copilot": 0.6848,
+      "continue": 0.7391
+    }
+  },
+  {
+    "youtube_id": "2HNSG990Ew8",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.185,
+    "sentiment_neg": 0.018,
+    "frustration_density": 1.112,
+    "top_tools_sentiment": {
+      "cursor": 0.6985,
+      "claude": 0.9036,
+      "bolt": 0.9631,
+      "continue": 0.6956
+    }
+  },
+  {
+    "youtube_id": "2Jom-4Brg6Q",
+    "sentiment_compound": 0.9992,
+    "sentiment_pos": 0.111,
+    "sentiment_neg": 0.034,
+    "frustration_density": 1.2107,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "2Wtq2GvUicw",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.11,
+    "sentiment_neg": 0.02,
+    "frustration_density": 1.0081,
+    "top_tools_sentiment": {
+      "claude": 0.7553
+    }
+  },
+  {
+    "youtube_id": "2cEGQEllBGc",
+    "sentiment_compound": 0.9985,
+    "sentiment_pos": 0.145,
+    "sentiment_neg": 0.038,
+    "frustration_density": 1.1561,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "2goSS66XRBk",
+    "sentiment_compound": 0.9993,
+    "sentiment_pos": 0.094,
+    "sentiment_neg": 0.019,
+    "frustration_density": 1.0565,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "2p2ErKRELHM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.031,
+    "frustration_density": 0.3007,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "2vlCqD6igVA",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.115,
+    "sentiment_neg": 0.047,
+    "frustration_density": 1.3242,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "3E7VAZaTG9M",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.129,
+    "sentiment_neg": 0.026,
+    "frustration_density": 2.5299,
+    "top_tools_sentiment": {
+      "continue": 0.5023
+    }
+  },
+  {
+    "youtube_id": "3MZS5gNElZM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.158,
+    "sentiment_neg": 0.04,
+    "frustration_density": 2.3059,
+    "top_tools_sentiment": {
+      "cursor": 0.3849,
+      "claude": -0.0863,
+      "windsurf": 0.804,
+      "bolt": 0.9558,
+      "lovable": 0.9558
+    }
+  },
+  {
+    "youtube_id": "3WV1vT0B0cg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.139,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.3656,
+    "top_tools_sentiment": {
+      "continue": 0.6726
+    }
+  },
+  {
+    "youtube_id": "3XmFPwjG8pg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.132,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.534,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "3YGRcgZJ3yc",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.043,
+    "frustration_density": 0.7547,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "3YRrBFeQ1aw",
+    "sentiment_compound": 0.996,
+    "sentiment_pos": 0.136,
+    "sentiment_neg": 0.062,
+    "frustration_density": 1.1962,
+    "top_tools_sentiment": {
+      "bolt": 0.6532
+    }
+  },
+  {
+    "youtube_id": "3j1dHivahFQ",
+    "sentiment_compound": 0.9837,
+    "sentiment_pos": 0.066,
+    "sentiment_neg": 0.059,
+    "frustration_density": 0.2591,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "3jwClx0Ft2E",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.14,
+    "sentiment_neg": 0.041,
+    "frustration_density": 1.0115,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "42q8OmAF_Gw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.152,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.8683,
+    "top_tools_sentiment": {
+      "continue": 0.9325
+    }
+  },
+  {
+    "youtube_id": "4J8-D0sgU9A",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.131,
+    "sentiment_neg": 0.034,
+    "frustration_density": 0.8365,
+    "top_tools_sentiment": {
+      "continue": 0.8035
+    }
+  },
+  {
+    "youtube_id": "4Xe_iMYxBQc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.042,
+    "frustration_density": 1.0886,
+    "top_tools_sentiment": {
+      "continue": 0.9648
+    }
+  },
+  {
+    "youtube_id": "4mRekpZpBZs",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.092,
+    "sentiment_neg": 0.034,
+    "frustration_density": 0.3593,
+    "top_tools_sentiment": {
+      "continue": 0.9247
+    }
+  },
+  {
+    "youtube_id": "5N33E9tC400",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.9128,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "5_QWh4LGoxg",
+    "sentiment_compound": -0.9992,
+    "sentiment_pos": 0.112,
+    "sentiment_neg": 0.127,
+    "frustration_density": 0.2323,
+    "top_tools_sentiment": {
+      "continue": 0.802
+    }
+  },
+  {
+    "youtube_id": "5eJqXtevlXg",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.096,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.8857,
+    "top_tools_sentiment": {
+      "codex": 0.3934
+    }
+  },
+  {
+    "youtube_id": "5nOLb27hQ5w",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.123,
+    "sentiment_neg": 0.026,
+    "frustration_density": 0.641,
+    "top_tools_sentiment": {
+      "claude": 0.4382,
+      "v0": 0.8569,
+      "continue": 0.6281
+    }
+  },
+  {
+    "youtube_id": "5qNXdLbEdew",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.042,
+    "frustration_density": 1.8876,
+    "top_tools_sentiment": {
+      "copilot": 0.7788
+    }
+  },
+  {
+    "youtube_id": "5rMc-moNVx0",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.163,
+    "sentiment_neg": 0.008,
+    "frustration_density": 0.9542,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "5s6Q-y42ZZA",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.048,
+    "frustration_density": 0.4942,
+    "top_tools_sentiment": {
+      "cursor": 0.8759,
+      "copilot": 0.8959,
+      "github copilot": 0.8959,
+      "continue": 0.9163
+    }
+  },
+  {
+    "youtube_id": "62U6FLUCPWs",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.103,
+    "sentiment_neg": 0.027,
+    "frustration_density": 1.0417,
+    "top_tools_sentiment": {
+      "continue": 0.5
+    }
+  },
+  {
+    "youtube_id": "640KMYtxCeI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.105,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.8946,
+    "top_tools_sentiment": {
+      "claude": 0.5807,
+      "continue": 0.0
+    }
+  },
+  {
+    "youtube_id": "6AVMHZPjpTQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.111,
+    "sentiment_neg": 0.03,
+    "frustration_density": 1.1252,
+    "top_tools_sentiment": {
+      "claude": 0.4073
+    }
+  },
+  {
+    "youtube_id": "6NIr_cYPglk",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.02,
+    "frustration_density": 1.8692,
+    "top_tools_sentiment": {
+      "continue": 0.4226
+    }
+  },
+  {
+    "youtube_id": "6Tpm4m1YxHk",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.117,
+    "sentiment_neg": 0.061,
+    "frustration_density": 1.0791,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "6WQYLQB0odc",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.014,
+    "frustration_density": 1.3102,
+    "top_tools_sentiment": {
+      "v0": 0.7816,
+      "continue": 0.8132
+    }
+  },
+  {
+    "youtube_id": "6YdPI9YbjbI",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.151,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.8895,
+    "top_tools_sentiment": {
+      "cursor": 0.9361
+    }
+  },
+  {
+    "youtube_id": "6d60zVdcCV4",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.269,
+    "sentiment_neg": 0.032,
+    "frustration_density": 1.7331,
+    "top_tools_sentiment": {
+      "claude": 0.7968
+    }
+  },
+  {
+    "youtube_id": "6guQG_tGt0o",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.159,
+    "sentiment_neg": 0.035,
+    "frustration_density": 1.8165,
+    "top_tools_sentiment": {
+      "v0": 0.3818
+    }
+  },
+  {
+    "youtube_id": "6lTxD_oUjXQ",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.124,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.4288,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "72XxWkd8Jrk",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.095,
+    "sentiment_neg": 0.02,
+    "frustration_density": 0.367,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "7AYUCAuFYeA",
+    "sentiment_compound": 0.9994,
+    "sentiment_pos": 0.174,
+    "sentiment_neg": 0.02,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "7Dtu2bilcFs",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.04,
+    "frustration_density": 1.641,
+    "top_tools_sentiment": {
+      "claude code": 0.3498,
+      "claude": 0.5133,
+      "codex": -0.2732
+    }
+  },
+  {
+    "youtube_id": "7MiFIhlkBoE",
+    "sentiment_compound": 0.9992,
+    "sentiment_pos": 0.089,
+    "sentiment_neg": 0.039,
+    "frustration_density": 1.8437,
+    "top_tools_sentiment": {
+      "continue": 0.4653
+    }
+  },
+  {
+    "youtube_id": "7TnkqfX84gI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.153,
+    "sentiment_neg": 0.04,
+    "frustration_density": 0.8542,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "7_WhRAuP2Wg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.155,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.9589,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "7e7eVtcygCM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.171,
+    "sentiment_neg": 0.028,
+    "frustration_density": 0.3011,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "84Vtz2IL1Ug",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.02,
+    "frustration_density": 1.1207,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "89NuzmKokIk",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.9697,
+    "top_tools_sentiment": {
+      "continue": 0.8921
+    }
+  },
+  {
+    "youtube_id": "89aQ7T6cMwA",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.163,
+    "sentiment_neg": 0.075,
+    "frustration_density": 0.7859,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "8D_VdU6DBhI",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.148,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.5507,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "8EQo4J2BWKw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.144,
+    "sentiment_neg": 0.028,
+    "frustration_density": 0.3199,
+    "top_tools_sentiment": {
+      "claude": 0.6145,
+      "continue": 0.9022
+    }
+  },
+  {
+    "youtube_id": "8RbTZl7bs5U",
+    "sentiment_compound": 0.9647,
+    "sentiment_pos": 0.084,
+    "sentiment_neg": 0.054,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "8SUJEqQNClw",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.199,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.3501,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "8k848OeLc9E",
+    "sentiment_compound": 0.9946,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.068,
+    "frustration_density": 3.7083,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "8kMaTybvDUw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.117,
+    "sentiment_neg": 0.032,
+    "frustration_density": 1.0758,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "8rABwKRsec4",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.143,
+    "sentiment_neg": 0.028,
+    "frustration_density": 0.3172,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "9-vGxMoUM9Y",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.143,
+    "sentiment_neg": 0.04,
+    "frustration_density": 0.6487,
+    "top_tools_sentiment": {
+      "copilot": 0.5772,
+      "github copilot": 0.5772
+    }
+  },
+  {
+    "youtube_id": "90Ir4TMMbS0",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.006,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "claude": 0.5719,
+      "amazon q": 0.7542
+    }
+  },
+  {
+    "youtube_id": "96G7FLab8xc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.116,
+    "sentiment_neg": 0.066,
+    "frustration_density": 1.2516,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "9AQOvT8LnMI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.163,
+    "sentiment_neg": 0.016,
+    "frustration_density": 1.0331,
+    "top_tools_sentiment": {
+      "continue": 0.9399
+    }
+  },
+  {
+    "youtube_id": "9iN-cPnp7xg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.162,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.5966,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "9k3xPh-40mo",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.2059,
+    "top_tools_sentiment": {
+      "cursor": 0.5106,
+      "continue": 0.607
+    }
+  },
+  {
+    "youtube_id": "9mzfioh1Zag",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.018,
+    "frustration_density": 1.5858,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "9tvJ_GYJA-o",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.4695,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "9u6xvcNJaxc",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.144,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.4355,
+    "top_tools_sentiment": {
+      "bolt": 0.9657
+    }
+  },
+  {
+    "youtube_id": "A0PxE39xaMc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.155,
+    "sentiment_neg": 0.038,
+    "frustration_density": 0.5318,
+    "top_tools_sentiment": {
+      "continue": 0.885
+    }
+  },
+  {
+    "youtube_id": "AUuktOQPWYg",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "copilot": 0.2263,
+      "github copilot": 0.2263,
+      "continue": 0.4215
+    }
+  },
+  {
+    "youtube_id": "AVjrkXGnF2M",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.159,
+    "sentiment_neg": 0.042,
+    "frustration_density": 1.4984,
+    "top_tools_sentiment": {
+      "continue": 0.1994
+    }
+  },
+  {
+    "youtube_id": "AXMdSqdoGHM",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.15,
+    "sentiment_neg": 0.012,
+    "frustration_density": 0.4024,
+    "top_tools_sentiment": {
+      "continue": 0.5887
+    }
+  },
+  {
+    "youtube_id": "AbZ4IYGbfpQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.113,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Ahtaha9fEM0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.175,
+    "sentiment_neg": 0.012,
+    "frustration_density": 0.177,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "AjLVoAu-u-Q",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.117,
+    "sentiment_neg": 0.039,
+    "frustration_density": 2.4106,
+    "top_tools_sentiment": {
+      "claude": 0.4626,
+      "replit": 0.9621
+    }
+  },
+  {
+    "youtube_id": "AvVoJBxgSQk",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.159,
+    "sentiment_neg": 0.031,
+    "frustration_density": 1.1664,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "BS92RdBvI90",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.213,
+    "sentiment_neg": 0.017,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "BWqB6aatreE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.197,
+    "sentiment_neg": 0.055,
+    "frustration_density": 1.4771,
+    "top_tools_sentiment": {
+      "cursor": 0.7848,
+      "continue": -0.1604
+    }
+  },
+  {
+    "youtube_id": "BZtD0yYAgCQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.145,
+    "sentiment_neg": 0.046,
+    "frustration_density": 2.1186,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Bf71xMwd-Y0",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.029,
+    "frustration_density": 0.2322,
+    "top_tools_sentiment": {
+      "copilot": 0.596,
+      "bolt": -0.1154,
+      "continue": 0.5814
+    }
+  },
+  {
+    "youtube_id": "C0ZUdFg-iTo",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.153,
+    "sentiment_neg": 0.023,
+    "frustration_density": 1.0245,
+    "top_tools_sentiment": {
+      "cursor": 0.9675,
+      "replit": -0.5191,
+      "bolt": -0.0587,
+      "continue": 0.8227
+    }
+  },
+  {
+    "youtube_id": "C13jiFWNuo8",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.157,
+    "sentiment_neg": 0.036,
+    "frustration_density": 0.4838,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "C1CXwRYbwuQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.148,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "devin": 0.9555,
+      "continue": 0.0
+    }
+  },
+  {
+    "youtube_id": "C1NivhYS1sI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.037,
+    "frustration_density": 1.4303,
+    "top_tools_sentiment": {
+      "copilot": 0.5134,
+      "github copilot": 0.5719,
+      "continue": 0.1684
+    }
+  },
+  {
+    "youtube_id": "C3geUfBR2js",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.157,
+    "sentiment_neg": 0.024,
+    "frustration_density": 2.084,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "CB-4NKDYnRs",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.136,
+    "sentiment_neg": 0.031,
+    "frustration_density": 0.9724,
+    "top_tools_sentiment": {
+      "copilot": 0.1154,
+      "bolt": 0.4839
+    }
+  },
+  {
+    "youtube_id": "CCsWZ5bJlO8",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.092,
+    "sentiment_neg": 0.042,
+    "frustration_density": 0.7926,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "CEvIs9y1uog",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.153,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.3804,
+    "top_tools_sentiment": {
+      "claude code": 0.8402,
+      "claude": 0.7195,
+      "continue": 0.7579
+    }
+  },
+  {
+    "youtube_id": "CQGuvf6gSrM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.5456,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "CXsbjcrf_5g",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.8031,
+    "top_tools_sentiment": {
+      "continue": 0.8493
+    }
+  },
+  {
+    "youtube_id": "CbiR9xS2skQ",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.113,
+    "sentiment_neg": 0.009,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "CiMVKnX-CNI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.137,
+    "sentiment_neg": 0.029,
+    "frustration_density": 0.7092,
+    "top_tools_sentiment": {
+      "cursor": 0.7843,
+      "claude": 0.5293,
+      "v0": 0.8862
+    }
+  },
+  {
+    "youtube_id": "CoaL4JZKsWI",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.175,
+    "sentiment_neg": 0.034,
+    "frustration_density": 1.034,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "CzM3cW6FdBs",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.1,
+    "sentiment_neg": 0.009,
+    "frustration_density": 1.375,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "D4Dswf-__RM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.137,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cursor": -0.3182
+    }
+  },
+  {
+    "youtube_id": "D6v5rlqUIc8",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.26,
+    "sentiment_neg": 0.037,
+    "frustration_density": 0.4104,
+    "top_tools_sentiment": {
+      "cursor": 0.8604
+    }
+  },
+  {
+    "youtube_id": "D7_ipDqhtwk",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.146,
+    "sentiment_neg": 0.026,
+    "frustration_density": 2.3193,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "DId2KP8Ykz4",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.149,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Dc3qOA9WOnE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.152,
+    "sentiment_neg": 0.038,
+    "frustration_density": 1.0084,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Dc99-zTMyMg",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.3855,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "DdaAABdAqZY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.139,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.3365,
+    "top_tools_sentiment": {
+      "cursor": 0.8396,
+      "claude": 0.874,
+      "copilot": 0.4567,
+      "github copilot": 0.7173,
+      "windsurf": 0.7912
+    }
+  },
+  {
+    "youtube_id": "DeFF3J8T5Pk",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.245,
+    "sentiment_neg": 0.017,
+    "frustration_density": 1.7367,
+    "top_tools_sentiment": {
+      "cursor": 0.9562
+    }
+  },
+  {
+    "youtube_id": "Dj0b_cEBHBI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.136,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.3132,
+    "top_tools_sentiment": {
+      "continue": 0.8878
+    }
+  },
+  {
+    "youtube_id": "DjUIecgpYAo",
+    "sentiment_compound": 0.9991,
+    "sentiment_pos": 0.135,
+    "sentiment_neg": 0.052,
+    "frustration_density": 4.5942,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Djv8Sp11UjI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.124,
+    "sentiment_neg": 0.041,
+    "frustration_density": 0.5405,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "DuZXbinJ4Uc",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.079,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.29,
+    "top_tools_sentiment": {
+      "cody": -0.2238
+    }
+  },
+  {
+    "youtube_id": "E0k9Ppq6yXY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.232,
+    "sentiment_neg": 0.034,
+    "frustration_density": 1.1838,
+    "top_tools_sentiment": {
+      "continue": 0.8319
+    }
+  },
+  {
+    "youtube_id": "E71YtNbCFXY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.174,
+    "sentiment_neg": 0.034,
+    "frustration_density": 1.0854,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "EAfP8pDs7h4",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.156,
+    "sentiment_neg": 0.031,
+    "frustration_density": 0.724,
+    "top_tools_sentiment": {
+      "claude": 0.984,
+      "copilot": 0.9228,
+      "v0": 0.9796,
+      "continue": 0.595
+    }
+  },
+  {
+    "youtube_id": "EUHx5ooJHuQ",
+    "sentiment_compound": 0.9891,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.063,
+    "frustration_density": 0.8299,
+    "top_tools_sentiment": {
+      "cursor": 0.2387
+    }
+  },
+  {
+    "youtube_id": "EY4O9M6AsWI",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.104,
+    "sentiment_neg": 0.039,
+    "frustration_density": 0.6981,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "EnT4Wej5M5k",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.158,
+    "sentiment_neg": 0.06,
+    "frustration_density": 1.8428,
+    "top_tools_sentiment": {
+      "claude": 0.6699
+    }
+  },
+  {
+    "youtube_id": "EuC1GWhQdKE",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.142,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.4583,
+    "top_tools_sentiment": {
+      "continue": 0.8442
+    }
+  },
+  {
+    "youtube_id": "ExeD-8gFUMM",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.14,
+    "sentiment_neg": 0.038,
+    "frustration_density": 1.8882,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "EyZiAp0pelw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.132,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.8831,
+    "top_tools_sentiment": {
+      "continue": 0.8947
+    }
+  },
+  {
+    "youtube_id": "FCi4jT86gSw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.153,
+    "sentiment_neg": 0.037,
+    "frustration_density": 1.0712,
+    "top_tools_sentiment": {
+      "cursor": 0.8688
+    }
+  },
+  {
+    "youtube_id": "FDEmbYPgG-s",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.105,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "FWlRHPZWyHE",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.193,
+    "sentiment_neg": 0.026,
+    "frustration_density": 1.8448,
+    "top_tools_sentiment": {
+      "cursor": 0.7585,
+      "windsurf": 0.9455,
+      "v0": 0.8022,
+      "continue": 0.7971
+    }
+  },
+  {
+    "youtube_id": "FZoMSupg37E",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.134,
+    "sentiment_neg": 0.029,
+    "frustration_density": 1.4715,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "F_RyElT_gJk",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.168,
+    "sentiment_neg": 0.029,
+    "frustration_density": 1.2165,
+    "top_tools_sentiment": {
+      "cursor": 0.7587,
+      "cody": 0.6808
+    }
+  },
+  {
+    "youtube_id": "Fzb1a24hF-o",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.147,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.4788,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "G7aSH6N7qY4",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.123,
+    "sentiment_neg": 0.039,
+    "frustration_density": 1.0552,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "GGxAQVbwBL4",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.159,
+    "sentiment_neg": 0.02,
+    "frustration_density": 0.4578,
+    "top_tools_sentiment": {
+      "devin": 0.7351,
+      "bolt": 0.89,
+      "continue": 0.9074
+    }
+  },
+  {
+    "youtube_id": "GVbPiq3Pet0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.188,
+    "sentiment_neg": 0.074,
+    "frustration_density": 0.4226,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Ghc-qalQFLw",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.15,
+    "sentiment_neg": 0.02,
+    "frustration_density": 0.9412,
+    "top_tools_sentiment": {
+      "continue": 0.7579
+    }
+  },
+  {
+    "youtube_id": "Gi4V8viBGYQ",
+    "sentiment_compound": 0.9955,
+    "sentiment_pos": 0.069,
+    "sentiment_neg": 0.047,
+    "frustration_density": 0.5764,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "H6MrR5NbTZA",
+    "sentiment_compound": 0.9939,
+    "sentiment_pos": 0.089,
+    "sentiment_neg": 0.043,
+    "frustration_density": 2.7804,
+    "top_tools_sentiment": {
+      "cursor": 0.2846,
+      "copilot": 0.0577,
+      "v0": 0.1901
+    }
+  },
+  {
+    "youtube_id": "HIGpxVjGFBw",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.145,
+    "sentiment_neg": 0.041,
+    "frustration_density": 0.4852,
+    "top_tools_sentiment": {
+      "continue": 0.743
+    }
+  },
+  {
+    "youtube_id": "HN-F-OQe6j0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.124,
+    "sentiment_neg": 0.018,
+    "frustration_density": 1.5649,
+    "top_tools_sentiment": {
+      "copilot": 0.6545,
+      "continue": 0.4605
+    }
+  },
+  {
+    "youtube_id": "HOYLZ7IVgJo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "HS5a8VIKsvA",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.146,
+    "sentiment_neg": 0.054,
+    "frustration_density": 1.9679,
+    "top_tools_sentiment": {
+      "continue": 0.9596
+    }
+  },
+  {
+    "youtube_id": "HT4l0DeP69I",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.109,
+    "sentiment_neg": 0.007,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "amazon q": 0.4404
+    }
+  },
+  {
+    "youtube_id": "HY_JyxAZsiE",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.131,
+    "sentiment_neg": 0.022,
+    "frustration_density": 1.222,
+    "top_tools_sentiment": {
+      "cursor": 0.4418,
+      "continue": 0.4244
+    }
+  },
+  {
+    "youtube_id": "Hp4MzVTXcKw",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.148,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.5543,
+    "top_tools_sentiment": {
+      "continue": 0.8519
+    }
+  },
+  {
+    "youtube_id": "I8fs4omN1no",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.142,
+    "sentiment_neg": 0.053,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "IA4lZjh9sTs",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.143,
+    "sentiment_neg": 0.026,
+    "frustration_density": 1.0994,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "IAdZxqjZ45U",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.229,
+    "sentiment_neg": 0.05,
+    "frustration_density": 1.4114,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "IHkyFhU6JEY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.163,
+    "sentiment_neg": 0.019,
+    "frustration_density": 2.0333,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "IIL2tE4n1Q0",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.154,
+    "sentiment_neg": 0.057,
+    "frustration_density": 1.6972,
+    "top_tools_sentiment": {
+      "claude": -0.5256,
+      "continue": 0.9087
+    }
+  },
+  {
+    "youtube_id": "IQc05eCvNYE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.179,
+    "sentiment_neg": 0.04,
+    "frustration_density": 0.746,
+    "top_tools_sentiment": {
+      "bolt": -0.8141
+    }
+  },
+  {
+    "youtube_id": "IRp7lvBlbHs",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.092,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.6983,
+    "top_tools_sentiment": {
+      "continue": -0.3182
+    }
+  },
+  {
+    "youtube_id": "IbJ40EwaNlM",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.105,
+    "sentiment_neg": 0.044,
+    "frustration_density": 1.5238,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "In7K-4JZKR4",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.136,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.8237,
+    "top_tools_sentiment": {
+      "cursor": 0.7155,
+      "continue": 0.0417
+    }
+  },
+  {
+    "youtube_id": "IoiHI7p12Ao",
+    "sentiment_compound": 0.9989,
+    "sentiment_pos": 0.121,
+    "sentiment_neg": 0.058,
+    "frustration_density": 0.5757,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Iw_3cRf3lnM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.131,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "IxXMKT2FDRk",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.158,
+    "sentiment_neg": 0.045,
+    "frustration_density": 2.5575,
+    "top_tools_sentiment": {
+      "claude": 0.8203
+    }
+  },
+  {
+    "youtube_id": "J-9EbJBxcbg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.107,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.3158,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "J3oJqan2Gv8",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.176,
+    "sentiment_neg": 0.043,
+    "frustration_density": 0.7534,
+    "top_tools_sentiment": {
+      "cursor": 0.7805,
+      "continue": 0.5256
+    }
+  },
+  {
+    "youtube_id": "J4vPq2i0QzE",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.035,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "JIsgyk0Paic",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.159,
+    "sentiment_neg": 0.019,
+    "frustration_density": 1.3827,
+    "top_tools_sentiment": {
+      "cursor": 0.5569,
+      "windsurf": 0.5569
+    }
+  },
+  {
+    "youtube_id": "JV-wY5pxXLo",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.185,
+    "sentiment_neg": 0.076,
+    "frustration_density": 3.3378,
+    "top_tools_sentiment": {
+      "cursor": 0.6128,
+      "codex": -0.0772,
+      "continue": 0.8135
+    }
+  },
+  {
+    "youtube_id": "JVuNPL5QO8Q",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.114,
+    "sentiment_neg": 0.016,
+    "frustration_density": 1.4881,
+    "top_tools_sentiment": {
+      "copilot": 0.9237
+    }
+  },
+  {
+    "youtube_id": "JbyictbPFV0",
+    "sentiment_compound": 0.9986,
+    "sentiment_pos": 0.131,
+    "sentiment_neg": 0.029,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cody": 0.9253
+    }
+  },
+  {
+    "youtube_id": "JfaLQqfXqPA",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.197,
+    "sentiment_neg": 0.037,
+    "frustration_density": 1.693,
+    "top_tools_sentiment": {
+      "cursor": 0.7076,
+      "continue": 0.8856
+    }
+  },
+  {
+    "youtube_id": "JhJKgRAmfIU",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.139,
+    "sentiment_neg": 0.038,
+    "frustration_density": 0.3275,
+    "top_tools_sentiment": {
+      "continue": 0.7615
+    }
+  },
+  {
+    "youtube_id": "JsKTQbT58BY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.095,
+    "sentiment_neg": 0.044,
+    "frustration_density": 0.9466,
+    "top_tools_sentiment": {
+      "continue": 0.0837
+    }
+  },
+  {
+    "youtube_id": "Jty4s9-Jb78",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.181,
+    "sentiment_neg": 0.045,
+    "frustration_density": 0.9669,
+    "top_tools_sentiment": {
+      "claude": 0.5497,
+      "continue": 0.9026
+    }
+  },
+  {
+    "youtube_id": "Ju9PeKEKb24",
+    "sentiment_compound": 0.9985,
+    "sentiment_pos": 0.118,
+    "sentiment_neg": 0.012,
+    "frustration_density": 1.0183,
+    "top_tools_sentiment": {
+      "continue": 0.5749
+    }
+  },
+  {
+    "youtube_id": "JvosMkuNxF8",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.038,
+    "frustration_density": 0.3632,
+    "top_tools_sentiment": {
+      "cursor": 0.5534,
+      "copilot": 0.3818
+    }
+  },
+  {
+    "youtube_id": "K-iYKDMFKhE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.152,
+    "sentiment_neg": 0.037,
+    "frustration_density": 2.0319,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "KJ9eZYTWS1Y",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.104,
+    "sentiment_neg": 0.049,
+    "frustration_density": 0.6656,
+    "top_tools_sentiment": {
+      "claude": 0.5781,
+      "continue": 0.0231
+    }
+  },
+  {
+    "youtube_id": "KJsUHnwSvTY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.204,
+    "sentiment_neg": 0.025,
+    "frustration_density": 1.0128,
+    "top_tools_sentiment": {
+      "continue": 0.9277
+    }
+  },
+  {
+    "youtube_id": "KUEmEb71vzQ",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.213,
+    "sentiment_neg": 0.024,
+    "frustration_density": 1.0344,
+    "top_tools_sentiment": {
+      "cursor": 0.9405,
+      "continue": 0.8885
+    }
+  },
+  {
+    "youtube_id": "KVgbERRPU4M",
+    "sentiment_compound": 0.9992,
+    "sentiment_pos": 0.108,
+    "sentiment_neg": 0.005,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "KWmkMV0FNwQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.1,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.4793,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Kcka7rzcxLk",
+    "sentiment_compound": 0.9977,
+    "sentiment_pos": 0.113,
+    "sentiment_neg": 0.069,
+    "frustration_density": 3.9293,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "KnndhPSVF3E",
+    "sentiment_compound": 0.9749,
+    "sentiment_pos": 0.043,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.2732
+    }
+  },
+  {
+    "youtube_id": "L0kBWyziFlc",
+    "sentiment_compound": 0.9978,
+    "sentiment_pos": 0.106,
+    "sentiment_neg": 0.03,
+    "frustration_density": 1.0204,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "L6_NiGIEXZQ",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.039,
+    "frustration_density": 2.3722,
+    "top_tools_sentiment": {
+      "cursor": 0.765,
+      "copilot": 0.765,
+      "continue": -0.0772
+    }
+  },
+  {
+    "youtube_id": "L8-5ezsoI5A",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.132,
+    "sentiment_neg": 0.039,
+    "frustration_density": 1.2055,
+    "top_tools_sentiment": {
+      "claude": 0.1278
+    }
+  },
+  {
+    "youtube_id": "L8OoYeDI_ls",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.157,
+    "sentiment_neg": 0.034,
+    "frustration_density": 1.7391,
+    "top_tools_sentiment": {
+      "v0": 0.4273
+    }
+  },
+  {
+    "youtube_id": "LJa1SjCkYas",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.184,
+    "sentiment_neg": 0.016,
+    "frustration_density": 1.1614,
+    "top_tools_sentiment": {
+      "continue": 0.9192
+    }
+  },
+  {
+    "youtube_id": "LLuKshphGOE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.8795,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "LU9KgcZDRfY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.113,
+    "sentiment_neg": 0.025,
+    "frustration_density": 1.2768,
+    "top_tools_sentiment": {
+      "continue": 0.7003
+    }
+  },
+  {
+    "youtube_id": "Lcqat4iP_lE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.145,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.3179,
+    "top_tools_sentiment": {
+      "windsurf": 0.4215
+    }
+  },
+  {
+    "youtube_id": "Lko9lTGD_9U",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.157,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.1862,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "LksXn4CLC0g",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.12,
+    "sentiment_neg": 0.014,
+    "frustration_density": 0.609,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Lqq_LcBaJCc",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.118,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cursor": 0.3223,
+      "windsurf": 0.8176
+    }
+  },
+  {
+    "youtube_id": "Lue8K2jqfKk",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.11,
+    "sentiment_neg": 0.02,
+    "frustration_density": 1.1834,
+    "top_tools_sentiment": {
+      "cursor": 0.235,
+      "claude code": 0.685,
+      "claude": 0.5881,
+      "windsurf": -0.1419
+    }
+  },
+  {
+    "youtube_id": "LxQsQ3vZDqo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.5599,
+    "top_tools_sentiment": {
+      "continue": 0.6124
+    }
+  },
+  {
+    "youtube_id": "LzeC1AQ-U5o",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.128,
+    "sentiment_neg": 0.054,
+    "frustration_density": 1.003,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "M6Vbaig1TsM",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.16,
+    "sentiment_neg": 0.033,
+    "frustration_density": 1.5038,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "MBWGiWJDlSo",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.111,
+    "sentiment_neg": 0.022,
+    "frustration_density": 2.106,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "MC55hdWLq4o",
+    "sentiment_compound": 0.9994,
+    "sentiment_pos": 0.166,
+    "sentiment_neg": 0.012,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "MDxEXKkxf2Q",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.111,
+    "sentiment_neg": 0.028,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cursor": 0.8717
+    }
+  },
+  {
+    "youtube_id": "MExbNNG_VcI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.134,
+    "sentiment_neg": 0.042,
+    "frustration_density": 0.2886,
+    "top_tools_sentiment": {
+      "cursor": 0.9688,
+      "claude": 0.8804,
+      "devin": 0.886
+    }
+  },
+  {
+    "youtube_id": "MGzymaYBiss",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.3083,
+    "top_tools_sentiment": {
+      "cursor": 0.9476,
+      "claude": 0.8255
+    }
+  },
+  {
+    "youtube_id": "MI83buT_23o",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.017,
+    "frustration_density": 2.019,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "MLhAA9yguwM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.098,
+    "sentiment_neg": 0.031,
+    "frustration_density": 1.9169,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "MPtCBaZn84A",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.184,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.7818,
+    "top_tools_sentiment": {
+      "claude": 0.5859,
+      "continue": 0.725
+    }
+  },
+  {
+    "youtube_id": "MRM7oA3JsFs",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.149,
+    "sentiment_neg": 0.048,
+    "frustration_density": 1.3165,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "MWTJIAwAAnk",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.125,
+    "sentiment_neg": 0.039,
+    "frustration_density": 1.4213,
+    "top_tools_sentiment": {
+      "continue": 0.3299
+    }
+  },
+  {
+    "youtube_id": "MarPORTD8vo",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.164,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.6661,
+    "top_tools_sentiment": {
+      "v0": 0.923
+    }
+  },
+  {
+    "youtube_id": "MwqUYRQloGw",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.118,
+    "sentiment_neg": 0.034,
+    "frustration_density": 2.2075,
+    "top_tools_sentiment": {
+      "cursor": 0.296
+    }
+  },
+  {
+    "youtube_id": "N4vCBM5YbN0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.115,
+    "sentiment_neg": 0.03,
+    "frustration_density": 1.6922,
+    "top_tools_sentiment": {
+      "continue": 0.6486
+    }
+  },
+  {
+    "youtube_id": "N7lJY5IKVLE",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.211,
+    "sentiment_neg": 0.033,
+    "frustration_density": 1.1996,
+    "top_tools_sentiment": {
+      "claude": 0.6714,
+      "continue": 0.8136
+    }
+  },
+  {
+    "youtube_id": "NTBX-wxUhHs",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.084,
+    "sentiment_neg": 0.021,
+    "frustration_density": 1.4371,
+    "top_tools_sentiment": {
+      "continue": 0.4157
+    }
+  },
+  {
+    "youtube_id": "NamKkerrlnQ",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.088,
+    "sentiment_neg": 0.028,
+    "frustration_density": 0.9778,
+    "top_tools_sentiment": {
+      "cursor": 0.9392,
+      "claude": 0.4601
+    }
+  },
+  {
+    "youtube_id": "NjNEdjDvKu8",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.145,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.3537,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Nqb7JTx0Pqo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.094,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.8877,
+    "top_tools_sentiment": {
+      "windsurf": 0.4549
+    }
+  },
+  {
+    "youtube_id": "OC04sP_QgTI",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.1,
+    "sentiment_neg": 0.009,
+    "frustration_density": 1.9478,
+    "top_tools_sentiment": {
+      "copilot": 0.6641
+    }
+  },
+  {
+    "youtube_id": "OD13PiXw60o",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": -0.3182
+    }
+  },
+  {
+    "youtube_id": "OGCG_QkCcZo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.6609,
+    "top_tools_sentiment": {
+      "cursor": 0.4939,
+      "windsurf": 0.4939,
+      "continue": 0.7178
+    }
+  },
+  {
+    "youtube_id": "OMGPvW8TBHc",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.122,
+    "sentiment_neg": 0.044,
+    "frustration_density": 1.1252,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "OimPoLxioYg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.14,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.744,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "OkEGJ5G3foU",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.199,
+    "sentiment_neg": 0.047,
+    "frustration_density": 0.6488,
+    "top_tools_sentiment": {
+      "continue": 0.9508
+    }
+  },
+  {
+    "youtube_id": "OpVkWc3YnFc",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.139,
+    "sentiment_neg": 0.037,
+    "frustration_density": 0.316,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "OrtBEBLMXdM",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.072,
+    "frustration_density": 0.703,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "P370D8Kmlkw",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.4378,
+    "top_tools_sentiment": {
+      "continue": 0.0
+    }
+  },
+  {
+    "youtube_id": "PAy_GHUAICw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.022,
+    "frustration_density": 1.0665,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "PHBGhUKAM-w",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.112,
+    "sentiment_neg": 0.01,
+    "frustration_density": 1.1062,
+    "top_tools_sentiment": {
+      "continue": 0.0
+    }
+  },
+  {
+    "youtube_id": "PNjMwdCo_YM",
+    "sentiment_compound": 0.9982,
+    "sentiment_pos": 0.106,
+    "sentiment_neg": 0.006,
+    "frustration_density": 3.5211,
+    "top_tools_sentiment": {
+      "claude": 0.7717
+    }
+  },
+  {
+    "youtube_id": "P_uhFGH4J9Y",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.139,
+    "sentiment_neg": 0.042,
+    "frustration_density": 0.5919,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "PbHm2qKnu10",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.244,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.5039,
+    "top_tools_sentiment": {
+      "continue": 0.188
+    }
+  },
+  {
+    "youtube_id": "PjaVHm_3Ljg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.153,
+    "sentiment_neg": 0.032,
+    "frustration_density": 1.4065,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "PmZDupFP3UM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.167,
+    "sentiment_neg": 0.041,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "PthmdT92qNg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.177,
+    "sentiment_neg": 0.031,
+    "frustration_density": 1.7949,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Q3NreEAdKMc",
+    "sentiment_compound": 0.9993,
+    "sentiment_pos": 0.076,
+    "sentiment_neg": 0.006,
+    "frustration_density": 0.4803,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Q5IVm_CxN2w",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.117,
+    "sentiment_neg": 0.029,
+    "frustration_density": 0.9431,
+    "top_tools_sentiment": {
+      "continue": 0.7556
+    }
+  },
+  {
+    "youtube_id": "Q81AzlA-VE8",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.147,
+    "sentiment_neg": 0.028,
+    "frustration_density": 1.1074,
+    "top_tools_sentiment": {
+      "continue": 0.7504
+    }
+  },
+  {
+    "youtube_id": "QRWdapxMdSY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.035,
+    "frustration_density": 0.3902,
+    "top_tools_sentiment": {
+      "copilot": 0.8897,
+      "continue": 0.5478
+    }
+  },
+  {
+    "youtube_id": "QluDzKVfp6A",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.098,
+    "sentiment_neg": 0.032,
+    "frustration_density": 0.964,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Qvp9vw4jJQ8",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.095,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": -0.5499
+    }
+  },
+  {
+    "youtube_id": "Qw9P1zvCupE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.169,
+    "sentiment_neg": 0.031,
+    "frustration_density": 2.447,
+    "top_tools_sentiment": {
+      "cursor": 0.2956,
+      "windsurf": 0.8175
+    }
+  },
+  {
+    "youtube_id": "R2VfIjuWhgw",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.116,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.8617,
+    "top_tools_sentiment": {
+      "continue": 0.7579
+    }
+  },
+  {
+    "youtube_id": "R30col3UPUg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.041,
+    "frustration_density": 2.1999,
+    "top_tools_sentiment": {
+      "continue": 0.3984
+    }
+  },
+  {
+    "youtube_id": "R3hTescenDw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.029,
+    "frustration_density": 1.1686,
+    "top_tools_sentiment": {
+      "cursor": 0.7946
+    }
+  },
+  {
+    "youtube_id": "R7xlYs5p0yA",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.107,
+    "sentiment_neg": 0.013,
+    "frustration_density": 0.6886,
+    "top_tools_sentiment": {
+      "continue": 0.6238
+    }
+  },
+  {
+    "youtube_id": "RFKCzGlAU6Q",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.128,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.5871,
+    "top_tools_sentiment": {
+      "cursor": 0.3941,
+      "claude code": 0.8757,
+      "claude": 0.8586
+    }
+  },
+  {
+    "youtube_id": "ROfHHJmumcc",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.104,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.9188,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "RQ5Jt8zDBp8",
+    "sentiment_compound": 0.9783,
+    "sentiment_pos": 0.082,
+    "sentiment_neg": 0.008,
+    "frustration_density": 2.2883,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "RVN9HWKmkNU",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.12,
+    "sentiment_neg": 0.034,
+    "frustration_density": 0.512,
+    "top_tools_sentiment": {
+      "cursor": 0.267,
+      "continue": 0.705
+    }
+  },
+  {
+    "youtube_id": "RhfqQKe22ZA",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.081,
+    "sentiment_neg": 0.036,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cursor": -0.2397,
+      "continue": 0.2009
+    }
+  },
+  {
+    "youtube_id": "RkVILz06y08",
+    "sentiment_compound": 0.9994,
+    "sentiment_pos": 0.079,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "copilot": 0.2981,
+      "continue": -0.3155
+    }
+  },
+  {
+    "youtube_id": "RmJ4rTLV_x4",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.162,
+    "sentiment_neg": 0.031,
+    "frustration_density": 2.1331,
+    "top_tools_sentiment": {
+      "cursor": 0.7384
+    }
+  },
+  {
+    "youtube_id": "SZStlIhyTCY",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.094,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.834,
+    "top_tools_sentiment": {
+      "cursor": 0.0
+    }
+  },
+  {
+    "youtube_id": "SbUxRluVRwk",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.097,
+    "sentiment_neg": 0.022,
+    "frustration_density": 1.238,
+    "top_tools_sentiment": {
+      "continue": 0.7648
+    }
+  },
+  {
+    "youtube_id": "SbcQYbrvAfI",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.169,
+    "sentiment_neg": 0.027,
+    "frustration_density": 1.0619,
+    "top_tools_sentiment": {
+      "cursor": 0.6457,
+      "continue": -0.3327
+    }
+  },
+  {
+    "youtube_id": "ShuJ_CN6zr4",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.154,
+    "sentiment_neg": 0.033,
+    "frustration_density": 1.0508,
+    "top_tools_sentiment": {
+      "continue": 0.3418
+    }
+  },
+  {
+    "youtube_id": "T5IMo5ntyhA",
+    "sentiment_compound": -0.9438,
+    "sentiment_pos": 0.039,
+    "sentiment_neg": 0.056,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "T7NWjoD_OuY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.117,
+    "sentiment_neg": 0.017,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cursor": 0.9079,
+      "copilot": 0.9079,
+      "continue": 0.8271
+    }
+  },
+  {
+    "youtube_id": "T7sxvrJLJ14",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.14,
+    "sentiment_neg": 0.036,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "TKmfBnW0mQA",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.144,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.6757
+    }
+  },
+  {
+    "youtube_id": "TRjq7t2Ms5I",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.209,
+    "sentiment_neg": 0.031,
+    "frustration_density": 0.8287,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Th5e4h-oVmc",
+    "sentiment_compound": 0.9988,
+    "sentiment_pos": 0.095,
+    "sentiment_neg": 0.016,
+    "frustration_density": 3.108,
+    "top_tools_sentiment": {
+      "continue": 0.8689
+    }
+  },
+  {
+    "youtube_id": "TnSGx36Ly0Q",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.123,
+    "sentiment_neg": 0.039,
+    "frustration_density": 1.0646,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "TqC1qOfiVcQ",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.264,
+    "sentiment_neg": 0.018,
+    "frustration_density": 1.0168,
+    "top_tools_sentiment": {
+      "claude": 0.9585,
+      "v0": 0.7541,
+      "lovable": 0.936,
+      "continue": 0.9477
+    }
+  },
+  {
+    "youtube_id": "TquUsN1QsWs",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.11,
+    "sentiment_neg": 0.042,
+    "frustration_density": 0.3658,
+    "top_tools_sentiment": {
+      "continue": 0.2943
+    }
+  },
+  {
+    "youtube_id": "TswQeKftnaw",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.114,
+    "sentiment_neg": 0.035,
+    "frustration_density": 1.8067,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "U0S6CfzAY5c",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.107,
+    "sentiment_neg": 0.021,
+    "frustration_density": 1.054,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "U3MVU6JpocU",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.014,
+    "frustration_density": 1.0032,
+    "top_tools_sentiment": {
+      "cursor": 0.5375,
+      "continue": 0.9278
+    }
+  },
+  {
+    "youtube_id": "U9DPRZ0lSIQ",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.112,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.7249,
+    "top_tools_sentiment": {
+      "cursor": 0.6808
+    }
+  },
+  {
+    "youtube_id": "UG9IAdmi2Dg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.123,
+    "sentiment_neg": 0.011,
+    "frustration_density": 0.6057,
+    "top_tools_sentiment": {
+      "codex": 0.6484
+    }
+  },
+  {
+    "youtube_id": "UNKDAo8YNmg",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.036,
+    "frustration_density": 1.6015,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "UOsOfLnAX3Y",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.124,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "UXOLprPvr-0",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.031,
+    "frustration_density": 0.8436,
+    "top_tools_sentiment": {
+      "cody": 0.6268
+    }
+  },
+  {
+    "youtube_id": "UcW_s4BmuD0",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.089,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.7158,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Up6WVA07QdE",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.12,
+    "sentiment_neg": 0.048,
+    "frustration_density": 1.0817,
+    "top_tools_sentiment": {
+      "cursor": 0.9052,
+      "copilot": 0.2434,
+      "github copilot": -0.8945,
+      "cody": 0.6886,
+      "sourcegraph": 0.4878
+    }
+  },
+  {
+    "youtube_id": "VSdV-AdSlis",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.167,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.7658,
+    "top_tools_sentiment": {
+      "continue": 0.7739
+    }
+  },
+  {
+    "youtube_id": "VTJHR7rQ2KI",
+    "sentiment_compound": 0.9959,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.058,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.0
+    }
+  },
+  {
+    "youtube_id": "VZzUhELgYk4",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.034,
+    "frustration_density": 0.9684,
+    "top_tools_sentiment": {
+      "cursor": 0.4939
+    }
+  },
+  {
+    "youtube_id": "Ve-akpov78Q",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.105,
+    "sentiment_neg": 0.045,
+    "frustration_density": 1.2681,
+    "top_tools_sentiment": {
+      "claude": -0.9266,
+      "continue": 0.4767
+    }
+  },
+  {
+    "youtube_id": "VhPfM_aGBVc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.167,
+    "sentiment_neg": 0.02,
+    "frustration_density": 1.0447,
+    "top_tools_sentiment": {
+      "claude": 0.7126
+    }
+  },
+  {
+    "youtube_id": "W1MiZChnkfA",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.168,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.7225,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "W2HVdB4Jbjs",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.129,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.7329,
+    "top_tools_sentiment": {
+      "claude": 0.5574
+    }
+  },
+  {
+    "youtube_id": "W3khHzajE04",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.168,
+    "sentiment_neg": 0.031,
+    "frustration_density": 0.6647,
+    "top_tools_sentiment": {
+      "claude": 0.8574,
+      "continue": 0.8041
+    }
+  },
+  {
+    "youtube_id": "WJjInLeaJjo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.113,
+    "sentiment_neg": 0.008,
+    "frustration_density": 0.344,
+    "top_tools_sentiment": {
+      "continue": 0.6199
+    }
+  },
+  {
+    "youtube_id": "WXy8Yy9xGss",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.134,
+    "sentiment_neg": 0.046,
+    "frustration_density": 1.2366,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "W_5tzQY-hVs",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.114,
+    "sentiment_neg": 0.016,
+    "frustration_density": 1.1477,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "W_CYk2ogcDI",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.077,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "WqZq8L-v9pA",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.106,
+    "sentiment_neg": 0.014,
+    "frustration_density": 0.3221,
+    "top_tools_sentiment": {
+      "cursor": 0.8011,
+      "copilot": 0.8225,
+      "devin": 0.9513,
+      "codex": 0.8869,
+      "continue": 0.1406
+    }
+  },
+  {
+    "youtube_id": "Wv1tAxKYLeE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.123,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cursor": 0.4215,
+      "continue": 0.8948
+    }
+  },
+  {
+    "youtube_id": "X4BwOu0GWb8",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.153,
+    "sentiment_neg": 0.011,
+    "frustration_density": 0.4344,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "XNneh6-eyPg",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.092,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.2912,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "XdAWgO11zuk",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.144,
+    "sentiment_neg": 0.009,
+    "frustration_density": 0.4283,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "XlAIgmi_Vow",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.141,
+    "sentiment_neg": 0.029,
+    "frustration_density": 2.0155,
+    "top_tools_sentiment": {
+      "continue": 0.7717
+    }
+  },
+  {
+    "youtube_id": "Xmkl27AM2VQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.167,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.4342,
+    "top_tools_sentiment": {
+      "claude": 0.9092,
+      "continue": 0.8608
+    }
+  },
+  {
+    "youtube_id": "Y2qc0UhDSnc",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.081,
+    "sentiment_neg": 0.026,
+    "frustration_density": 1.1775,
+    "top_tools_sentiment": {
+      "cursor": 0.5948
+    }
+  },
+  {
+    "youtube_id": "YRGjll7uu5w",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.131,
+    "sentiment_neg": 0.031,
+    "frustration_density": 1.3514,
+    "top_tools_sentiment": {
+      "cursor": 0.7572
+    }
+  },
+  {
+    "youtube_id": "YYNXFsUutbM",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.181,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.7593,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "YYcNm2RexnY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.111,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.6532,
+    "top_tools_sentiment": {
+      "cursor": 0.9442
+    }
+  },
+  {
+    "youtube_id": "YcOrV-TLNyQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.112,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.2949,
+    "top_tools_sentiment": {
+      "continue": 0.7003
+    }
+  },
+  {
+    "youtube_id": "YpY83-kA7Bo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.146,
+    "sentiment_neg": 0.06,
+    "frustration_density": 2.2818,
+    "top_tools_sentiment": {
+      "claude": 0.5288,
+      "codex": 0.3612
+    }
+  },
+  {
+    "youtube_id": "YrUBFXa1KUY",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.045,
+    "frustration_density": 2.4651,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "YvobVu1l7GI",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.106,
+    "sentiment_neg": 0.027,
+    "frustration_density": 1.6964,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Ywl4LsvHKzU",
+    "sentiment_compound": 0.9966,
+    "sentiment_pos": 0.086,
+    "sentiment_neg": 0.048,
+    "frustration_density": 1.287,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Yyg_BoeB2LU",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.16,
+    "sentiment_neg": 0.009,
+    "frustration_density": 0.3263,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "ZB7l4uxW3Yo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.019,
+    "frustration_density": 1.3348,
+    "top_tools_sentiment": {
+      "continue": 0.2403
+    }
+  },
+  {
+    "youtube_id": "ZYoZSU58m_Y",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.144,
+    "sentiment_neg": 0.03,
+    "frustration_density": 1.6863,
+    "top_tools_sentiment": {
+      "continue": 0.4243
+    }
+  },
+  {
+    "youtube_id": "Zniw5c9_jx8",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.048,
+    "frustration_density": 0.6494,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "Zqu0VaJw3vo",
+    "sentiment_compound": 0.9961,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.04,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "ZuiJjkbX0Og",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.082,
+    "sentiment_neg": 0.027,
+    "frustration_density": 1.5276,
+    "top_tools_sentiment": {
+      "cursor": 0.8442,
+      "claude": 0.2732,
+      "continue": 0.34
+    }
+  },
+  {
+    "youtube_id": "Zz4QjZsYWK0",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.154,
+    "sentiment_neg": 0.051,
+    "frustration_density": 2.7331,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "_-oIuRH4oGA",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.095,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.8157,
+    "top_tools_sentiment": {
+      "bolt": 0.7778
+    }
+  },
+  {
+    "youtube_id": "_2tZaDs-w5s",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.115,
+    "sentiment_neg": 0.012,
+    "frustration_density": 1.2674,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "_BRhRh7mOX0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.177,
+    "sentiment_neg": 0.06,
+    "frustration_density": 1.2773,
+    "top_tools_sentiment": {
+      "cursor": -0.0255,
+      "claude": 0.0787
+    }
+  },
+  {
+    "youtube_id": "_FKeSzM9fPc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.179,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.7765,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "_IzZWeuTx7I",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.018,
+    "frustration_density": 1.3319,
+    "top_tools_sentiment": {
+      "cursor": 0.8126,
+      "codex": 0.6124
+    }
+  },
+  {
+    "youtube_id": "_KFbT6eph5A",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.137,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.6536,
+    "top_tools_sentiment": {
+      "continue": 0.8658
+    }
+  },
+  {
+    "youtube_id": "_pBfv1rbLBU",
+    "sentiment_compound": 0.9981,
+    "sentiment_pos": 0.112,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "_zl_zimMRak",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.128,
+    "sentiment_neg": 0.009,
+    "frustration_density": 0.9668,
+    "top_tools_sentiment": {
+      "claude": 0.6225
+    }
+  },
+  {
+    "youtube_id": "a0NwFm5NxGo",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.115,
+    "sentiment_neg": 0.013,
+    "frustration_density": 0.5811,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "a0WvaMRZ9hc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.149,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.6963,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "a4BV0gGmXgA",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.175,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.3085,
+    "top_tools_sentiment": {
+      "continue": 0.8091
+    }
+  },
+  {
+    "youtube_id": "aDj9sY2RoG8",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.4658,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "aNmfvN6S_n4",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.03,
+    "frustration_density": 0.3873,
+    "top_tools_sentiment": {
+      "v0": 0.4992
+    }
+  },
+  {
+    "youtube_id": "aopgVJBQC0o",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.223,
+    "sentiment_neg": 0.029,
+    "frustration_density": 1.6186,
+    "top_tools_sentiment": {
+      "claude": 0.5636,
+      "continue": 0.7615
+    }
+  },
+  {
+    "youtube_id": "apZXpgU_klw",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.105,
+    "sentiment_neg": 0.043,
+    "frustration_density": 1.938,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "aqW68Is_Kj4",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.142,
+    "sentiment_neg": 0.014,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.9001
+    }
+  },
+  {
+    "youtube_id": "atwSCxWFVMg",
+    "sentiment_compound": 0.9993,
+    "sentiment_pos": 0.115,
+    "sentiment_neg": 0.038,
+    "frustration_density": 1.2508,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "avWhreBUYF0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.174,
+    "sentiment_neg": 0.039,
+    "frustration_density": 0.9757,
+    "top_tools_sentiment": {
+      "codex": 0.7577
+    }
+  },
+  {
+    "youtube_id": "b0xlsQ_6wUQ",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.189,
+    "sentiment_neg": 0.011,
+    "frustration_density": 0.2797,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "b2GqTDWtg6s",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.022,
+    "frustration_density": 1.7575,
+    "top_tools_sentiment": {
+      "continue": 0.9434
+    }
+  },
+  {
+    "youtube_id": "bCGbuyv8PMk",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.125,
+    "sentiment_neg": 0.044,
+    "frustration_density": 1.1886,
+    "top_tools_sentiment": {
+      "continue": 0.8674
+    }
+  },
+  {
+    "youtube_id": "bDQn1w0idXs",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.185,
+    "sentiment_neg": 0.03,
+    "frustration_density": 0.9096,
+    "top_tools_sentiment": {
+      "continue": 0.9374
+    }
+  },
+  {
+    "youtube_id": "bNZV9s3_u44",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.165,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.668,
+    "top_tools_sentiment": {
+      "continue": 0.6729
+    }
+  },
+  {
+    "youtube_id": "bUBF5V6oDKw",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.188,
+    "sentiment_neg": 0.037,
+    "frustration_density": 0.5599,
+    "top_tools_sentiment": {
+      "claude": 0.1909,
+      "continue": 0.9335
+    }
+  },
+  {
+    "youtube_id": "bVNNvWq6dKo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.115,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.9544,
+    "top_tools_sentiment": {
+      "cursor": 0.431,
+      "copilot": -0.4497,
+      "windsurf": 0.5999,
+      "continue": 0.5283
+    }
+  },
+  {
+    "youtube_id": "bbq0b_FpYEY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.103,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.6464,
+    "top_tools_sentiment": {
+      "cursor": 0.4152,
+      "continue": -0.34
+    }
+  },
+  {
+    "youtube_id": "bjNYEc908oQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.175,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.706,
+    "top_tools_sentiment": {
+      "continue": 0.7217
+    }
+  },
+  {
+    "youtube_id": "bk0TmxoZlUY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.157,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.1205,
+    "top_tools_sentiment": {
+      "cursor": 0.7655,
+      "continue": 0.4439
+    }
+  },
+  {
+    "youtube_id": "blW-lSd5CYQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.17,
+    "sentiment_neg": 0.014,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "claude": 0.7579
+    }
+  },
+  {
+    "youtube_id": "blmAkayzE8M",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.025,
+    "frustration_density": 1.2008,
+    "top_tools_sentiment": {
+      "claude": 0.8834,
+      "continue": 0.8555
+    }
+  },
+  {
+    "youtube_id": "blrovBxxN9o",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.068,
+    "frustration_density": 0.6882,
+    "top_tools_sentiment": {
+      "cursor": 0.5059,
+      "continue": 0.8462
+    }
+  },
+  {
+    "youtube_id": "bmWZk9vTze0",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.087,
+    "sentiment_neg": 0.024,
+    "frustration_density": 1.1673,
+    "top_tools_sentiment": {
+      "cursor": 0.5174,
+      "claude": 0.0,
+      "continue": 0.8493
+    }
+  },
+  {
+    "youtube_id": "c5qJHr3DnT4",
+    "sentiment_compound": 0.999,
+    "sentiment_pos": 0.072,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.9222,
+    "top_tools_sentiment": {
+      "copilot": 0.2756,
+      "github copilot": 0.2756
+    }
+  },
+  {
+    "youtube_id": "cGLa8DsOYdk",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.09,
+    "sentiment_neg": 0.02,
+    "frustration_density": 0.3214,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "cS6M6Jec0lU",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.023,
+    "frustration_density": 2.5153,
+    "top_tools_sentiment": {
+      "continue": 0.5435
+    }
+  },
+  {
+    "youtube_id": "cXPYtkosXG4",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.017,
+    "frustration_density": 0.5135,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "cZ5ZJy19KMo",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.134,
+    "sentiment_neg": 0.047,
+    "frustration_density": 1.1797,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "ckLXb15BnM8",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.117,
+    "sentiment_neg": 0.032,
+    "frustration_density": 2.0774,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "coKKKKh8Vns",
+    "sentiment_compound": 0.9982,
+    "sentiment_pos": 0.086,
+    "sentiment_neg": 0.009,
+    "frustration_density": 0.6925,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "cwjs1WAG9CM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.125,
+    "sentiment_neg": 0.014,
+    "frustration_density": 2.0131,
+    "top_tools_sentiment": {
+      "continue": 0.0
+    }
+  },
+  {
+    "youtube_id": "d5EltXhbcfA",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.098,
+    "sentiment_neg": 0.048,
+    "frustration_density": 1.2289,
+    "top_tools_sentiment": {
+      "claude": 0.2732,
+      "devin": 0.9078,
+      "continue": -0.7233
+    }
+  },
+  {
+    "youtube_id": "d7ds6m7fbqg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.2633,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "d9rsC6_VLoA",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.143,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.9253
+    }
+  },
+  {
+    "youtube_id": "dQmseZ6kz8w",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.188,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "dQw4w9WgXcQ",
+    "sentiment_compound": -0.9951,
+    "sentiment_pos": 0.025,
+    "sentiment_neg": 0.119,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "dRQHikOrH2A",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.158,
+    "sentiment_neg": 0.028,
+    "frustration_density": 0.5511,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "dvft0Gp9sEE",
+    "sentiment_compound": 0.9994,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.032,
+    "frustration_density": 1.3263,
+    "top_tools_sentiment": {
+      "claude": 0.6163,
+      "bolt": 0.8271
+    }
+  },
+  {
+    "youtube_id": "e9sLVMN76qU",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.7158,
+    "top_tools_sentiment": {
+      "continue": 0.9545
+    }
+  },
+  {
+    "youtube_id": "eD_6jP1fkKs",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.035,
+    "frustration_density": 1.5302,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "eDr0m6R7fI4",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.03,
+    "frustration_density": 0.9551,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "eIoohUmYpGI",
+    "sentiment_compound": 0.999,
+    "sentiment_pos": 0.105,
+    "sentiment_neg": 0.073,
+    "frustration_density": 2.5231,
+    "top_tools_sentiment": {
+      "cursor": 0.09,
+      "claude": 0.09,
+      "continue": -0.2144
+    }
+  },
+  {
+    "youtube_id": "eJOjdjO45Sc",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.147,
+    "sentiment_neg": 0.011,
+    "frustration_density": 1.119,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "eLXF0VojuSs",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.041,
+    "frustration_density": 1.6801,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "eOxOzcw70f0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.162,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.7981,
+    "top_tools_sentiment": {
+      "claude": 0.984,
+      "copilot": 0.5254,
+      "v0": 0.9753,
+      "continue": 0.6173
+    }
+  },
+  {
+    "youtube_id": "ePMvfa8vgL8",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.137,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "devin": 0.9266,
+      "continue": 0.0
+    }
+  },
+  {
+    "youtube_id": "eSvXbb2EBYc",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.16,
+    "sentiment_neg": 0.054,
+    "frustration_density": 3.0778,
+    "top_tools_sentiment": {
+      "codex": 0.9545,
+      "continue": 0.3581
+    }
+  },
+  {
+    "youtube_id": "eTTMUWP5B0s",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.057,
+    "frustration_density": 0.8603,
+    "top_tools_sentiment": {
+      "claude": 0.5944,
+      "copilot": -0.197,
+      "github copilot": 0.2097
+    }
+  },
+  {
+    "youtube_id": "ehQFj6VmuI8",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.2884,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "fL1iJHtl51Q",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.131,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.9665,
+    "top_tools_sentiment": {
+      "cursor": 0.7583,
+      "codex": 0.9512,
+      "continue": 0.9545
+    }
+  },
+  {
+    "youtube_id": "fOtTHWeU6B8",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.156,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "copilot": 0.5994,
+      "cody": 0.9503
+    }
+  },
+  {
+    "youtube_id": "fWY1FQwpWkY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.167,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.59,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "fcPUqxfrE6Y",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.094,
+    "sentiment_neg": 0.018,
+    "frustration_density": 1.3743,
+    "top_tools_sentiment": {
+      "cursor": 0.891,
+      "v0": 0.891,
+      "lovable": 0.891
+    }
+  },
+  {
+    "youtube_id": "fgkXEIbZpGc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.176,
+    "sentiment_neg": 0.011,
+    "frustration_density": 0.2807,
+    "top_tools_sentiment": {
+      "cody": 0.7602
+    }
+  },
+  {
+    "youtube_id": "fh9LgKXBGnQ",
+    "sentiment_compound": 0.9975,
+    "sentiment_pos": 0.109,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "fiXjTif1nS4",
+    "sentiment_compound": 0.9976,
+    "sentiment_pos": 0.103,
+    "sentiment_neg": 0.037,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "flf_IKnFYnE",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.088,
+    "sentiment_neg": 0.045,
+    "frustration_density": 2.3026,
+    "top_tools_sentiment": {
+      "claude": -0.4318,
+      "continue": -0.1707
+    }
+  },
+  {
+    "youtube_id": "fmZWvE7yDZo",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.094,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.7688,
+    "top_tools_sentiment": {
+      "codex": 0.4549
+    }
+  },
+  {
+    "youtube_id": "g03m-WFEu1U",
+    "sentiment_compound": 0.9967,
+    "sentiment_pos": 0.104,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.7651,
+    "top_tools_sentiment": {
+      "cursor": 0.7855,
+      "codex": 0.7717
+    }
+  },
+  {
+    "youtube_id": "gADhNzFjGeI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.108,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.2608,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "gEDl9C8s_-4",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.15,
+    "sentiment_neg": 0.032,
+    "frustration_density": 0.9281,
+    "top_tools_sentiment": {
+      "continue": 0.4939
+    }
+  },
+  {
+    "youtube_id": "gFyBdBm0AGo",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.032,
+    "frustration_density": 2.071,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "gL9kfxt6uo0",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.103,
+    "sentiment_neg": 0.008,
+    "frustration_density": 0.4808,
+    "top_tools_sentiment": {
+      "continue": 0.6682
+    }
+  },
+  {
+    "youtube_id": "gWLVu9OGvBg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.167,
+    "sentiment_neg": 0.028,
+    "frustration_density": 1.0015,
+    "top_tools_sentiment": {
+      "bolt": -0.354,
+      "continue": 0.8786
+    }
+  },
+  {
+    "youtube_id": "gbM7k3NauNI",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.097,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.3299,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "gcseUQJ6Gbg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.179,
+    "sentiment_neg": 0.008,
+    "frustration_density": 0.5181,
+    "top_tools_sentiment": {
+      "cursor": 0.6705,
+      "v0": 0.743,
+      "bolt": 0.6705,
+      "lovable": 0.743
+    }
+  },
+  {
+    "youtube_id": "gmTHs5T_YAE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.161,
+    "sentiment_neg": 0.017,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "gsedOXz8FX4",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.121,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.2868,
+    "top_tools_sentiment": {
+      "cursor": 0.8801,
+      "continue": 0.0258
+    }
+  },
+  {
+    "youtube_id": "gvIAkmZUEZY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.131,
+    "sentiment_neg": 0.023,
+    "frustration_density": 1.0787,
+    "top_tools_sentiment": {
+      "cursor": -0.1326
+    }
+  },
+  {
+    "youtube_id": "h5ItAJuB3Fc",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.197,
+    "sentiment_neg": 0.04,
+    "frustration_density": 2.2017,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "heYmh_lsX5s",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.107,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.8372,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "himhGiWJXjo",
+    "sentiment_compound": 0.9991,
+    "sentiment_pos": 0.132,
+    "sentiment_neg": 0.031,
+    "frustration_density": 1.6764,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "hkhDdcM5V94",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.219,
+    "sentiment_neg": 0.039,
+    "frustration_density": 1.0559,
+    "top_tools_sentiment": {
+      "claude": 0.4789,
+      "continue": 0.256
+    }
+  },
+  {
+    "youtube_id": "hlcAZ2lX_ZI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.156,
+    "sentiment_neg": 0.013,
+    "frustration_density": 0.6623,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "huQPkrwVWwc",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.11,
+    "sentiment_neg": 0.027,
+    "frustration_density": 1.3333,
+    "top_tools_sentiment": {
+      "cursor": -0.0129,
+      "claude": 0.4869,
+      "windsurf": -0.0129
+    }
+  },
+  {
+    "youtube_id": "hwCmfThIiS4",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.091,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.1671,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "hxFpUcvWPcU",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.175,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.3635,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "i1uPAN6uW4s",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.118,
+    "sentiment_neg": 0.029,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "copilot": 0.6379,
+      "continue": 0.4686
+    }
+  },
+  {
+    "youtube_id": "i2vBaFzCEJw",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.098,
+    "sentiment_neg": 0.026,
+    "frustration_density": 0.3726,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "iS9YFW28XyM",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.108,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "iXhba366fQc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.154,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.8118,
+    "top_tools_sentiment": {
+      "cursor": 0.4939,
+      "continue": 0.7724
+    }
+  },
+  {
+    "youtube_id": "ib-wTAvCZqg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.16,
+    "sentiment_neg": 0.028,
+    "frustration_density": 1.1646,
+    "top_tools_sentiment": {
+      "continue": 0.6652
+    }
+  },
+  {
+    "youtube_id": "idDnpGqJd80",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.123,
+    "sentiment_neg": 0.016,
+    "frustration_density": 1.5711,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "ieWT6X2Yh_g",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.639,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "iheWKg2Tkrk",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.114,
+    "sentiment_neg": 0.028,
+    "frustration_density": 0.7728,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "jJ45Yz1lJao",
+    "sentiment_compound": 0.9968,
+    "sentiment_pos": 0.109,
+    "sentiment_neg": 0.031,
+    "frustration_density": 4.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "jMoAaZP_Kkw",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.242,
+    "sentiment_neg": 0.053,
+    "frustration_density": 1.8394,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "jQcsVk0KWiQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.141,
+    "sentiment_neg": 0.035,
+    "frustration_density": 0.5219,
+    "top_tools_sentiment": {
+      "claude": 0.8603,
+      "codex": 0.7686,
+      "continue": 0.7693
+    }
+  },
+  {
+    "youtube_id": "jUv5WSPo9fk",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.15,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.4591,
+    "top_tools_sentiment": {
+      "cursor": 0.7399,
+      "windsurf": 0.6312,
+      "continue": 0.9246
+    }
+  },
+  {
+    "youtube_id": "jVGCulhBRZI",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.011,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "j_TKDweOsYE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.12,
+    "sentiment_neg": 0.009,
+    "frustration_density": 0.2928,
+    "top_tools_sentiment": {
+      "cursor": 0.8313
+    }
+  },
+  {
+    "youtube_id": "jdeMJJ_oNYg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.177,
+    "sentiment_neg": 0.036,
+    "frustration_density": 0.7592,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "joHR2pmxDQE",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.114,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.3595,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "jpKCIVlS9wM",
+    "sentiment_compound": 0.9986,
+    "sentiment_pos": 0.098,
+    "sentiment_neg": 0.008,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cody": 0.855
+    }
+  },
+  {
+    "youtube_id": "jryZvCuA0Uc",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.12,
+    "sentiment_neg": 0.029,
+    "frustration_density": 1.5682,
+    "top_tools_sentiment": {
+      "cursor": 0.6865
+    }
+  },
+  {
+    "youtube_id": "ju73sWVtvU0",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.4632,
+    "top_tools_sentiment": {
+      "codex": 0.8011
+    }
+  },
+  {
+    "youtube_id": "jvKf6zXrNO4",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.146,
+    "sentiment_neg": 0.03,
+    "frustration_density": 0.3681,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "jxrGodnopHo",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.136,
+    "sentiment_neg": 0.036,
+    "frustration_density": 1.1147,
+    "top_tools_sentiment": {
+      "continue": 0.1203
+    }
+  },
+  {
+    "youtube_id": "k0VIgKAUkP4",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.112,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.3442,
+    "top_tools_sentiment": {
+      "cursor": 0.3182,
+      "claude": 0.5941
+    }
+  },
+  {
+    "youtube_id": "k1t2xyWMUdY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.177,
+    "sentiment_neg": 0.039,
+    "frustration_density": 1.1549,
+    "top_tools_sentiment": {
+      "cursor": 0.3806,
+      "continue": 0.8464
+    }
+  },
+  {
+    "youtube_id": "k8cnVCMYmNc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.093,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.8817,
+    "top_tools_sentiment": {
+      "cursor": 0.4632,
+      "claude": 0.9308,
+      "lovable": 0.5407,
+      "continue": 0.488
+    }
+  },
+  {
+    "youtube_id": "kDEvo2__Ijg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.321,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "kDczF4wBh8s",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.111,
+    "sentiment_neg": 0.042,
+    "frustration_density": 0.8636,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "kDlqpN1JyIw",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.1,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.8295,
+    "top_tools_sentiment": {
+      "continue": 0.5511
+    }
+  },
+  {
+    "youtube_id": "kPL-6-9MVyA",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.168,
+    "sentiment_neg": 0.038,
+    "frustration_density": 2.0216,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "kQmXtrmQ5Zg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.5199,
+    "top_tools_sentiment": {
+      "cursor": 0.8136,
+      "claude": 0.8516,
+      "windsurf": 0.3269,
+      "continue": 0.5508
+    }
+  },
+  {
+    "youtube_id": "kTnfJszFxCg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.169,
+    "sentiment_neg": 0.025,
+    "frustration_density": 1.27,
+    "top_tools_sentiment": {
+      "cursor": 0.3612,
+      "claude code": 0.9045,
+      "claude": 0.9045
+    }
+  },
+  {
+    "youtube_id": "kWOQS3XPZ10",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.123,
+    "sentiment_neg": 0.028,
+    "frustration_density": 1.5996,
+    "top_tools_sentiment": {
+      "claude code": 0.4329,
+      "claude": 0.5287
+    }
+  },
+  {
+    "youtube_id": "khcMErjUB8k",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.132,
+    "sentiment_neg": 0.024,
+    "frustration_density": 1.1773,
+    "top_tools_sentiment": {
+      "cursor": 0.1352
+    }
+  },
+  {
+    "youtube_id": "kjSGc7uwDo8",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.136,
+    "sentiment_neg": 0.016,
+    "frustration_density": 1.3879,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "kmV-qg4uoNI",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.091,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.1845,
+    "top_tools_sentiment": {
+      "claude code": 0.5267,
+      "claude": 0.5267,
+      "continue": 0.6662
+    }
+  },
+  {
+    "youtube_id": "knDDGYHnnSI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.014,
+    "frustration_density": 0.9718,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "knH3fmGAteQ",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.183,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.5604,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "ksgLoPxEQzM",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.006,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "claude": 0.5789
+    }
+  },
+  {
+    "youtube_id": "kv-QAuKWllQ",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.2,
+    "sentiment_neg": 0.057,
+    "frustration_density": 2.526,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "kwnCvA9l-TY",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.164,
+    "sentiment_neg": 0.09,
+    "frustration_density": 1.6393,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "l614N5W60ls",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.128,
+    "sentiment_neg": 0.009,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "lArgRvBV3tQ",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.136,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.4749,
+    "top_tools_sentiment": {
+      "cursor": 0.2594,
+      "claude": 0.8765,
+      "continue": 0.885
+    }
+  },
+  {
+    "youtube_id": "lFMKXnpbhpQ",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.128,
+    "sentiment_neg": 0.038,
+    "frustration_density": 0.9289,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "lG_8rgQqxfc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.213,
+    "sentiment_neg": 0.048,
+    "frustration_density": 1.7276,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "lY1iFbDPRlw",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.141,
+    "sentiment_neg": 0.011,
+    "frustration_density": 1.0672,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "liG97YXaTSA",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.176,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.8772,
+    "top_tools_sentiment": {
+      "claude": 0.9839
+    }
+  },
+  {
+    "youtube_id": "lp0pswT_FEI",
+    "sentiment_compound": 0.9989,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.034,
+    "frustration_density": 1.5576,
+    "top_tools_sentiment": {
+      "continue": -0.4754
+    }
+  },
+  {
+    "youtube_id": "m0dxZ-NDKHo",
+    "sentiment_compound": 0.9994,
+    "sentiment_pos": 0.071,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.8199,
+    "top_tools_sentiment": {
+      "continue": 0.1779
+    }
+  },
+  {
+    "youtube_id": "m6MF1OR_9kM",
+    "sentiment_compound": 0.9994,
+    "sentiment_pos": 0.083,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "mHzJhXppwUA",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.106,
+    "sentiment_neg": 0.035,
+    "frustration_density": 0.6768,
+    "top_tools_sentiment": {
+      "cursor": 0.1499
+    }
+  },
+  {
+    "youtube_id": "mQ7_Zje7WKE",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.128,
+    "sentiment_neg": 0.024,
+    "frustration_density": 3.1679,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "mWKYvT9Lc50",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.109,
+    "sentiment_neg": 0.025,
+    "frustration_density": 2.3769,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "mdEh4lBO_R0",
+    "sentiment_compound": 0.9988,
+    "sentiment_pos": 0.199,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "mpzktdYTcdE",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.145,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.9625,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "n0qemluQDtQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.159,
+    "sentiment_neg": 0.019,
+    "frustration_density": 1.3981,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "n6wHJDqlS1I",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.172,
+    "sentiment_neg": 0.059,
+    "frustration_density": 0.2238,
+    "top_tools_sentiment": {
+      "bolt": 0.5859
+    }
+  },
+  {
+    "youtube_id": "n991Yxo1aOI",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.157,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.8146,
+    "top_tools_sentiment": {
+      "codex": 0.8481
+    }
+  },
+  {
+    "youtube_id": "n9rjuBuShko",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.144,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "copilot": 0.7506
+    }
+  },
+  {
+    "youtube_id": "nZEaxaKmTG0",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.113,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.8718,
+    "top_tools_sentiment": {
+      "codex": 0.5009
+    }
+  },
+  {
+    "youtube_id": "nbZzSC5A6hs",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.031,
+    "frustration_density": 1.2666,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "nnktgWtfJHE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.02,
+    "frustration_density": 1.0638,
+    "top_tools_sentiment": {
+      "cursor": 0.6715,
+      "claude": 0.6539,
+      "windsurf": 0.8008
+    }
+  },
+  {
+    "youtube_id": "nxuTVd7v7dg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.138,
+    "sentiment_neg": 0.025,
+    "frustration_density": 1.7403,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "o15AaYl7Wu0",
+    "sentiment_compound": 0.9993,
+    "sentiment_pos": 0.073,
+    "sentiment_neg": 0.035,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.8462
+    }
+  },
+  {
+    "youtube_id": "o3gmwzo-Mik",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.165,
+    "sentiment_neg": 0.064,
+    "frustration_density": 1.5783,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "o4scJaQgnFA",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.3433,
+    "top_tools_sentiment": {
+      "continue": 0.8176
+    }
+  },
+  {
+    "youtube_id": "oJz4wveQ4oM",
+    "sentiment_compound": 0.9942,
+    "sentiment_pos": 0.084,
+    "sentiment_neg": 0.051,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.383
+    }
+  },
+  {
+    "youtube_id": "o_LRtAomJCs",
+    "sentiment_compound": 0.999,
+    "sentiment_pos": 0.098,
+    "sentiment_neg": 0.05,
+    "frustration_density": 4.025,
+    "top_tools_sentiment": {
+      "cursor": 0.9501
+    }
+  },
+  {
+    "youtube_id": "o_hhkJtlbSs",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.153,
+    "sentiment_neg": 0.04,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cursor": 0.3612
+    }
+  },
+  {
+    "youtube_id": "of-SV35YqvY",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.115,
+    "sentiment_neg": 0.017,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": 0.0
+    }
+  },
+  {
+    "youtube_id": "p1CmPZ2j6Lk",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.167,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.3525,
+    "top_tools_sentiment": {
+      "codex": 0.5606
+    }
+  },
+  {
+    "youtube_id": "pIPtpBZ6TKk",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.125,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.8087,
+    "top_tools_sentiment": {
+      "continue": 0.5211
+    }
+  },
+  {
+    "youtube_id": "pP_dSNz_EdQ",
+    "sentiment_compound": 0.999,
+    "sentiment_pos": 0.092,
+    "sentiment_neg": 0.033,
+    "frustration_density": 1.5322,
+    "top_tools_sentiment": {
+      "cursor": 0.0,
+      "claude": 0.3163
+    }
+  },
+  {
+    "youtube_id": "pPvoLjYj_mY",
+    "sentiment_compound": 0.997,
+    "sentiment_pos": 0.091,
+    "sentiment_neg": 0.053,
+    "frustration_density": 0.6109,
+    "top_tools_sentiment": {
+      "continue": 0.296
+    }
+  },
+  {
+    "youtube_id": "pQz-PgA1eJw",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.1,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.8551,
+    "top_tools_sentiment": {
+      "codex": 0.3063
+    }
+  },
+  {
+    "youtube_id": "pRM_P6UfdIc",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.189,
+    "sentiment_neg": 0.043,
+    "frustration_density": 1.0435,
+    "top_tools_sentiment": {
+      "continue": 0.7641
+    }
+  },
+  {
+    "youtube_id": "pSqpC7fFLZA",
+    "sentiment_compound": 0.9983,
+    "sentiment_pos": 0.107,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "pZ4DIH2BVqg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.3192,
+    "top_tools_sentiment": {
+      "continue": 0.6645
+    }
+  },
+  {
+    "youtube_id": "pijYURicI1Y",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.121,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "pj_hKFhnJCw",
+    "sentiment_compound": 0.9976,
+    "sentiment_pos": 0.091,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "prttz9_1XDc",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.034,
+    "frustration_density": 0.8133,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "px2e2OOS2Sk",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.145,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.4651,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "pzmbleiOfCM",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.104,
+    "sentiment_neg": 0.032,
+    "frustration_density": 2.3828,
+    "top_tools_sentiment": {
+      "continue": 0.9074
+    }
+  },
+  {
+    "youtube_id": "q2nHsJVy4FE",
+    "sentiment_compound": 0.9994,
+    "sentiment_pos": 0.074,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.3428,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "q8zoXAbmJdI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.149,
+    "sentiment_neg": 0.021,
+    "frustration_density": 1.3175,
+    "top_tools_sentiment": {
+      "continue": 0.5362
+    }
+  },
+  {
+    "youtube_id": "qBHfQT3YtyY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.137,
+    "sentiment_neg": 0.044,
+    "frustration_density": 1.4514,
+    "top_tools_sentiment": {
+      "continue": 0.9329
+    }
+  },
+  {
+    "youtube_id": "qLqttdO33UM",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.112,
+    "sentiment_neg": 0.04,
+    "frustration_density": 0.7968,
+    "top_tools_sentiment": {
+      "codex": 0.296
+    }
+  },
+  {
+    "youtube_id": "q_ixa5EW8DY",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.113,
+    "sentiment_neg": 0.026,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "qaJXBMwUkoE",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.135,
+    "sentiment_neg": 0.012,
+    "frustration_density": 1.8293,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "qdmxApz3EJI",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.139,
+    "sentiment_neg": 0.054,
+    "frustration_density": 1.2478,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "qeDPKbWjsuk",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.086,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.2451,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "qpPgCA664xw",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.028,
+    "frustration_density": 0.3802,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "qpmZID27t98",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.182,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.3759,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "qqXdLf3wy1E",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.11,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.6205,
+    "top_tools_sentiment": {
+      "continue": 0.5984
+    }
+  },
+  {
+    "youtube_id": "r0AG44qYKsI",
+    "sentiment_compound": 0.9861,
+    "sentiment_pos": 0.068,
+    "sentiment_neg": 0.005,
+    "frustration_density": 3.663,
+    "top_tools_sentiment": {
+      "codex": 0.34
+    }
+  },
+  {
+    "youtube_id": "rD23-VZZHOo",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.189,
+    "sentiment_neg": 0.031,
+    "frustration_density": 0.3542,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "rT2Del5pwg4",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.137,
+    "sentiment_neg": 0.041,
+    "frustration_density": 2.6178,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "rcsliSIy_YU",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.12,
+    "sentiment_neg": 0.029,
+    "frustration_density": 0.8082,
+    "top_tools_sentiment": {
+      "cursor": 0.6387,
+      "copilot": 0.8282,
+      "github copilot": 0.7937,
+      "continue": -0.1619
+    }
+  },
+  {
+    "youtube_id": "rgjF5o2Qjsc",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.133,
+    "sentiment_neg": 0.036,
+    "frustration_density": 0.6053,
+    "top_tools_sentiment": {
+      "cursor": 0.5987,
+      "copilot": 0.1352,
+      "lovable": 0.7223
+    }
+  },
+  {
+    "youtube_id": "rmvDxxNubIg",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.055,
+    "frustration_density": 1.3739,
+    "top_tools_sentiment": {
+      "cursor": -0.1501,
+      "claude": 0.3527,
+      "codex": -0.2976
+    }
+  },
+  {
+    "youtube_id": "ro5HkZvzfiQ",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.124,
+    "sentiment_neg": 0.025,
+    "frustration_density": 1.7472,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "s8RM8uYxkoY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.157,
+    "sentiment_neg": 0.032,
+    "frustration_density": 1.6741,
+    "top_tools_sentiment": {
+      "cursor": 0.9761,
+      "bolt": 0.7032
+    }
+  },
+  {
+    "youtube_id": "sKiTUuEV1rw",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.141,
+    "sentiment_neg": 0.021,
+    "frustration_density": 0.4377,
+    "top_tools_sentiment": {
+      "copilot": 0.5442,
+      "github copilot": 0.5538,
+      "continue": 0.6309
+    }
+  },
+  {
+    "youtube_id": "sRpqPgKeXNk",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.135,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "claude": 0.631,
+      "continue": 0.7312
+    }
+  },
+  {
+    "youtube_id": "sXXl3YMU7ZI",
+    "sentiment_compound": 0.9992,
+    "sentiment_pos": 0.149,
+    "sentiment_neg": 0.044,
+    "frustration_density": 0.885,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "sYgE4ppDFOQ",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.097,
+    "sentiment_neg": 0.027,
+    "frustration_density": 0.3534,
+    "top_tools_sentiment": {
+      "continue": -0.6059
+    }
+  },
+  {
+    "youtube_id": "sl3icG-IjHo",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.125,
+    "sentiment_neg": 0.021,
+    "frustration_density": 1.4045,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "sn79oS4MZFI",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.116,
+    "sentiment_neg": 0.027,
+    "frustration_density": 1.8427,
+    "top_tools_sentiment": {
+      "cursor": 0.9542,
+      "claude": 0.4326,
+      "windsurf": 0.9388,
+      "codex": 0.9584,
+      "continue": 0.5795
+    }
+  },
+  {
+    "youtube_id": "spvXj9tnWAQ",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.159,
+    "sentiment_neg": 0.028,
+    "frustration_density": 0.8688,
+    "top_tools_sentiment": {
+      "continue": 0.6747
+    }
+  },
+  {
+    "youtube_id": "tHJSZ1-ZqcA",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.159,
+    "sentiment_neg": 0.02,
+    "frustration_density": 0.6392,
+    "top_tools_sentiment": {
+      "copilot": 0.5596,
+      "github copilot": 0.6759
+    }
+  },
+  {
+    "youtube_id": "tHN44yJoeS8",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.185,
+    "sentiment_neg": 0.044,
+    "frustration_density": 0.9762,
+    "top_tools_sentiment": {
+      "continue": 0.5367
+    }
+  },
+  {
+    "youtube_id": "tOou_GJ9Ddk",
+    "sentiment_compound": 0.9989,
+    "sentiment_pos": 0.135,
+    "sentiment_neg": 0.055,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "tQTB4MU_z8w",
+    "sentiment_compound": 0.9993,
+    "sentiment_pos": 0.085,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.3855,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "tYCu_57jzL8",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.081,
+    "sentiment_neg": 0.01,
+    "frustration_density": 0.2485,
+    "top_tools_sentiment": {
+      "cursor": 0.6461,
+      "claude": 0.4126
+    }
+  },
+  {
+    "youtube_id": "tbDDYKRFjhk",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.113,
+    "sentiment_neg": 0.035,
+    "frustration_density": 0.3451,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "tzRvcTEapzo",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.204,
+    "sentiment_neg": 0.026,
+    "frustration_density": 0.6576,
+    "top_tools_sentiment": {
+      "continue": 0.6535
+    }
+  },
+  {
+    "youtube_id": "u3NofYYstaY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.231,
+    "sentiment_neg": 0.005,
+    "frustration_density": 0.8167,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "u825uxb7LnA",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.12,
+    "sentiment_neg": 0.031,
+    "frustration_density": 0.8501,
+    "top_tools_sentiment": {
+      "cursor": 0.6901,
+      "windsurf": 0.6901,
+      "continue": 0.7717
+    }
+  },
+  {
+    "youtube_id": "uFPAtKIN-FQ",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.076,
+    "sentiment_neg": 0.015,
+    "frustration_density": 0.3501,
+    "top_tools_sentiment": {
+      "cursor": 0.3913
+    }
+  },
+  {
+    "youtube_id": "uLrOI65XbDw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.15,
+    "sentiment_neg": 0.03,
+    "frustration_density": 1.7452,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "uhoPM-ABuV0",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.116,
+    "sentiment_neg": 0.009,
+    "frustration_density": 0.2441,
+    "top_tools_sentiment": {
+      "copilot": 0.6127,
+      "github copilot": 0.5947,
+      "continue": 0.5321
+    }
+  },
+  {
+    "youtube_id": "uiq95JYpBGY",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.044,
+    "frustration_density": 1.611,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "utTqdQpe39A",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.039,
+    "frustration_density": 0.8935,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "utxVvGJ4bcg",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.128,
+    "sentiment_neg": 0.02,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "amazon q": 0.4114
+    }
+  },
+  {
+    "youtube_id": "v3u8xc0zLec",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.024,
+    "frustration_density": 0.6579,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "vNssL4u5jb8",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.12,
+    "sentiment_neg": 0.023,
+    "frustration_density": 2.6638,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "vRFqbEzzDsI",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.014,
+    "frustration_density": 0.1288,
+    "top_tools_sentiment": {
+      "continue": 0.4487
+    }
+  },
+  {
+    "youtube_id": "vW8wLsb3Nnc",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.139,
+    "sentiment_neg": 0.022,
+    "frustration_density": 0.5579,
+    "top_tools_sentiment": {
+      "claude": 0.3716
+    }
+  },
+  {
+    "youtube_id": "w7IMuYsBNr8",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.099,
+    "sentiment_neg": 0.035,
+    "frustration_density": 0.3768,
+    "top_tools_sentiment": {
+      "codex": 0.6362
+    }
+  },
+  {
+    "youtube_id": "w9u11ioHGA0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.18,
+    "sentiment_neg": 0.046,
+    "frustration_density": 2.734,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "wAQK7O3WGEE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.127,
+    "sentiment_neg": 0.034,
+    "frustration_density": 0.8894,
+    "top_tools_sentiment": {
+      "devin": 0.8946,
+      "codex": 0.6514
+    }
+  },
+  {
+    "youtube_id": "wE1ZCmCLP5g",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.221,
+    "sentiment_neg": 0.014,
+    "frustration_density": 0.449,
+    "top_tools_sentiment": {
+      "continue": 0.8871
+    }
+  },
+  {
+    "youtube_id": "wFTVEDYVJT0",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.123,
+    "sentiment_neg": 0.017,
+    "frustration_density": 0.6873,
+    "top_tools_sentiment": {
+      "cursor": 0.5531,
+      "claude code": 0.9438,
+      "claude": 0.0569,
+      "amazon q": 0.8188,
+      "continue": 0.6017
+    }
+  },
+  {
+    "youtube_id": "wHhlvcQgi9M",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.115,
+    "sentiment_neg": 0.031,
+    "frustration_density": 2.3158,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "wJwTlvb_TSo",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.033,
+    "frustration_density": 1.1287,
+    "top_tools_sentiment": {
+      "cursor": 0.6131,
+      "devin": 0.3818,
+      "continue": 0.5994
+    }
+  },
+  {
+    "youtube_id": "wNH3q9pqn0U",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.169,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.3392,
+    "top_tools_sentiment": {
+      "copilot": 0.6288
+    }
+  },
+  {
+    "youtube_id": "wRJD0inpmjU",
+    "sentiment_compound": 0.9995,
+    "sentiment_pos": 0.1,
+    "sentiment_neg": 0.042,
+    "frustration_density": 0.3511,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "wVl6ZjELpBk",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.121,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.3672,
+    "top_tools_sentiment": {
+      "cursor": 0.7268,
+      "codex": 0.5323
+    }
+  },
+  {
+    "youtube_id": "wWRRs2zBr5I",
+    "sentiment_compound": 0.9881,
+    "sentiment_pos": 0.077,
+    "sentiment_neg": 0.005,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "wXVvfFMTyzY",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.151,
+    "sentiment_neg": 0.02,
+    "frustration_density": 0.7364,
+    "top_tools_sentiment": {
+      "cursor": 0.5426,
+      "claude": 0.6915,
+      "continue": 0.924
+    }
+  },
+  {
+    "youtube_id": "wsFd22SL1s8",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.14,
+    "sentiment_neg": 0.035,
+    "frustration_density": 0.1552,
+    "top_tools_sentiment": {
+      "cursor": 0.8663,
+      "claude": 0.6062,
+      "windsurf": 0.8663,
+      "continue": 0.9041
+    }
+  },
+  {
+    "youtube_id": "wt8gzWR6auQ",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.151,
+    "sentiment_neg": 0.012,
+    "frustration_density": 0.6614,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "x-8pBqWiTzk",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.014,
+    "frustration_density": 0.7249,
+    "top_tools_sentiment": {
+      "cursor": -0.4404,
+      "claude": 0.8595,
+      "continue": 0.874
+    }
+  },
+  {
+    "youtube_id": "x8HbIJh2wpQ",
+    "sentiment_compound": 0.9988,
+    "sentiment_pos": 0.156,
+    "sentiment_neg": 0.016,
+    "frustration_density": 2.849,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "xAfp-znTRx8",
+    "sentiment_compound": 0.0,
+    "sentiment_pos": 0.0,
+    "sentiment_neg": 0.0,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "xJXm4Wcw4m8",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.118,
+    "sentiment_neg": 0.053,
+    "frustration_density": 0.3194,
+    "top_tools_sentiment": {
+      "continue": 0.3836
+    }
+  },
+  {
+    "youtube_id": "x_1EumTaXeE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.149,
+    "sentiment_neg": 0.049,
+    "frustration_density": 0.8792,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "xhQfRSueFZI",
+    "sentiment_compound": 0.9993,
+    "sentiment_pos": 0.159,
+    "sentiment_neg": 0.012,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "xnXqpUW_Kp8",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.168,
+    "sentiment_neg": 0.023,
+    "frustration_density": 0.5485,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "xq9sz5MksVI",
+    "sentiment_compound": 0.9988,
+    "sentiment_pos": 0.086,
+    "sentiment_neg": 0.025,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "continue": -0.5204
+    }
+  },
+  {
+    "youtube_id": "xz0-brt56L8",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.3532,
+    "top_tools_sentiment": {
+      "copilot": 0.9559
+    }
+  },
+  {
+    "youtube_id": "xzJdSi2Tsqw",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.131,
+    "sentiment_neg": 0.026,
+    "frustration_density": 0.6373,
+    "top_tools_sentiment": {
+      "claude": 0.2732
+    }
+  },
+  {
+    "youtube_id": "xzXdLRUyjUg",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.098,
+    "sentiment_neg": 0.012,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "y-UGrYbJsJk",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.199,
+    "sentiment_neg": 0.026,
+    "frustration_density": 1.1866,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "y2Drx0SDZLo",
+    "sentiment_compound": 0.9989,
+    "sentiment_pos": 0.084,
+    "sentiment_neg": 0.015,
+    "frustration_density": 1.0852,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "y6L5RkEqQ8g",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.19,
+    "sentiment_neg": 0.012,
+    "frustration_density": 1.0482,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "y9YQc9a3gNw",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.134,
+    "sentiment_neg": 0.034,
+    "frustration_density": 0.4531,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "yASxPZ-tZe0",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.023,
+    "frustration_density": 2.1763,
+    "top_tools_sentiment": {
+      "devin": 0.1406
+    }
+  },
+  {
+    "youtube_id": "yG5d5UaGz1M",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.214,
+    "sentiment_neg": 0.044,
+    "frustration_density": 1.0297,
+    "top_tools_sentiment": {
+      "cursor": 0.96,
+      "bolt": 0.873
+    }
+  },
+  {
+    "youtube_id": "yJHw33cVeHo",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.216,
+    "sentiment_neg": 0.011,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "cursor": 0.968,
+      "devin": 0.9882,
+      "continue": 0.9041
+    }
+  },
+  {
+    "youtube_id": "yLa3i3rAdEE",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.13,
+    "sentiment_neg": 0.033,
+    "frustration_density": 0.8097,
+    "top_tools_sentiment": {
+      "copilot": 0.6543,
+      "codex": 0.4789,
+      "continue": 0.6187
+    }
+  },
+  {
+    "youtube_id": "ySYLsoAhXmg",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.163,
+    "sentiment_neg": 0.023,
+    "frustration_density": 2.0753,
+    "top_tools_sentiment": {
+      "copilot": 0.5858
+    }
+  },
+  {
+    "youtube_id": "yYxr6LdXNWM",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.104,
+    "sentiment_neg": 0.044,
+    "frustration_density": 1.2438,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "ya_9_niq2as",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.126,
+    "sentiment_neg": 0.029,
+    "frustration_density": 1.7567,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "yj-wSRJwrrc",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.128,
+    "sentiment_neg": 0.025,
+    "frustration_density": 1.1179,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "ypyvj_56sBU",
+    "sentiment_compound": 0.9945,
+    "sentiment_pos": 0.156,
+    "sentiment_neg": 0.029,
+    "frustration_density": 5.4446,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "zHYQZFy0UVk",
+    "sentiment_compound": 0.9989,
+    "sentiment_pos": 0.102,
+    "sentiment_neg": 0.016,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "zK9lYrLbjSg",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.175,
+    "sentiment_neg": 0.019,
+    "frustration_density": 0.8582,
+    "top_tools_sentiment": {
+      "cursor": 0.9118,
+      "claude": 0.9029,
+      "continue": 0.821
+    }
+  },
+  {
+    "youtube_id": "zM9RYqCcioM",
+    "sentiment_compound": 0.9997,
+    "sentiment_pos": 0.101,
+    "sentiment_neg": 0.038,
+    "frustration_density": 0.8078,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "zMXKhhwiCIc",
+    "sentiment_compound": 0.9996,
+    "sentiment_pos": 0.105,
+    "sentiment_neg": 0.014,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "claude": 0.6956,
+      "codex": 0.5106,
+      "continue": 0.872
+    }
+  },
+  {
+    "youtube_id": "z_Xh2MzqKDM",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.119,
+    "sentiment_neg": 0.008,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "claude": 0.5789
+    }
+  },
+  {
+    "youtube_id": "zeAyuLc_f3Q",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.118,
+    "sentiment_neg": 0.017,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "zfvEMNmVlNY",
+    "sentiment_compound": 0.9973,
+    "sentiment_pos": 0.088,
+    "sentiment_neg": 0.048,
+    "frustration_density": 0.0,
+    "top_tools_sentiment": {
+      "claude": 0.8834,
+      "continue": 0.7579
+    }
+  },
+  {
+    "youtube_id": "zl4EdALzktU",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.229,
+    "sentiment_neg": 0.039,
+    "frustration_density": 1.0977,
+    "top_tools_sentiment": {
+      "claude": 0.9467
+    }
+  },
+  {
+    "youtube_id": "zlZz0mDF2eg",
+    "sentiment_compound": 0.9998,
+    "sentiment_pos": 0.117,
+    "sentiment_neg": 0.018,
+    "frustration_density": 0.7,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "zuMw0pkPXpU",
+    "sentiment_compound": 0.9999,
+    "sentiment_pos": 0.104,
+    "sentiment_neg": 0.011,
+    "frustration_density": 0.8425,
+    "top_tools_sentiment": {}
+  },
+  {
+    "youtube_id": "zwItokY087U",
+    "sentiment_compound": 1.0,
+    "sentiment_pos": 0.22,
+    "sentiment_neg": 0.039,
+    "frustration_density": 1.1735,
+    "top_tools_sentiment": {
+      "copilot": 0.802
+    }
+  }
+]

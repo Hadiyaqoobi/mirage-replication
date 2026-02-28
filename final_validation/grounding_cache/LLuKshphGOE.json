@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "So we need to give them the right information in the context window and kind of limit and give it moving up as high as possible.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence for a Phantom Environment Bug, but mentions the importance of giving AI models the right information in the context window. However, this is more related to Context Amnesia than a Phantom Environment Bug.",
+  "youtube_id": "LLuKshphGOE",
+  "title": "Context Engineering: Connecting the Dots with Graphs — Stephen Chin, Neo4j",
+  "elapsed_s": 11.2
+}

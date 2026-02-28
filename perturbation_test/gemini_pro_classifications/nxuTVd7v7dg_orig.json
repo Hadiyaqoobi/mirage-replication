@@ -1,0 +1,37 @@
+{
+  "video_metadata": {
+    "agent_used": "Gemini Live",
+    "primary_language_or_framework": "Python / PipeCat"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI forgot it had just told the user a specific joke. When the user interrupted a story and asked for a 'new joke', the AI repeated the exact same joke it had told moments before."
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "nxuTVd7v7dg",
+    "variant": "original",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  }
+}

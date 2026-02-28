@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "And really even for simple tasks such as instruction following, LLMs alone are no longer enough.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The speaker discusses the limitations of using language models (LLMs) alone for simple tasks like instruction following, but does not provide direct evidence of context amnesia. The quote provided is a general statement about LLMs, rather than a specific example of an AI agent forgetting context.",
+  "youtube_id": "Th5e4h-oVmc",
+  "title": "Real AI Agents Need Planning, Not Just Prompting - Yuval Belfer",
+  "elapsed_s": 10.4
+}

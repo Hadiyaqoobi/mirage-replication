@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude Code",
+    "primary_language_or_framework": "TypeScript"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI (Claude Code) did not adhere to the developer's specific preferences and architectural choices for building a CLI, requiring extensive manual steering and correction.",
+      "developer_frustration_quote": "And with command right now, we are also using Claude, but it's kind of like, I have to steer it so much that I kind of feel like it should be learning from me."
+    }
+  },
+  "_source": {
+    "youtube_id": "kWOQS3XPZ10",
+    "title": "Developing Taste in Coding Agents: Applied Meta Neuro-Symbolic RL — Ahmad Awais, CommandCode",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 5333,
+    "output_tokens": 303,
+    "total_tokens": 5636
+  }
+}

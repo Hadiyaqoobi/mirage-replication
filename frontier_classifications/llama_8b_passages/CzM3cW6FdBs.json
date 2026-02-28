@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Database Schema",
+      "description": "The AI silently broke the database schema while trying to fix something else."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer stopped trusting the AI because it was not producing the desired results.",
+      "developer_frustration_quote": "I have to go back and do this manually because the AI is not working as expected."
+    }
+  },
+  "_source": {
+    "youtube_id": "CzM3cW6FdBs",
+    "title": "Agentic GraphRAG: Simplifying Retrieval Across Structured & Unstructured Data — Zach Blumenfeld",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

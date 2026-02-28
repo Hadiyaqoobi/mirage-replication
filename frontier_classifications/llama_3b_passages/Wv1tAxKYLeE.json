@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The AI tried to fix code when the real issue was the environment (e.g., server reboot needed, bad DB state, occupied port)."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": "The AI silently broke the database schema."
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI forgot to consider the impact of JD factors on the foundational model's knowledge."
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "Wv1tAxKYLeE",
+    "title": "The Billable Hour is Dead; Long Live the Billable Hour — Kevin Madura + Mo Bhasin, Alix Partners",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

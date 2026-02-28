@@ -1,0 +1,42 @@
+{
+  "video_metadata": {
+    "agent_used": "OpenAI operator",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI forgot multiple constraints: the specific airlines (United, JetBlue, American), the need to avoid rush hour traffic, and the requirement for specific seat selection."
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The agent failed to find a suitable flight that met the user's specified constraints across two attempts, ignoring rules about airlines, traffic, and seat selection.",
+      "developer_frustration_quote": "that's a pretty frustrating experience."
+    }
+  },
+  "_source": {
+    "youtube_id": "HS5a8VIKsvA",
+    "title": "Navigating AI’s Frontier in 2025 - Grace Isford, Lux Capital",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  },
+  "_usage": {
+    "input_tokens": 954,
+    "output_tokens": 303,
+    "total_tokens": 2274
+  }
+}

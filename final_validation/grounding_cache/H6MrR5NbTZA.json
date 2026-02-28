@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "We were seeing within our own organization a lot of developers adopting AI tools, but we were also seeing a problem. AI can hallucinate, it can make mistakes, and almost more scarily, it can make security vulnerabilities.",
+    "quote_start_position": 246
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug, but there is some indirect mention of AI tools causing problems. The Context Amnesia classification is verified through the speaker's discussion of their own organization's experience with AI tools.",
+  "youtube_id": "H6MrR5NbTZA",
+  "title": "Don’t get one-shotted: Use AI to test, review, merge, and deploy code — Tomas Reimers, Graphite",
+  "elapsed_s": 11.0
+}

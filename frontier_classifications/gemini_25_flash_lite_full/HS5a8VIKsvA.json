@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI agent failed to meet specific, complex user requirements for booking a flight, including preferences for airlines, price, seat selection, and avoiding rush hour traffic, leading to frustration and a need for manual intervention.",
+      "developer_frustration_quote": "And ultimately, I also couldn't even pick my seat, so didn't really work out based on my prompts earlier."
+    }
+  },
+  "_source": {
+    "youtube_id": "HS5a8VIKsvA",
+    "title": "Navigating AI’s Frontier in 2025 - Grace Isford, Lux Capital",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4543,
+    "output_tokens": 296,
+    "total_tokens": 4839
+  }
+}

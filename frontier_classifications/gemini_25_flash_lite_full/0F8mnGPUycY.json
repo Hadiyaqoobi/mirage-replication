@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": "React"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI's output was not working as expected, specifically it generated code with a bug that allowed a user to give away all their money, and in debt scenarios, it would reset the balance to zero.",
+      "developer_frustration_quote": "It was pretty funny because like the bugs are really bad. You could actually, there was a button where you could give away all your money. And if you were in debt, it would just like negate it and make you make your balance go to zero again."
+    }
+  },
+  "_source": {
+    "youtube_id": "0F8mnGPUycY",
+    "title": "On Curiosity — Sharif Shameem, Lexica",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4794,
+    "output_tokens": 325,
+    "total_tokens": 5119
+  }
+}

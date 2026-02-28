@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The lifeblood of machine learning is data. Good quality data at scale.",
+      "developer_frustration_quote": "You need a lot of metadata. You need a lot of query expansion, synonyms. You need spell checking."
+    }
+  },
+  "_source": {
+    "youtube_id": "2vlCqD6igVA",
+    "title": "Recsys Keynote: Improving Recommendation Systems & Search in the Age of LLMs - Eugene Yan, Amazon",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

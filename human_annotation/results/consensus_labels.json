@@ -1,0 +1,1852 @@
+{
+  "P001": {
+    "passage_id": "P001",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P002": {
+    "passage_id": "P002",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P003": {
+    "passage_id": "P003",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P004": {
+    "passage_id": "P004",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P005": {
+    "passage_id": "P005",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P006": {
+    "passage_id": "P006",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P007": {
+    "passage_id": "P007",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": null,
+        "status": "disagreement"
+      }
+    }
+  },
+  "P008": {
+    "passage_id": "P008",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 1,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P009": {
+    "passage_id": "P009",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P011": {
+    "passage_id": "P011",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P012": {
+    "passage_id": "P012",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": null,
+        "status": "disagreement"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P013": {
+    "passage_id": "P013",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P014": {
+    "passage_id": "P014",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 1,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P015": {
+    "passage_id": "P015",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P016": {
+    "passage_id": "P016",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P017": {
+    "passage_id": "P017",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P018": {
+    "passage_id": "P018",
+    "modes": {
+      "death_loops": {
+        "value": 1,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 1,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P019": {
+    "passage_id": "P019",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P020": {
+    "passage_id": "P020",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P021": {
+    "passage_id": "P021",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P022": {
+    "passage_id": "P022",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P023": {
+    "passage_id": "P023",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P024": {
+    "passage_id": "P024",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P025": {
+    "passage_id": "P025",
+    "modes": {
+      "death_loops": {
+        "value": null,
+        "status": "disagreement"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P026": {
+    "passage_id": "P026",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P027": {
+    "passage_id": "P027",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P028": {
+    "passage_id": "P028",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P029": {
+    "passage_id": "P029",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P030": {
+    "passage_id": "P030",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P031": {
+    "passage_id": "P031",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P032": {
+    "passage_id": "P032",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P033": {
+    "passage_id": "P033",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P034": {
+    "passage_id": "P034",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P035": {
+    "passage_id": "P035",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P036": {
+    "passage_id": "P036",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P037": {
+    "passage_id": "P037",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P038": {
+    "passage_id": "P038",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P039": {
+    "passage_id": "P039",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P040": {
+    "passage_id": "P040",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P041": {
+    "passage_id": "P041",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P042": {
+    "passage_id": "P042",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P043": {
+    "passage_id": "P043",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P044": {
+    "passage_id": "P044",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P045": {
+    "passage_id": "P045",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P046": {
+    "passage_id": "P046",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P047": {
+    "passage_id": "P047",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 1,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P048": {
+    "passage_id": "P048",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 1,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P049": {
+    "passage_id": "P049",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 1,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 1,
+        "status": "agreed"
+      }
+    }
+  },
+  "P050": {
+    "passage_id": "P050",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P051": {
+    "passage_id": "P051",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P052": {
+    "passage_id": "P052",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P053": {
+    "passage_id": "P053",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P054": {
+    "passage_id": "P054",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P055": {
+    "passage_id": "P055",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P056": {
+    "passage_id": "P056",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P057": {
+    "passage_id": "P057",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P058": {
+    "passage_id": "P058",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 1,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 1,
+        "status": "agreed"
+      }
+    }
+  },
+  "P059": {
+    "passage_id": "P059",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": null,
+        "status": "disagreement"
+      }
+    }
+  },
+  "P060": {
+    "passage_id": "P060",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P061": {
+    "passage_id": "P061",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P062": {
+    "passage_id": "P062",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P063": {
+    "passage_id": "P063",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P064": {
+    "passage_id": "P064",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P065": {
+    "passage_id": "P065",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P066": {
+    "passage_id": "P066",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P067": {
+    "passage_id": "P067",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P068": {
+    "passage_id": "P068",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P069": {
+    "passage_id": "P069",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P070": {
+    "passage_id": "P070",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P071": {
+    "passage_id": "P071",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P072": {
+    "passage_id": "P072",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P073": {
+    "passage_id": "P073",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P074": {
+    "passage_id": "P074",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  },
+  "P075": {
+    "passage_id": "P075",
+    "modes": {
+      "death_loops": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "phantom_environment_bugs": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "silent_regressions": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "context_amnesia": {
+        "value": 0,
+        "status": "agreed"
+      },
+      "human_bail_out": {
+        "value": 0,
+        "status": "agreed"
+      }
+    }
+  }
+}

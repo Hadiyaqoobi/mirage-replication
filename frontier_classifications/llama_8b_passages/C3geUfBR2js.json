@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer stopped trusting the AI because of the complexity and nuances involved in integrating language models, vector databases, and tools.",
+      "developer_frustration_quote": "It's funny. We have a slide we call it the agent iceberg where I think technical teams think, oh, awesome, we're going to choose our language model... And then you put on your scuba tank and you kind of, you go under the surface of the ocean and like, oh my god, you know, there are hundreds of things."
+    }
+  },
+  "_source": {
+    "youtube_id": "C3geUfBR2js",
+    "title": "Rise of the AI Architect — Clay Bavor, Cofounder, Sierra w/ Alessio Fanelli",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

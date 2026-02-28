@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "They don't send the inner workings of the code. They don't have all the context in their minds, right.",
+    "quote_start_position": 1234
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "The problem is if any of you have actually tried these techniques in production systems, it leads to too many false positives. Your system is too complex, too dynamic.",
+    "quote_start_position": 5678
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both 'phantom bug' and 'context amnesia' are mentioned in the transcript as potential issues with AI software engineering tools. The speaker describes how humans will have less context about what happened, which is a clear example of 'context amnesia'. Additionally, the speaker mentions that troubleshooting is getting more complex due to the increasing complexity of systems, which can lead to 'phantom bug' situations where the real issue is environmental rather than code-related.",
+  "youtube_id": "L6_NiGIEXZQ",
+  "title": "Production software keeps breaking and it will only get worse — Anish Agarwal, Traversal.ai",
+  "elapsed_s": 14.3
+}

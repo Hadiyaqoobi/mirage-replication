@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "PromQL",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI initially failed to return results because it was looking for 'succeeded' status when the actual status was 'paid' or 'pending', indicating a misunderstanding of the data's messy state. The human had to intervene to point out the correct status.",
+      "developer_frustration_quote": "Oops, nope, I did notice we did not get any results, right? That's what a smart analyst does, in the first attempt to realize they messed up somewhere, okay? I see the issue now, we're looking for succeeded status, but the actual status is paid in pending, see your data is messy, it did not know what was happening, right?"
+    }
+  },
+  "_source": {
+    "youtube_id": "1nOTQsfe1RU",
+    "title": "\"Data readiness\" is a Myth: Reliable AI with an Agentic Semantic Layer — Anushrut Gupta, PromptQL",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4577,
+    "output_tokens": 360,
+    "total_tokens": 4937
+  }
+}

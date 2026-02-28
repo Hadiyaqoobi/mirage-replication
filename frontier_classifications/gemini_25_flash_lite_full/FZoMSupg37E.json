@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": "TypeScript"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The demo failed to execute the stock trade due to Wi-Fi issues and configuration problems, preventing the expected user authentication and approval flow via SEBA.",
+      "developer_frustration_quote": "I love Wi-Fi, it's my favorite thing. Let's see if there isn't a way around. I can just sort of talk through this at a high level. We'll take a look at this piece of our demo. So what would have ideally happened is we would execute that trade because we have bootstrapped our middleware inside of this application. It would prompt me to log in and once I logged in, then the agent would have tokens to use on my behalf as a user. That would then execute a trade. It's not actually executing a trade."
+    }
+  },
+  "_source": {
+    "youtube_id": "FZoMSupg37E",
+    "title": "Securing Agents with Open Standards — Bobby Tiernay and Kam Sween, Auth0",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4851,
+    "output_tokens": 380,
+    "total_tokens": 5231
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "Neither a Phantom Environment Bug nor Context Amnesia is explicitly mentioned or described in the transcript.",
+  "youtube_id": "JbyictbPFV0",
+  "title": "We accidentally made an AI platform: Jamie Turner",
+  "elapsed_s": 7.9
+}

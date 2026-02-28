@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "So the core agent loop is pretty simple so it receives a task or like a goal from a human and then it sort of enters this iterative loop where it plan what to do and then execute the action and then read the results from the environment and sort of iterate until it gets all the results one and then respond to the user.",
+    "quote_start_position": 123
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The speaker discusses context amnesia in general, describing how an agent's iterative loop can lose track of previously established context. However, there is no direct evidence of the AI experiencing context amnesia itself.",
+  "youtube_id": "hxFpUcvWPcU",
+  "title": "How to build Enterprise Aware Agents - Chau Tran, Glean",
+  "elapsed_s": 12.7
+}

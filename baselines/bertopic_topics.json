@@ -1,0 +1,3116 @@
+{
+  "n_topics": 12,
+  "n_noise": 231,
+  "topics": {
+    "0": {
+      "size": 54,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.3715
+        },
+        {
+          "word": "model",
+          "score": 0.2688
+        },
+        {
+          "word": "data",
+          "score": 0.2321
+        },
+        {
+          "word": "just",
+          "score": 0.2155
+        },
+        {
+          "word": "really",
+          "score": 0.1914
+        },
+        {
+          "word": "going",
+          "score": 0.1779
+        },
+        {
+          "word": "actually",
+          "score": 0.1656
+        },
+        {
+          "word": "use",
+          "score": 0.1648
+        },
+        {
+          "word": "want",
+          "score": 0.1551
+        },
+        {
+          "word": "know",
+          "score": 0.1495
+        },
+        {
+          "word": "think",
+          "score": 0.1359
+        },
+        {
+          "word": "kind",
+          "score": 0.1359
+        },
+        {
+          "word": "models",
+          "score": 0.1359
+        },
+        {
+          "word": "right",
+          "score": 0.1289
+        },
+        {
+          "word": "search",
+          "score": 0.1241
+        }
+      ]
+    },
+    "1": {
+      "size": 17,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.3868
+        },
+        {
+          "word": "ai",
+          "score": 0.2678
+        },
+        {
+          "word": "right",
+          "score": 0.2313
+        },
+        {
+          "word": "know",
+          "score": 0.2272
+        },
+        {
+          "word": "just",
+          "score": 0.2083
+        },
+        {
+          "word": "going",
+          "score": 0.2002
+        },
+        {
+          "word": "think",
+          "score": 0.1718
+        },
+        {
+          "word": "actually",
+          "score": 0.1569
+        },
+        {
+          "word": "really",
+          "score": 0.1434
+        },
+        {
+          "word": "agents",
+          "score": 0.1285
+        },
+        {
+          "word": "agent",
+          "score": 0.1244
+        },
+        {
+          "word": "kind",
+          "score": 0.1231
+        },
+        {
+          "word": "want",
+          "score": 0.119
+        },
+        {
+          "word": "let",
+          "score": 0.1136
+        },
+        {
+          "word": "things",
+          "score": 0.1136
+        }
+      ]
+    },
+    "2": {
+      "size": 13,
+      "keywords": [
+        {
+          "word": "mcp",
+          "score": 0.4724
+        },
+        {
+          "word": "like",
+          "score": 0.2837
+        },
+        {
+          "word": "going",
+          "score": 0.2185
+        },
+        {
+          "word": "just",
+          "score": 0.2128
+        },
+        {
+          "word": "server",
+          "score": 0.1915
+        },
+        {
+          "word": "tools",
+          "score": 0.1419
+        },
+        {
+          "word": "really",
+          "score": 0.1362
+        },
+        {
+          "word": "kind",
+          "score": 0.1277
+        },
+        {
+          "word": "tool",
+          "score": 0.1263
+        },
+        {
+          "word": "servers",
+          "score": 0.1164
+        },
+        {
+          "word": "lot",
+          "score": 0.1163
+        },
+        {
+          "word": "actually",
+          "score": 0.1163
+        },
+        {
+          "word": "agent",
+          "score": 0.1121
+        },
+        {
+          "word": "use",
+          "score": 0.1106
+        },
+        {
+          "word": "think",
+          "score": 0.1106
+        }
+      ]
+    },
+    "3": {
+      "size": 16,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.3864
+        },
+        {
+          "word": "model",
+          "score": 0.3506
+        },
+        {
+          "word": "models",
+          "score": 0.2629
+        },
+        {
+          "word": "really",
+          "score": 0.1793
+        },
+        {
+          "word": "use",
+          "score": 0.174
+        },
+        {
+          "word": "just",
+          "score": 0.1633
+        },
+        {
+          "word": "open",
+          "score": 0.1607
+        },
+        {
+          "word": "right",
+          "score": 0.1607
+        },
+        {
+          "word": "going",
+          "score": 0.1501
+        },
+        {
+          "word": "ai",
+          "score": 0.1355
+        },
+        {
+          "word": "actually",
+          "score": 0.1315
+        },
+        {
+          "word": "know",
+          "score": 0.1301
+        },
+        {
+          "word": "data",
+          "score": 0.1182
+        },
+        {
+          "word": "kind",
+          "score": 0.1089
+        },
+        {
+          "word": "people",
+          "score": 0.1062
+        }
+      ]
+    },
+    "4": {
+      "size": 15,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.3783
+        },
+        {
+          "word": "just",
+          "score": 0.214
+        },
+        {
+          "word": "data",
+          "score": 0.2035
+        },
+        {
+          "word": "ai",
+          "score": 0.1989
+        },
+        {
+          "word": "want",
+          "score": 0.1808
+        },
+        {
+          "word": "really",
+          "score": 0.1703
+        },
+        {
+          "word": "things",
+          "score": 0.1477
+        },
+        {
+          "word": "time",
+          "score": 0.1447
+        },
+        {
+          "word": "cloud",
+          "score": 0.1417
+        },
+        {
+          "word": "right",
+          "score": 0.1402
+        },
+        {
+          "word": "actually",
+          "score": 0.1311
+        },
+        {
+          "word": "model",
+          "score": 0.1311
+        },
+        {
+          "word": "going",
+          "score": 0.1296
+        },
+        {
+          "word": "think",
+          "score": 0.1221
+        },
+        {
+          "word": "use",
+          "score": 0.1221
+        }
+      ]
+    },
+    "5": {
+      "size": 58,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.419
+        },
+        {
+          "word": "agent",
+          "score": 0.3266
+        },
+        {
+          "word": "going",
+          "score": 0.224
+        },
+        {
+          "word": "agents",
+          "score": 0.2218
+        },
+        {
+          "word": "just",
+          "score": 0.2052
+        },
+        {
+          "word": "really",
+          "score": 0.1535
+        },
+        {
+          "word": "right",
+          "score": 0.1444
+        },
+        {
+          "word": "think",
+          "score": 0.1358
+        },
+        {
+          "word": "want",
+          "score": 0.1354
+        },
+        {
+          "word": "use",
+          "score": 0.1301
+        },
+        {
+          "word": "know",
+          "score": 0.1275
+        },
+        {
+          "word": "uh",
+          "score": 0.1261
+        },
+        {
+          "word": "kind",
+          "score": 0.1222
+        },
+        {
+          "word": "actually",
+          "score": 0.1192
+        },
+        {
+          "word": "code",
+          "score": 0.115
+        }
+      ]
+    },
+    "6": {
+      "size": 24,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.4439
+        },
+        {
+          "word": "ai",
+          "score": 0.3397
+        },
+        {
+          "word": "just",
+          "score": 0.2364
+        },
+        {
+          "word": "know",
+          "score": 0.2066
+        },
+        {
+          "word": "really",
+          "score": 0.1936
+        },
+        {
+          "word": "right",
+          "score": 0.1796
+        },
+        {
+          "word": "think",
+          "score": 0.1684
+        },
+        {
+          "word": "going",
+          "score": 0.1601
+        },
+        {
+          "word": "actually",
+          "score": 0.1303
+        },
+        {
+          "word": "ve",
+          "score": 0.1303
+        },
+        {
+          "word": "kind",
+          "score": 0.1294
+        },
+        {
+          "word": "product",
+          "score": 0.12
+        },
+        {
+          "word": "data",
+          "score": 0.1107
+        },
+        {
+          "word": "need",
+          "score": 0.107
+        },
+        {
+          "word": "things",
+          "score": 0.1061
+        }
+      ]
+    },
+    "7": {
+      "size": 56,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.3759
+        },
+        {
+          "word": "ai",
+          "score": 0.3633
+        },
+        {
+          "word": "right",
+          "score": 0.2069
+        },
+        {
+          "word": "code",
+          "score": 0.2019
+        },
+        {
+          "word": "just",
+          "score": 0.1974
+        },
+        {
+          "word": "going",
+          "score": 0.1744
+        },
+        {
+          "word": "really",
+          "score": 0.1578
+        },
+        {
+          "word": "know",
+          "score": 0.1447
+        },
+        {
+          "word": "think",
+          "score": 0.1402
+        },
+        {
+          "word": "actually",
+          "score": 0.1289
+        },
+        {
+          "word": "want",
+          "score": 0.1199
+        },
+        {
+          "word": "need",
+          "score": 0.1185
+        },
+        {
+          "word": "agent",
+          "score": 0.1073
+        },
+        {
+          "word": "kind",
+          "score": 0.1059
+        },
+        {
+          "word": "things",
+          "score": 0.1059
+        }
+      ]
+    },
+    "8": {
+      "size": 13,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.4205
+        },
+        {
+          "word": "know",
+          "score": 0.2641
+        },
+        {
+          "word": "right",
+          "score": 0.2573
+        },
+        {
+          "word": "ai",
+          "score": 0.2237
+        },
+        {
+          "word": "just",
+          "score": 0.2136
+        },
+        {
+          "word": "think",
+          "score": 0.1867
+        },
+        {
+          "word": "going",
+          "score": 0.1867
+        },
+        {
+          "word": "really",
+          "score": 0.18
+        },
+        {
+          "word": "code",
+          "score": 0.1648
+        },
+        {
+          "word": "kind",
+          "score": 0.1396
+        },
+        {
+          "word": "rust",
+          "score": 0.1349
+        },
+        {
+          "word": "people",
+          "score": 0.1312
+        },
+        {
+          "word": "things",
+          "score": 0.1076
+        },
+        {
+          "word": "actually",
+          "score": 0.1043
+        },
+        {
+          "word": "need",
+          "score": 0.1026
+        }
+      ]
+    },
+    "9": {
+      "size": 26,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.3809
+        },
+        {
+          "word": "just",
+          "score": 0.253
+        },
+        {
+          "word": "voice",
+          "score": 0.2241
+        },
+        {
+          "word": "model",
+          "score": 0.2014
+        },
+        {
+          "word": "really",
+          "score": 0.1821
+        },
+        {
+          "word": "ai",
+          "score": 0.1742
+        },
+        {
+          "word": "want",
+          "score": 0.1567
+        },
+        {
+          "word": "think",
+          "score": 0.1532
+        },
+        {
+          "word": "voice ai",
+          "score": 0.1524
+        },
+        {
+          "word": "going",
+          "score": 0.1471
+        },
+        {
+          "word": "time",
+          "score": 0.1453
+        },
+        {
+          "word": "models",
+          "score": 0.1445
+        },
+        {
+          "word": "know",
+          "score": 0.1436
+        },
+        {
+          "word": "actually",
+          "score": 0.1375
+        },
+        {
+          "word": "speech",
+          "score": 0.1282
+        }
+      ]
+    },
+    "10": {
+      "size": 30,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.4789
+        },
+        {
+          "word": "going",
+          "score": 0.3147
+        },
+        {
+          "word": "just",
+          "score": 0.2731
+        },
+        {
+          "word": "really",
+          "score": 0.1928
+        },
+        {
+          "word": "know",
+          "score": 0.19
+        },
+        {
+          "word": "kind",
+          "score": 0.1505
+        },
+        {
+          "word": "ll",
+          "score": 0.1505
+        },
+        {
+          "word": "right",
+          "score": 0.1424
+        },
+        {
+          "word": "ai",
+          "score": 0.1362
+        },
+        {
+          "word": "actually",
+          "score": 0.1349
+        },
+        {
+          "word": "things",
+          "score": 0.1274
+        },
+        {
+          "word": "think",
+          "score": 0.1253
+        },
+        {
+          "word": "want",
+          "score": 0.1233
+        },
+        {
+          "word": "use",
+          "score": 0.1035
+        },
+        {
+          "word": "lot",
+          "score": 0.1008
+        }
+      ]
+    },
+    "11": {
+      "size": 29,
+      "keywords": [
+        {
+          "word": "like",
+          "score": 0.4694
+        },
+        {
+          "word": "ai",
+          "score": 0.2815
+        },
+        {
+          "word": "know",
+          "score": 0.2178
+        },
+        {
+          "word": "going",
+          "score": 0.2066
+        },
+        {
+          "word": "right",
+          "score": 0.2036
+        },
+        {
+          "word": "really",
+          "score": 0.1826
+        },
+        {
+          "word": "just",
+          "score": 0.1789
+        },
+        {
+          "word": "think",
+          "score": 0.1707
+        },
+        {
+          "word": "uh",
+          "score": 0.1657
+        },
+        {
+          "word": "actually",
+          "score": 0.1497
+        },
+        {
+          "word": "kind",
+          "score": 0.1452
+        },
+        {
+          "word": "people",
+          "score": 0.1355
+        },
+        {
+          "word": "want",
+          "score": 0.1085
+        },
+        {
+          "word": "lot",
+          "score": 0.1003
+        },
+        {
+          "word": "ll",
+          "score": 0.0988
+        }
+      ]
+    }
+  },
+  "assignments": [
+    {
+      "youtube_id": "-OXiljTJxQU",
+      "topic": 9
+    },
+    {
+      "youtube_id": "-T6uZYYzkWw",
+      "topic": 7
+    },
+    {
+      "youtube_id": "-cKUW6n8hBU",
+      "topic": 10
+    },
+    {
+      "youtube_id": "-hYqt8M9u_M",
+      "topic": -1
+    },
+    {
+      "youtube_id": "-mRi-B3t6fA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "-rsTkYgnNzM",
+      "topic": 1
+    },
+    {
+      "youtube_id": "-tgQa8Fzf80",
+      "topic": -1
+    },
+    {
+      "youtube_id": "-zzP0EUsZz4",
+      "topic": 9
+    },
+    {
+      "youtube_id": "08mH36_NVos",
+      "topic": 5
+    },
+    {
+      "youtube_id": "0F8mnGPUycY",
+      "topic": 8
+    },
+    {
+      "youtube_id": "0ML7ZLMdcl4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "0MqYA52iWQU",
+      "topic": 2
+    },
+    {
+      "youtube_id": "0NHCyq8bBcM",
+      "topic": 2
+    },
+    {
+      "youtube_id": "0ZPAvzhpGjw",
+      "topic": 7
+    },
+    {
+      "youtube_id": "0oTlgBfzNJ0",
+      "topic": 11
+    },
+    {
+      "youtube_id": "0tVu-V3_fFw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "0uj9lMI-sIo",
+      "topic": 0
+    },
+    {
+      "youtube_id": "0vBKv9yAQi4",
+      "topic": 11
+    },
+    {
+      "youtube_id": "12v5S1n1eOY",
+      "topic": 4
+    },
+    {
+      "youtube_id": "1B9i7FBsRVQ",
+      "topic": 5
+    },
+    {
+      "youtube_id": "1C2TdPkj6aQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "1C3sZbaxOmw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "1MVh05GDydE",
+      "topic": 7
+    },
+    {
+      "youtube_id": "1XvN5EBDnDw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "1__V4KTv_Gw",
+      "topic": 6
+    },
+    {
+      "youtube_id": "1cQlnfwmIdU",
+      "topic": 0
+    },
+    {
+      "youtube_id": "1izYWsokr9s",
+      "topic": 5
+    },
+    {
+      "youtube_id": "1nOTQsfe1RU",
+      "topic": 7
+    },
+    {
+      "youtube_id": "1oySeF37SZc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "1t-9-s1brcg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "1v9zBiZKlIY",
+      "topic": 9
+    },
+    {
+      "youtube_id": "2CXn-CByNoo",
+      "topic": 0
+    },
+    {
+      "youtube_id": "2DyHW23L6Cs",
+      "topic": 10
+    },
+    {
+      "youtube_id": "2Ey275TX4ZU",
+      "topic": 0
+    },
+    {
+      "youtube_id": "2HNSG990Ew8",
+      "topic": 11
+    },
+    {
+      "youtube_id": "2Jom-4Brg6Q",
+      "topic": 9
+    },
+    {
+      "youtube_id": "2Wtq2GvUicw",
+      "topic": 11
+    },
+    {
+      "youtube_id": "2cEGQEllBGc",
+      "topic": 7
+    },
+    {
+      "youtube_id": "2goSS66XRBk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "2p2ErKRELHM",
+      "topic": 9
+    },
+    {
+      "youtube_id": "2vlCqD6igVA",
+      "topic": 0
+    },
+    {
+      "youtube_id": "3E7VAZaTG9M",
+      "topic": 6
+    },
+    {
+      "youtube_id": "3MZS5gNElZM",
+      "topic": 7
+    },
+    {
+      "youtube_id": "3WV1vT0B0cg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "3XmFPwjG8pg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "3YGRcgZJ3yc",
+      "topic": 6
+    },
+    {
+      "youtube_id": "3YRrBFeQ1aw",
+      "topic": 7
+    },
+    {
+      "youtube_id": "3j1dHivahFQ",
+      "topic": 1
+    },
+    {
+      "youtube_id": "3jwClx0Ft2E",
+      "topic": 7
+    },
+    {
+      "youtube_id": "42q8OmAF_Gw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "4J8-D0sgU9A",
+      "topic": 5
+    },
+    {
+      "youtube_id": "4Xe_iMYxBQc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "4mRekpZpBZs",
+      "topic": 11
+    },
+    {
+      "youtube_id": "5N33E9tC400",
+      "topic": 11
+    },
+    {
+      "youtube_id": "5_QWh4LGoxg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "5eJqXtevlXg",
+      "topic": 5
+    },
+    {
+      "youtube_id": "5nOLb27hQ5w",
+      "topic": 6
+    },
+    {
+      "youtube_id": "5qNXdLbEdew",
+      "topic": -1
+    },
+    {
+      "youtube_id": "5rMc-moNVx0",
+      "topic": 5
+    },
+    {
+      "youtube_id": "5s6Q-y42ZZA",
+      "topic": 8
+    },
+    {
+      "youtube_id": "62U6FLUCPWs",
+      "topic": 0
+    },
+    {
+      "youtube_id": "640KMYtxCeI",
+      "topic": 10
+    },
+    {
+      "youtube_id": "6AVMHZPjpTQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "6NIr_cYPglk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "6Tpm4m1YxHk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "6WQYLQB0odc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "6YdPI9YbjbI",
+      "topic": 10
+    },
+    {
+      "youtube_id": "6d60zVdcCV4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "6guQG_tGt0o",
+      "topic": 5
+    },
+    {
+      "youtube_id": "6lTxD_oUjXQ",
+      "topic": 5
+    },
+    {
+      "youtube_id": "72XxWkd8Jrk",
+      "topic": 5
+    },
+    {
+      "youtube_id": "7AYUCAuFYeA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "7Dtu2bilcFs",
+      "topic": -1
+    },
+    {
+      "youtube_id": "7MiFIhlkBoE",
+      "topic": 5
+    },
+    {
+      "youtube_id": "7TnkqfX84gI",
+      "topic": 4
+    },
+    {
+      "youtube_id": "7_WhRAuP2Wg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "7e7eVtcygCM",
+      "topic": -1
+    },
+    {
+      "youtube_id": "84Vtz2IL1Ug",
+      "topic": 3
+    },
+    {
+      "youtube_id": "89NuzmKokIk",
+      "topic": 11
+    },
+    {
+      "youtube_id": "89aQ7T6cMwA",
+      "topic": 6
+    },
+    {
+      "youtube_id": "8D_VdU6DBhI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "8EQo4J2BWKw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "8RbTZl7bs5U",
+      "topic": 0
+    },
+    {
+      "youtube_id": "8SUJEqQNClw",
+      "topic": 5
+    },
+    {
+      "youtube_id": "8k848OeLc9E",
+      "topic": -1
+    },
+    {
+      "youtube_id": "8kMaTybvDUw",
+      "topic": 5
+    },
+    {
+      "youtube_id": "8rABwKRsec4",
+      "topic": 3
+    },
+    {
+      "youtube_id": "9-vGxMoUM9Y",
+      "topic": 6
+    },
+    {
+      "youtube_id": "90Ir4TMMbS0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "96G7FLab8xc",
+      "topic": 2
+    },
+    {
+      "youtube_id": "9AQOvT8LnMI",
+      "topic": 0
+    },
+    {
+      "youtube_id": "9iN-cPnp7xg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "9k3xPh-40mo",
+      "topic": 11
+    },
+    {
+      "youtube_id": "9mzfioh1Zag",
+      "topic": 4
+    },
+    {
+      "youtube_id": "9tvJ_GYJA-o",
+      "topic": 0
+    },
+    {
+      "youtube_id": "9u6xvcNJaxc",
+      "topic": 7
+    },
+    {
+      "youtube_id": "A0PxE39xaMc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "AUuktOQPWYg",
+      "topic": 3
+    },
+    {
+      "youtube_id": "AVjrkXGnF2M",
+      "topic": 11
+    },
+    {
+      "youtube_id": "AXMdSqdoGHM",
+      "topic": -1
+    },
+    {
+      "youtube_id": "AbZ4IYGbfpQ",
+      "topic": 0
+    },
+    {
+      "youtube_id": "Ahtaha9fEM0",
+      "topic": 10
+    },
+    {
+      "youtube_id": "AjLVoAu-u-Q",
+      "topic": 8
+    },
+    {
+      "youtube_id": "AvVoJBxgSQk",
+      "topic": 0
+    },
+    {
+      "youtube_id": "BS92RdBvI90",
+      "topic": -1
+    },
+    {
+      "youtube_id": "BWqB6aatreE",
+      "topic": 11
+    },
+    {
+      "youtube_id": "BZtD0yYAgCQ",
+      "topic": 9
+    },
+    {
+      "youtube_id": "Bf71xMwd-Y0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "C0ZUdFg-iTo",
+      "topic": 11
+    },
+    {
+      "youtube_id": "C13jiFWNuo8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "C1CXwRYbwuQ",
+      "topic": 3
+    },
+    {
+      "youtube_id": "C1NivhYS1sI",
+      "topic": 7
+    },
+    {
+      "youtube_id": "C3geUfBR2js",
+      "topic": 6
+    },
+    {
+      "youtube_id": "CB-4NKDYnRs",
+      "topic": 6
+    },
+    {
+      "youtube_id": "CCsWZ5bJlO8",
+      "topic": 4
+    },
+    {
+      "youtube_id": "CEvIs9y1uog",
+      "topic": 5
+    },
+    {
+      "youtube_id": "CQGuvf6gSrM",
+      "topic": 7
+    },
+    {
+      "youtube_id": "CXsbjcrf_5g",
+      "topic": 9
+    },
+    {
+      "youtube_id": "CbiR9xS2skQ",
+      "topic": 0
+    },
+    {
+      "youtube_id": "CiMVKnX-CNI",
+      "topic": 4
+    },
+    {
+      "youtube_id": "CoaL4JZKsWI",
+      "topic": 10
+    },
+    {
+      "youtube_id": "CzM3cW6FdBs",
+      "topic": 0
+    },
+    {
+      "youtube_id": "D4Dswf-__RM",
+      "topic": 5
+    },
+    {
+      "youtube_id": "D6v5rlqUIc8",
+      "topic": 5
+    },
+    {
+      "youtube_id": "D7_ipDqhtwk",
+      "topic": 5
+    },
+    {
+      "youtube_id": "DId2KP8Ykz4",
+      "topic": 0
+    },
+    {
+      "youtube_id": "Dc3qOA9WOnE",
+      "topic": 7
+    },
+    {
+      "youtube_id": "Dc99-zTMyMg",
+      "topic": 1
+    },
+    {
+      "youtube_id": "DdaAABdAqZY",
+      "topic": 10
+    },
+    {
+      "youtube_id": "DeFF3J8T5Pk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Dj0b_cEBHBI",
+      "topic": 5
+    },
+    {
+      "youtube_id": "DjUIecgpYAo",
+      "topic": 7
+    },
+    {
+      "youtube_id": "Djv8Sp11UjI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "DuZXbinJ4Uc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "E0k9Ppq6yXY",
+      "topic": 10
+    },
+    {
+      "youtube_id": "E71YtNbCFXY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "EAfP8pDs7h4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "EUHx5ooJHuQ",
+      "topic": 5
+    },
+    {
+      "youtube_id": "EY4O9M6AsWI",
+      "topic": 4
+    },
+    {
+      "youtube_id": "EnT4Wej5M5k",
+      "topic": 7
+    },
+    {
+      "youtube_id": "EuC1GWhQdKE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "ExeD-8gFUMM",
+      "topic": 2
+    },
+    {
+      "youtube_id": "EyZiAp0pelw",
+      "topic": 9
+    },
+    {
+      "youtube_id": "FCi4jT86gSw",
+      "topic": 2
+    },
+    {
+      "youtube_id": "FDEmbYPgG-s",
+      "topic": 0
+    },
+    {
+      "youtube_id": "FWlRHPZWyHE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "FZoMSupg37E",
+      "topic": 5
+    },
+    {
+      "youtube_id": "F_RyElT_gJk",
+      "topic": 7
+    },
+    {
+      "youtube_id": "Fzb1a24hF-o",
+      "topic": -1
+    },
+    {
+      "youtube_id": "G7aSH6N7qY4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "GGxAQVbwBL4",
+      "topic": 10
+    },
+    {
+      "youtube_id": "GVbPiq3Pet0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Ghc-qalQFLw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Gi4V8viBGYQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "H6MrR5NbTZA",
+      "topic": 7
+    },
+    {
+      "youtube_id": "HIGpxVjGFBw",
+      "topic": 6
+    },
+    {
+      "youtube_id": "HN-F-OQe6j0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "HOYLZ7IVgJo",
+      "topic": 9
+    },
+    {
+      "youtube_id": "HS5a8VIKsvA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "HT4l0DeP69I",
+      "topic": 4
+    },
+    {
+      "youtube_id": "HY_JyxAZsiE",
+      "topic": 7
+    },
+    {
+      "youtube_id": "Hp4MzVTXcKw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "I8fs4omN1no",
+      "topic": 5
+    },
+    {
+      "youtube_id": "IA4lZjh9sTs",
+      "topic": 9
+    },
+    {
+      "youtube_id": "IAdZxqjZ45U",
+      "topic": 0
+    },
+    {
+      "youtube_id": "IHkyFhU6JEY",
+      "topic": 11
+    },
+    {
+      "youtube_id": "IIL2tE4n1Q0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "IQc05eCvNYE",
+      "topic": 9
+    },
+    {
+      "youtube_id": "IRp7lvBlbHs",
+      "topic": -1
+    },
+    {
+      "youtube_id": "IbJ40EwaNlM",
+      "topic": 0
+    },
+    {
+      "youtube_id": "In7K-4JZKR4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "IoiHI7p12Ao",
+      "topic": 11
+    },
+    {
+      "youtube_id": "Iw_3cRf3lnM",
+      "topic": 7
+    },
+    {
+      "youtube_id": "IxXMKT2FDRk",
+      "topic": 8
+    },
+    {
+      "youtube_id": "J-9EbJBxcbg",
+      "topic": 10
+    },
+    {
+      "youtube_id": "J3oJqan2Gv8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "J4vPq2i0QzE",
+      "topic": 7
+    },
+    {
+      "youtube_id": "JIsgyk0Paic",
+      "topic": -1
+    },
+    {
+      "youtube_id": "JV-wY5pxXLo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "JVuNPL5QO8Q",
+      "topic": -1
+    },
+    {
+      "youtube_id": "JbyictbPFV0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "JfaLQqfXqPA",
+      "topic": 3
+    },
+    {
+      "youtube_id": "JhJKgRAmfIU",
+      "topic": -1
+    },
+    {
+      "youtube_id": "JsKTQbT58BY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Jty4s9-Jb78",
+      "topic": 0
+    },
+    {
+      "youtube_id": "Ju9PeKEKb24",
+      "topic": -1
+    },
+    {
+      "youtube_id": "JvosMkuNxF8",
+      "topic": 7
+    },
+    {
+      "youtube_id": "K-iYKDMFKhE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "KJ9eZYTWS1Y",
+      "topic": -1
+    },
+    {
+      "youtube_id": "KJsUHnwSvTY",
+      "topic": 0
+    },
+    {
+      "youtube_id": "KUEmEb71vzQ",
+      "topic": 10
+    },
+    {
+      "youtube_id": "KVgbERRPU4M",
+      "topic": -1
+    },
+    {
+      "youtube_id": "KWmkMV0FNwQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Kcka7rzcxLk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "KnndhPSVF3E",
+      "topic": 9
+    },
+    {
+      "youtube_id": "L0kBWyziFlc",
+      "topic": 11
+    },
+    {
+      "youtube_id": "L6_NiGIEXZQ",
+      "topic": 7
+    },
+    {
+      "youtube_id": "L8-5ezsoI5A",
+      "topic": 8
+    },
+    {
+      "youtube_id": "L8OoYeDI_ls",
+      "topic": -1
+    },
+    {
+      "youtube_id": "LJa1SjCkYas",
+      "topic": -1
+    },
+    {
+      "youtube_id": "LLuKshphGOE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "LU9KgcZDRfY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Lcqat4iP_lE",
+      "topic": 2
+    },
+    {
+      "youtube_id": "Lko9lTGD_9U",
+      "topic": -1
+    },
+    {
+      "youtube_id": "LksXn4CLC0g",
+      "topic": 0
+    },
+    {
+      "youtube_id": "Lqq_LcBaJCc",
+      "topic": 7
+    },
+    {
+      "youtube_id": "Lue8K2jqfKk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "LxQsQ3vZDqo",
+      "topic": 0
+    },
+    {
+      "youtube_id": "LzeC1AQ-U5o",
+      "topic": 0
+    },
+    {
+      "youtube_id": "M6Vbaig1TsM",
+      "topic": 4
+    },
+    {
+      "youtube_id": "MBWGiWJDlSo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "MC55hdWLq4o",
+      "topic": 6
+    },
+    {
+      "youtube_id": "MDxEXKkxf2Q",
+      "topic": -1
+    },
+    {
+      "youtube_id": "MExbNNG_VcI",
+      "topic": 7
+    },
+    {
+      "youtube_id": "MGzymaYBiss",
+      "topic": -1
+    },
+    {
+      "youtube_id": "MI83buT_23o",
+      "topic": -1
+    },
+    {
+      "youtube_id": "MLhAA9yguwM",
+      "topic": 5
+    },
+    {
+      "youtube_id": "MPtCBaZn84A",
+      "topic": -1
+    },
+    {
+      "youtube_id": "MRM7oA3JsFs",
+      "topic": 6
+    },
+    {
+      "youtube_id": "MWTJIAwAAnk",
+      "topic": 5
+    },
+    {
+      "youtube_id": "MarPORTD8vo",
+      "topic": 11
+    },
+    {
+      "youtube_id": "MwqUYRQloGw",
+      "topic": 0
+    },
+    {
+      "youtube_id": "N4vCBM5YbN0",
+      "topic": 10
+    },
+    {
+      "youtube_id": "N7lJY5IKVLE",
+      "topic": 3
+    },
+    {
+      "youtube_id": "NTBX-wxUhHs",
+      "topic": 5
+    },
+    {
+      "youtube_id": "NamKkerrlnQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "NjNEdjDvKu8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Nqb7JTx0Pqo",
+      "topic": 2
+    },
+    {
+      "youtube_id": "OC04sP_QgTI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "OD13PiXw60o",
+      "topic": 1
+    },
+    {
+      "youtube_id": "OGCG_QkCcZo",
+      "topic": 8
+    },
+    {
+      "youtube_id": "OMGPvW8TBHc",
+      "topic": 7
+    },
+    {
+      "youtube_id": "OimPoLxioYg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "OkEGJ5G3foU",
+      "topic": -1
+    },
+    {
+      "youtube_id": "OpVkWc3YnFc",
+      "topic": 7
+    },
+    {
+      "youtube_id": "OrtBEBLMXdM",
+      "topic": -1
+    },
+    {
+      "youtube_id": "P370D8Kmlkw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "PAy_GHUAICw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "PHBGhUKAM-w",
+      "topic": 2
+    },
+    {
+      "youtube_id": "PNjMwdCo_YM",
+      "topic": -1
+    },
+    {
+      "youtube_id": "P_uhFGH4J9Y",
+      "topic": -1
+    },
+    {
+      "youtube_id": "PbHm2qKnu10",
+      "topic": -1
+    },
+    {
+      "youtube_id": "PjaVHm_3Ljg",
+      "topic": 11
+    },
+    {
+      "youtube_id": "PmZDupFP3UM",
+      "topic": 7
+    },
+    {
+      "youtube_id": "PthmdT92qNg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Q3NreEAdKMc",
+      "topic": 5
+    },
+    {
+      "youtube_id": "Q5IVm_CxN2w",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Q81AzlA-VE8",
+      "topic": 11
+    },
+    {
+      "youtube_id": "QRWdapxMdSY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "QluDzKVfp6A",
+      "topic": 0
+    },
+    {
+      "youtube_id": "Qvp9vw4jJQ8",
+      "topic": 5
+    },
+    {
+      "youtube_id": "Qw9P1zvCupE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "R2VfIjuWhgw",
+      "topic": 6
+    },
+    {
+      "youtube_id": "R30col3UPUg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "R3hTescenDw",
+      "topic": 5
+    },
+    {
+      "youtube_id": "R7xlYs5p0yA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "RFKCzGlAU6Q",
+      "topic": 10
+    },
+    {
+      "youtube_id": "ROfHHJmumcc",
+      "topic": 1
+    },
+    {
+      "youtube_id": "RQ5Jt8zDBp8",
+      "topic": 11
+    },
+    {
+      "youtube_id": "RVN9HWKmkNU",
+      "topic": 5
+    },
+    {
+      "youtube_id": "RhfqQKe22ZA",
+      "topic": 7
+    },
+    {
+      "youtube_id": "RkVILz06y08",
+      "topic": 5
+    },
+    {
+      "youtube_id": "RmJ4rTLV_x4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "SZStlIhyTCY",
+      "topic": 11
+    },
+    {
+      "youtube_id": "SbUxRluVRwk",
+      "topic": 7
+    },
+    {
+      "youtube_id": "SbcQYbrvAfI",
+      "topic": 10
+    },
+    {
+      "youtube_id": "ShuJ_CN6zr4",
+      "topic": 11
+    },
+    {
+      "youtube_id": "T5IMo5ntyhA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "T7NWjoD_OuY",
+      "topic": 10
+    },
+    {
+      "youtube_id": "T7sxvrJLJ14",
+      "topic": 3
+    },
+    {
+      "youtube_id": "TKmfBnW0mQA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "TRjq7t2Ms5I",
+      "topic": 0
+    },
+    {
+      "youtube_id": "Th5e4h-oVmc",
+      "topic": 3
+    },
+    {
+      "youtube_id": "TnSGx36Ly0Q",
+      "topic": -1
+    },
+    {
+      "youtube_id": "TqC1qOfiVcQ",
+      "topic": 5
+    },
+    {
+      "youtube_id": "TquUsN1QsWs",
+      "topic": -1
+    },
+    {
+      "youtube_id": "TswQeKftnaw",
+      "topic": 7
+    },
+    {
+      "youtube_id": "U0S6CfzAY5c",
+      "topic": 0
+    },
+    {
+      "youtube_id": "U3MVU6JpocU",
+      "topic": 7
+    },
+    {
+      "youtube_id": "U9DPRZ0lSIQ",
+      "topic": 4
+    },
+    {
+      "youtube_id": "UG9IAdmi2Dg",
+      "topic": 7
+    },
+    {
+      "youtube_id": "UNKDAo8YNmg",
+      "topic": 9
+    },
+    {
+      "youtube_id": "UOsOfLnAX3Y",
+      "topic": 1
+    },
+    {
+      "youtube_id": "UXOLprPvr-0",
+      "topic": 7
+    },
+    {
+      "youtube_id": "UcW_s4BmuD0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Up6WVA07QdE",
+      "topic": 7
+    },
+    {
+      "youtube_id": "VSdV-AdSlis",
+      "topic": 5
+    },
+    {
+      "youtube_id": "VTJHR7rQ2KI",
+      "topic": 5
+    },
+    {
+      "youtube_id": "VZzUhELgYk4",
+      "topic": 7
+    },
+    {
+      "youtube_id": "Ve-akpov78Q",
+      "topic": -1
+    },
+    {
+      "youtube_id": "VhPfM_aGBVc",
+      "topic": 11
+    },
+    {
+      "youtube_id": "W1MiZChnkfA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "W2HVdB4Jbjs",
+      "topic": -1
+    },
+    {
+      "youtube_id": "W3khHzajE04",
+      "topic": -1
+    },
+    {
+      "youtube_id": "WJjInLeaJjo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "WXy8Yy9xGss",
+      "topic": 7
+    },
+    {
+      "youtube_id": "W_5tzQY-hVs",
+      "topic": 5
+    },
+    {
+      "youtube_id": "W_CYk2ogcDI",
+      "topic": 0
+    },
+    {
+      "youtube_id": "WqZq8L-v9pA",
+      "topic": 7
+    },
+    {
+      "youtube_id": "Wv1tAxKYLeE",
+      "topic": 6
+    },
+    {
+      "youtube_id": "X4BwOu0GWb8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "XNneh6-eyPg",
+      "topic": 0
+    },
+    {
+      "youtube_id": "XdAWgO11zuk",
+      "topic": 0
+    },
+    {
+      "youtube_id": "XlAIgmi_Vow",
+      "topic": 0
+    },
+    {
+      "youtube_id": "Xmkl27AM2VQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Y2qc0UhDSnc",
+      "topic": 4
+    },
+    {
+      "youtube_id": "YRGjll7uu5w",
+      "topic": -1
+    },
+    {
+      "youtube_id": "YYNXFsUutbM",
+      "topic": -1
+    },
+    {
+      "youtube_id": "YYcNm2RexnY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "YcOrV-TLNyQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "YpY83-kA7Bo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "YrUBFXa1KUY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "YvobVu1l7GI",
+      "topic": 0
+    },
+    {
+      "youtube_id": "Ywl4LsvHKzU",
+      "topic": 0
+    },
+    {
+      "youtube_id": "Yyg_BoeB2LU",
+      "topic": -1
+    },
+    {
+      "youtube_id": "ZB7l4uxW3Yo",
+      "topic": 5
+    },
+    {
+      "youtube_id": "ZYoZSU58m_Y",
+      "topic": 7
+    },
+    {
+      "youtube_id": "Zniw5c9_jx8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Zqu0VaJw3vo",
+      "topic": 7
+    },
+    {
+      "youtube_id": "ZuiJjkbX0Og",
+      "topic": -1
+    },
+    {
+      "youtube_id": "Zz4QjZsYWK0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "_-oIuRH4oGA",
+      "topic": 5
+    },
+    {
+      "youtube_id": "_2tZaDs-w5s",
+      "topic": 0
+    },
+    {
+      "youtube_id": "_BRhRh7mOX0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "_FKeSzM9fPc",
+      "topic": 9
+    },
+    {
+      "youtube_id": "_IzZWeuTx7I",
+      "topic": -1
+    },
+    {
+      "youtube_id": "_KFbT6eph5A",
+      "topic": -1
+    },
+    {
+      "youtube_id": "_pBfv1rbLBU",
+      "topic": -1
+    },
+    {
+      "youtube_id": "_zl_zimMRak",
+      "topic": 0
+    },
+    {
+      "youtube_id": "a0NwFm5NxGo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "a0WvaMRZ9hc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "a4BV0gGmXgA",
+      "topic": 0
+    },
+    {
+      "youtube_id": "aDj9sY2RoG8",
+      "topic": 9
+    },
+    {
+      "youtube_id": "aNmfvN6S_n4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "aopgVJBQC0o",
+      "topic": 11
+    },
+    {
+      "youtube_id": "apZXpgU_klw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "aqW68Is_Kj4",
+      "topic": 4
+    },
+    {
+      "youtube_id": "atwSCxWFVMg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "avWhreBUYF0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "b0xlsQ_6wUQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "b2GqTDWtg6s",
+      "topic": -1
+    },
+    {
+      "youtube_id": "bCGbuyv8PMk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "bDQn1w0idXs",
+      "topic": 6
+    },
+    {
+      "youtube_id": "bNZV9s3_u44",
+      "topic": 3
+    },
+    {
+      "youtube_id": "bUBF5V6oDKw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "bVNNvWq6dKo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "bbq0b_FpYEY",
+      "topic": 8
+    },
+    {
+      "youtube_id": "bjNYEc908oQ",
+      "topic": 5
+    },
+    {
+      "youtube_id": "bk0TmxoZlUY",
+      "topic": 7
+    },
+    {
+      "youtube_id": "blW-lSd5CYQ",
+      "topic": 1
+    },
+    {
+      "youtube_id": "blmAkayzE8M",
+      "topic": 5
+    },
+    {
+      "youtube_id": "blrovBxxN9o",
+      "topic": 5
+    },
+    {
+      "youtube_id": "bmWZk9vTze0",
+      "topic": 2
+    },
+    {
+      "youtube_id": "c5qJHr3DnT4",
+      "topic": 0
+    },
+    {
+      "youtube_id": "cGLa8DsOYdk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "cS6M6Jec0lU",
+      "topic": 0
+    },
+    {
+      "youtube_id": "cXPYtkosXG4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "cZ5ZJy19KMo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "ckLXb15BnM8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "coKKKKh8Vns",
+      "topic": 6
+    },
+    {
+      "youtube_id": "cwjs1WAG9CM",
+      "topic": 9
+    },
+    {
+      "youtube_id": "d5EltXhbcfA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "d7ds6m7fbqg",
+      "topic": 7
+    },
+    {
+      "youtube_id": "d9rsC6_VLoA",
+      "topic": 5
+    },
+    {
+      "youtube_id": "dQmseZ6kz8w",
+      "topic": -1
+    },
+    {
+      "youtube_id": "dQw4w9WgXcQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "dRQHikOrH2A",
+      "topic": 10
+    },
+    {
+      "youtube_id": "dvft0Gp9sEE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "e9sLVMN76qU",
+      "topic": -1
+    },
+    {
+      "youtube_id": "eD_6jP1fkKs",
+      "topic": 1
+    },
+    {
+      "youtube_id": "eDr0m6R7fI4",
+      "topic": 1
+    },
+    {
+      "youtube_id": "eIoohUmYpGI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "eJOjdjO45Sc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "eLXF0VojuSs",
+      "topic": -1
+    },
+    {
+      "youtube_id": "eOxOzcw70f0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "ePMvfa8vgL8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "eSvXbb2EBYc",
+      "topic": 6
+    },
+    {
+      "youtube_id": "eTTMUWP5B0s",
+      "topic": 3
+    },
+    {
+      "youtube_id": "ehQFj6VmuI8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "fL1iJHtl51Q",
+      "topic": 3
+    },
+    {
+      "youtube_id": "fOtTHWeU6B8",
+      "topic": 10
+    },
+    {
+      "youtube_id": "fWY1FQwpWkY",
+      "topic": 9
+    },
+    {
+      "youtube_id": "fcPUqxfrE6Y",
+      "topic": 1
+    },
+    {
+      "youtube_id": "fgkXEIbZpGc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "fh9LgKXBGnQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "fiXjTif1nS4",
+      "topic": 0
+    },
+    {
+      "youtube_id": "flf_IKnFYnE",
+      "topic": 5
+    },
+    {
+      "youtube_id": "fmZWvE7yDZo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "g03m-WFEu1U",
+      "topic": -1
+    },
+    {
+      "youtube_id": "gADhNzFjGeI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "gEDl9C8s_-4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "gFyBdBm0AGo",
+      "topic": 3
+    },
+    {
+      "youtube_id": "gL9kfxt6uo0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "gWLVu9OGvBg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "gbM7k3NauNI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "gcseUQJ6Gbg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "gmTHs5T_YAE",
+      "topic": 9
+    },
+    {
+      "youtube_id": "gsedOXz8FX4",
+      "topic": 10
+    },
+    {
+      "youtube_id": "gvIAkmZUEZY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "h5ItAJuB3Fc",
+      "topic": 8
+    },
+    {
+      "youtube_id": "heYmh_lsX5s",
+      "topic": 9
+    },
+    {
+      "youtube_id": "himhGiWJXjo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "hkhDdcM5V94",
+      "topic": 10
+    },
+    {
+      "youtube_id": "hlcAZ2lX_ZI",
+      "topic": 10
+    },
+    {
+      "youtube_id": "huQPkrwVWwc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "hwCmfThIiS4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "hxFpUcvWPcU",
+      "topic": 5
+    },
+    {
+      "youtube_id": "i1uPAN6uW4s",
+      "topic": -1
+    },
+    {
+      "youtube_id": "i2vBaFzCEJw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "iS9YFW28XyM",
+      "topic": -1
+    },
+    {
+      "youtube_id": "iXhba366fQc",
+      "topic": 10
+    },
+    {
+      "youtube_id": "ib-wTAvCZqg",
+      "topic": 10
+    },
+    {
+      "youtube_id": "idDnpGqJd80",
+      "topic": -1
+    },
+    {
+      "youtube_id": "ieWT6X2Yh_g",
+      "topic": 1
+    },
+    {
+      "youtube_id": "iheWKg2Tkrk",
+      "topic": 5
+    },
+    {
+      "youtube_id": "jJ45Yz1lJao",
+      "topic": 6
+    },
+    {
+      "youtube_id": "jMoAaZP_Kkw",
+      "topic": 7
+    },
+    {
+      "youtube_id": "jQcsVk0KWiQ",
+      "topic": 0
+    },
+    {
+      "youtube_id": "jUv5WSPo9fk",
+      "topic": 10
+    },
+    {
+      "youtube_id": "jVGCulhBRZI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "j_TKDweOsYE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "jdeMJJ_oNYg",
+      "topic": 6
+    },
+    {
+      "youtube_id": "joHR2pmxDQE",
+      "topic": 3
+    },
+    {
+      "youtube_id": "jpKCIVlS9wM",
+      "topic": 7
+    },
+    {
+      "youtube_id": "jryZvCuA0Uc",
+      "topic": 0
+    },
+    {
+      "youtube_id": "ju73sWVtvU0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "jvKf6zXrNO4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "jxrGodnopHo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "k0VIgKAUkP4",
+      "topic": 9
+    },
+    {
+      "youtube_id": "k1t2xyWMUdY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "k8cnVCMYmNc",
+      "topic": 5
+    },
+    {
+      "youtube_id": "kDEvo2__Ijg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "kDczF4wBh8s",
+      "topic": 9
+    },
+    {
+      "youtube_id": "kDlqpN1JyIw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "kPL-6-9MVyA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "kQmXtrmQ5Zg",
+      "topic": 2
+    },
+    {
+      "youtube_id": "kTnfJszFxCg",
+      "topic": 5
+    },
+    {
+      "youtube_id": "kWOQS3XPZ10",
+      "topic": 5
+    },
+    {
+      "youtube_id": "khcMErjUB8k",
+      "topic": -1
+    },
+    {
+      "youtube_id": "kjSGc7uwDo8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "kmV-qg4uoNI",
+      "topic": 5
+    },
+    {
+      "youtube_id": "knDDGYHnnSI",
+      "topic": 0
+    },
+    {
+      "youtube_id": "knH3fmGAteQ",
+      "topic": 9
+    },
+    {
+      "youtube_id": "ksgLoPxEQzM",
+      "topic": 10
+    },
+    {
+      "youtube_id": "kv-QAuKWllQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "kwnCvA9l-TY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "l614N5W60ls",
+      "topic": 4
+    },
+    {
+      "youtube_id": "lArgRvBV3tQ",
+      "topic": 10
+    },
+    {
+      "youtube_id": "lFMKXnpbhpQ",
+      "topic": 7
+    },
+    {
+      "youtube_id": "lG_8rgQqxfc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "lY1iFbDPRlw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "liG97YXaTSA",
+      "topic": 0
+    },
+    {
+      "youtube_id": "lp0pswT_FEI",
+      "topic": 5
+    },
+    {
+      "youtube_id": "m0dxZ-NDKHo",
+      "topic": 6
+    },
+    {
+      "youtube_id": "m6MF1OR_9kM",
+      "topic": 3
+    },
+    {
+      "youtube_id": "mHzJhXppwUA",
+      "topic": 6
+    },
+    {
+      "youtube_id": "mQ7_Zje7WKE",
+      "topic": 11
+    },
+    {
+      "youtube_id": "mWKYvT9Lc50",
+      "topic": -1
+    },
+    {
+      "youtube_id": "mdEh4lBO_R0",
+      "topic": 10
+    },
+    {
+      "youtube_id": "mpzktdYTcdE",
+      "topic": 7
+    },
+    {
+      "youtube_id": "n0qemluQDtQ",
+      "topic": 1
+    },
+    {
+      "youtube_id": "n6wHJDqlS1I",
+      "topic": -1
+    },
+    {
+      "youtube_id": "n991Yxo1aOI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "n9rjuBuShko",
+      "topic": -1
+    },
+    {
+      "youtube_id": "nZEaxaKmTG0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "nbZzSC5A6hs",
+      "topic": 7
+    },
+    {
+      "youtube_id": "nnktgWtfJHE",
+      "topic": 2
+    },
+    {
+      "youtube_id": "nxuTVd7v7dg",
+      "topic": 9
+    },
+    {
+      "youtube_id": "o15AaYl7Wu0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "o3gmwzo-Mik",
+      "topic": 8
+    },
+    {
+      "youtube_id": "o4scJaQgnFA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "oJz4wveQ4oM",
+      "topic": 1
+    },
+    {
+      "youtube_id": "o_LRtAomJCs",
+      "topic": 7
+    },
+    {
+      "youtube_id": "o_hhkJtlbSs",
+      "topic": -1
+    },
+    {
+      "youtube_id": "of-SV35YqvY",
+      "topic": 0
+    },
+    {
+      "youtube_id": "p1CmPZ2j6Lk",
+      "topic": 5
+    },
+    {
+      "youtube_id": "pIPtpBZ6TKk",
+      "topic": 0
+    },
+    {
+      "youtube_id": "pP_dSNz_EdQ",
+      "topic": -1
+    },
+    {
+      "youtube_id": "pPvoLjYj_mY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "pQz-PgA1eJw",
+      "topic": 7
+    },
+    {
+      "youtube_id": "pRM_P6UfdIc",
+      "topic": -1
+    },
+    {
+      "youtube_id": "pSqpC7fFLZA",
+      "topic": 7
+    },
+    {
+      "youtube_id": "pZ4DIH2BVqg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "pijYURicI1Y",
+      "topic": 0
+    },
+    {
+      "youtube_id": "pj_hKFhnJCw",
+      "topic": 7
+    },
+    {
+      "youtube_id": "prttz9_1XDc",
+      "topic": 8
+    },
+    {
+      "youtube_id": "px2e2OOS2Sk",
+      "topic": 5
+    },
+    {
+      "youtube_id": "pzmbleiOfCM",
+      "topic": 9
+    },
+    {
+      "youtube_id": "q2nHsJVy4FE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "q8zoXAbmJdI",
+      "topic": 10
+    },
+    {
+      "youtube_id": "qBHfQT3YtyY",
+      "topic": 11
+    },
+    {
+      "youtube_id": "qLqttdO33UM",
+      "topic": -1
+    },
+    {
+      "youtube_id": "q_ixa5EW8DY",
+      "topic": 6
+    },
+    {
+      "youtube_id": "qaJXBMwUkoE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "qdmxApz3EJI",
+      "topic": 8
+    },
+    {
+      "youtube_id": "qeDPKbWjsuk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "qpPgCA664xw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "qpmZID27t98",
+      "topic": 1
+    },
+    {
+      "youtube_id": "qqXdLf3wy1E",
+      "topic": -1
+    },
+    {
+      "youtube_id": "r0AG44qYKsI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "rD23-VZZHOo",
+      "topic": -1
+    },
+    {
+      "youtube_id": "rT2Del5pwg4",
+      "topic": -1
+    },
+    {
+      "youtube_id": "rcsliSIy_YU",
+      "topic": 5
+    },
+    {
+      "youtube_id": "rgjF5o2Qjsc",
+      "topic": 7
+    },
+    {
+      "youtube_id": "rmvDxxNubIg",
+      "topic": 11
+    },
+    {
+      "youtube_id": "ro5HkZvzfiQ",
+      "topic": 0
+    },
+    {
+      "youtube_id": "s8RM8uYxkoY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "sKiTUuEV1rw",
+      "topic": -1
+    },
+    {
+      "youtube_id": "sRpqPgKeXNk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "sXXl3YMU7ZI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "sYgE4ppDFOQ",
+      "topic": 0
+    },
+    {
+      "youtube_id": "sl3icG-IjHo",
+      "topic": 5
+    },
+    {
+      "youtube_id": "sn79oS4MZFI",
+      "topic": 10
+    },
+    {
+      "youtube_id": "spvXj9tnWAQ",
+      "topic": 6
+    },
+    {
+      "youtube_id": "tHJSZ1-ZqcA",
+      "topic": -1
+    },
+    {
+      "youtube_id": "tHN44yJoeS8",
+      "topic": 7
+    },
+    {
+      "youtube_id": "tOou_GJ9Ddk",
+      "topic": 7
+    },
+    {
+      "youtube_id": "tQTB4MU_z8w",
+      "topic": 4
+    },
+    {
+      "youtube_id": "tYCu_57jzL8",
+      "topic": 0
+    },
+    {
+      "youtube_id": "tbDDYKRFjhk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "tzRvcTEapzo",
+      "topic": 5
+    },
+    {
+      "youtube_id": "u3NofYYstaY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "u825uxb7LnA",
+      "topic": 1
+    },
+    {
+      "youtube_id": "uFPAtKIN-FQ",
+      "topic": 2
+    },
+    {
+      "youtube_id": "uLrOI65XbDw",
+      "topic": 0
+    },
+    {
+      "youtube_id": "uhoPM-ABuV0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "uiq95JYpBGY",
+      "topic": 11
+    },
+    {
+      "youtube_id": "utTqdQpe39A",
+      "topic": -1
+    },
+    {
+      "youtube_id": "utxVvGJ4bcg",
+      "topic": 7
+    },
+    {
+      "youtube_id": "v3u8xc0zLec",
+      "topic": 5
+    },
+    {
+      "youtube_id": "vNssL4u5jb8",
+      "topic": 0
+    },
+    {
+      "youtube_id": "vRFqbEzzDsI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "vW8wLsb3Nnc",
+      "topic": 6
+    },
+    {
+      "youtube_id": "w7IMuYsBNr8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "w9u11ioHGA0",
+      "topic": -1
+    },
+    {
+      "youtube_id": "wAQK7O3WGEE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "wE1ZCmCLP5g",
+      "topic": -1
+    },
+    {
+      "youtube_id": "wFTVEDYVJT0",
+      "topic": 5
+    },
+    {
+      "youtube_id": "wHhlvcQgi9M",
+      "topic": 7
+    },
+    {
+      "youtube_id": "wJwTlvb_TSo",
+      "topic": 3
+    },
+    {
+      "youtube_id": "wNH3q9pqn0U",
+      "topic": -1
+    },
+    {
+      "youtube_id": "wRJD0inpmjU",
+      "topic": -1
+    },
+    {
+      "youtube_id": "wVl6ZjELpBk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "wWRRs2zBr5I",
+      "topic": 7
+    },
+    {
+      "youtube_id": "wXVvfFMTyzY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "wsFd22SL1s8",
+      "topic": 4
+    },
+    {
+      "youtube_id": "wt8gzWR6auQ",
+      "topic": 4
+    },
+    {
+      "youtube_id": "x-8pBqWiTzk",
+      "topic": 2
+    },
+    {
+      "youtube_id": "x8HbIJh2wpQ",
+      "topic": 1
+    },
+    {
+      "youtube_id": "xAfp-znTRx8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "xJXm4Wcw4m8",
+      "topic": 7
+    },
+    {
+      "youtube_id": "x_1EumTaXeE",
+      "topic": -1
+    },
+    {
+      "youtube_id": "xhQfRSueFZI",
+      "topic": -1
+    },
+    {
+      "youtube_id": "xnXqpUW_Kp8",
+      "topic": 0
+    },
+    {
+      "youtube_id": "xq9sz5MksVI",
+      "topic": 8
+    },
+    {
+      "youtube_id": "xz0-brt56L8",
+      "topic": -1
+    },
+    {
+      "youtube_id": "xzJdSi2Tsqw",
+      "topic": 6
+    },
+    {
+      "youtube_id": "xzXdLRUyjUg",
+      "topic": 5
+    },
+    {
+      "youtube_id": "y-UGrYbJsJk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "y2Drx0SDZLo",
+      "topic": 5
+    },
+    {
+      "youtube_id": "y6L5RkEqQ8g",
+      "topic": 9
+    },
+    {
+      "youtube_id": "y9YQc9a3gNw",
+      "topic": 9
+    },
+    {
+      "youtube_id": "yASxPZ-tZe0",
+      "topic": 5
+    },
+    {
+      "youtube_id": "yG5d5UaGz1M",
+      "topic": 11
+    },
+    {
+      "youtube_id": "yJHw33cVeHo",
+      "topic": 3
+    },
+    {
+      "youtube_id": "yLa3i3rAdEE",
+      "topic": 11
+    },
+    {
+      "youtube_id": "ySYLsoAhXmg",
+      "topic": 11
+    },
+    {
+      "youtube_id": "yYxr6LdXNWM",
+      "topic": 0
+    },
+    {
+      "youtube_id": "ya_9_niq2as",
+      "topic": 1
+    },
+    {
+      "youtube_id": "yj-wSRJwrrc",
+      "topic": 0
+    },
+    {
+      "youtube_id": "ypyvj_56sBU",
+      "topic": 8
+    },
+    {
+      "youtube_id": "zHYQZFy0UVk",
+      "topic": -1
+    },
+    {
+      "youtube_id": "zK9lYrLbjSg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "zM9RYqCcioM",
+      "topic": -1
+    },
+    {
+      "youtube_id": "zMXKhhwiCIc",
+      "topic": 5
+    },
+    {
+      "youtube_id": "z_Xh2MzqKDM",
+      "topic": 10
+    },
+    {
+      "youtube_id": "zeAyuLc_f3Q",
+      "topic": 0
+    },
+    {
+      "youtube_id": "zfvEMNmVlNY",
+      "topic": -1
+    },
+    {
+      "youtube_id": "zl4EdALzktU",
+      "topic": -1
+    },
+    {
+      "youtube_id": "zlZz0mDF2eg",
+      "topic": -1
+    },
+    {
+      "youtube_id": "zuMw0pkPXpU",
+      "topic": 5
+    },
+    {
+      "youtube_id": "zwItokY087U",
+      "topic": 10
+    }
+  ]
+}

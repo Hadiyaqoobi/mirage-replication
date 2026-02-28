@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "And so what did I do? I'm like okay, we're going to go like one level deeper. What would it take to actually reimplement Zwibler? How hard would it be?",
+    "quote_start_position": 234
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "And I was very confused because a lot of people started coming to me around like oh actually Excalibur is a really good whiteboarding solution and I was like very confused because I built Excalibur for drawing illustration for my blog post and why does it have to do with whiteboarding.",
+    "quote_start_position": 1045
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia are explicitly mentioned in the transcript, with direct quotes supporting each classification. The speaker describes their own experience with a phantom bug when trying to reimplement Zwibler, and exhibits context amnesia when confused about why Excalibur is being used for whiteboarding.",
+  "youtube_id": "aopgVJBQC0o",
+  "title": "Excalidraw: AI and Human Whiteboarding Partnership - Christopher Chedeau",
+  "elapsed_s": 16.2
+}

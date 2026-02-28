@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI was unable to correctly execute build commands (make commands) and spent excessive time trying to fix the prompt instead of the underlying issue, leading the developer to believe it was not a good problem for agents.",
+      "developer_frustration_quote": "I remember one of the first agents that I tried to build was a DevOps agent. I was like, here's my make file. You can run make commands, go build the project. Couldn't figure it out. Did all the things in the wrong order. I'm like, cool, let's fix the prompt. And I, over the next two hours, more and more detail about what everything was in every single step and the exact, and it's like at the point where I was like, this is the exact order to run the build steps. It was a cool exercise. But at the end of it, I was like, you know, I could have written the bash script to do this in about 90 seconds."
+    }
+  },
+  "_source": {
+    "youtube_id": "8kMaTybvDUw",
+    "title": "12-Factor Agents: Patterns of reliable LLM applications — Dex Horthy, HumanLayer",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 5122,
+    "output_tokens": 425,
+    "total_tokens": 5547
+  }
+}

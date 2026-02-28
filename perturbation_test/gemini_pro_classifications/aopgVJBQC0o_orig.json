@@ -1,0 +1,37 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude AI agents",
+    "primary_language_or_framework": "JavaScript / Mermaid.js"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The attempt to have an LLM directly generate diagrams failed because the output quality was extremely low, bearing no resemblance to the requested subject matter. This forced the developers to abandon the direct-generation strategy and instead have the AI target a domain-specific language (Mermaid.js) as an intermediate step.",
+      "developer_frustration_quote": "And so we tried and that didn't work out. And so this is an illustration where in practice was even worse like there was no resemblance of a house or anything it was just like bad."
+    }
+  },
+  "_source": {
+    "youtube_id": "aopgVJBQC0o",
+    "variant": "original",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  }
+}

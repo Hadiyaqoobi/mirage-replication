@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer stopped trusting the AI because it only saw half the context, not what the agent was saying.",
+      "developer_frustration_quote": "But it doesn't quite have the full picture on the context."
+    }
+  },
+  "_source": {
+    "youtube_id": "1v9zBiZKlIY",
+    "title": "Why ChatGPT Keeps Interrupting You — Dr. Tom Shapland, LiveKit",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

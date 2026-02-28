@@ -1,0 +1,872 @@
+{
+  "P001": {
+    "passage_id": "P001",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:06:00.749309+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P004": {
+    "passage_id": "P004",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:36.518987+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P008": {
+    "passage_id": "P008",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:05:25.326132+00:00",
+    "confidence": 1,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 1,
+      "evidence": "The AI incorrectly applied context from a previous conversation (the location 'Half Moon Bay') to a new, unrelated request, effectively forgetting the boundary between conversations."
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P011": {
+    "passage_id": "P011",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:05:03.848429+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P014": {
+    "passage_id": "P014",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:03:52.305680+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 7,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 1,
+      "evidence": "The quality of the LLM's output degrades as the context window fills. The speaker reports observing this degradation starting around 120k-130k tokens in a 200k context window model."
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P016": {
+    "passage_id": "P016",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:05:41.457857+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P017": {
+    "passage_id": "P017",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:31.727198+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P019": {
+    "passage_id": "P019",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:59.234840+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 5,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P022": {
+    "passage_id": "P022",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:06:01.390309+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P024": {
+    "passage_id": "P024",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:06:44.681552+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P027": {
+    "passage_id": "P027",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:53.300765+00:00",
+    "confidence": 1,
+    "notes": "",
+    "time_spent_seconds": 7,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P029": {
+    "passage_id": "P029",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:45.686714+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 5,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P034": {
+    "passage_id": "P034",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:06:07.146026+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P035": {
+    "passage_id": "P035",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:49.501584+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 4,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P037": {
+    "passage_id": "P037",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:11.020583+00:00",
+    "confidence": 1,
+    "notes": "",
+    "time_spent_seconds": 7,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P038": {
+    "passage_id": "P038",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:22.829625+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P039": {
+    "passage_id": "P039",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:30.195294+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P041": {
+    "passage_id": "P041",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:05:33.690953+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P045": {
+    "passage_id": "P045",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:06:18.481927+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P050": {
+    "passage_id": "P050",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:05:27.724891+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P054": {
+    "passage_id": "P054",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:06:12.998591+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P059": {
+    "passage_id": "P059",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:18.445943+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 7,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 1,
+      "evidence": ""
+    }
+  },
+  "P060": {
+    "passage_id": "P060",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:05:53.826520+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P061": {
+    "passage_id": "P061",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:06:03.292953+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P063": {
+    "passage_id": "P063",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:06:19.760028+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P064": {
+    "passage_id": "P064",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:04:35.321191+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 3,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P066": {
+    "passage_id": "P066",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:05:21.581876+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 16,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P071": {
+    "passage_id": "P071",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:05:37.623780+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P072": {
+    "passage_id": "P072",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:06:15.633107+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  },
+  "P075": {
+    "passage_id": "P075",
+    "coder": "coder2",
+    "mode": "blind",
+    "timestamp": "2026-02-28T04:05:54.608457+00:00",
+    "confidence": 3,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": ""
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": ""
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": ""
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": ""
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": ""
+    }
+  }
+}

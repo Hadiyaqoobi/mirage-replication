@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "So, I thought about this for an hour and I did a little proof of concept for him just using Postgres.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not contain direct evidence of a Phantom Environment Bug, but it does mention a situation where the speaker had to think about a problem for an hour and then did a proof of concept using Postgres. This could be interpreted as context amnesia if the speaker was expected to remember or recall previous knowledge or solutions.",
+  "youtube_id": "MDxEXKkxf2Q",
+  "title": "Supabase Vector: The Postgres Vector database: Paul Copplestone",
+  "elapsed_s": 11.9
+}

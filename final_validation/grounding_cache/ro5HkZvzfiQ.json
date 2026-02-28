@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "It only gets a single text prompt. So when we use OpenAI or clone APIs, we provide it with a system prompt and a user prompt and another system prompt.",
+    "quote_start_position": 1041
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The speaker mentions that the model only gets a single text prompt, which suggests that they are aware of this limitation. However, there is no direct evidence of context amnesia in action.",
+  "youtube_id": "ro5HkZvzfiQ",
+  "title": "The LLM Triangle: Engineering Principles for Robust AI Applications - Almog Baku:",
+  "elapsed_s": 11.3
+}

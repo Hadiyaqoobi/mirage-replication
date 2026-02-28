@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "You don't really need your scaffolding anymore. Your scaffolding just gets in the way of these models.",
+    "quote_start_position": "approximate word position 120"
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "I don't know about you guys, but we're all on Twitter, I'm on Twitter, and at this point, I just think talking about these like clever little context tricks and hacks is a little played out.",
+    "quote_start_position": "approximate word position 340"
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia are mentioned in the context of AI development, with the speaker discussing how clever engineering tricks can get in the way of model performance (phantom bug) and expressing frustration with overemphasis on 'clever little context tricks' (context amnesia).",
+  "youtube_id": "I8fs4omN1no",
+  "title": "Hard Won Lessons from Building Effective AI Coding Agents – Nik Pash, Cline",
+  "elapsed_s": 13.3
+}

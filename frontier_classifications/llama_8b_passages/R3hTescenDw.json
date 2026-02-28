@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "Developer frustration with slow iteration speed and fine-tuning reinforcement learning",
+      "developer_frustration_quote": "Fine tuning reinforcement learning is like more like a week to monthly projects and any kind of changes you want to make basically slow everything down a lot."
+    }
+  },
+  "_source": {
+    "youtube_id": "R3hTescenDw",
+    "title": "Which Jobs Can Be Replaced Today:  Fryderyk Wiatrowski and Peter Albert",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

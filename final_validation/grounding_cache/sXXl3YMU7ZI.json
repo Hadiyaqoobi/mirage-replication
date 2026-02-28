@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "It's easy to accidentally catch errors somewhere upstream or outside, and silently lose important failures if you're not careful.",
+    "quote_start_position": 1240
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript mentions the challenges of using effect, including accidentally catching errors upstream or outside, which is a form of context amnesia. However, there is no direct evidence of a phantom environment bug.",
+  "youtube_id": "sXXl3YMU7ZI",
+  "title": "Building Reliable Support Agents Using the Effect Typescript Library - Michael Fester",
+  "elapsed_s": 9.7
+}

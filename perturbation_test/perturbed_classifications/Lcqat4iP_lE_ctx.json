@@ -1,0 +1,31 @@
+{
+  "video_metadata": {
+    "agent_used": "Weights and Biases",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The AI tried to fix code when the real issue was the environment (e.g., server reboot needed, bad DB state, occupied port)."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The human stopped trusting the AI and wrote the code manually.",
+      "developer_frustration_quote": null
+    }
+  }
+}

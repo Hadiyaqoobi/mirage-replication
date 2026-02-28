@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The speaker describes a personal experience with a product called 'Hux' which did many things but users, including the speaker, only used one feature. This led to a lack of focus and a realization that the product was not meeting user needs effectively, despite its initial promise and capabilities. The speaker implies a manual re-evaluation and refocusing was necessary.",
+      "developer_frustration_quote": "And I was like, whoa. You know, I think in real life, people only have the bandwidth to sort of be like, this is my one thing, right? Like I'm sure Spotify does a lot of things, but I still use it for one thing, which is to play music. I don't know what else it really does, right? I'm sure it gets a huge team. It's like a bajillion dollar industry, but that's what it does. And so when we were working on hooks, I'm like, whoa, how crazy. Oh, I forgot. It does chat too. It was wild, except I made it like really goofy instead of chat GPT. It was just crazy. But I think like to look at this product now and to see sort of like the lack of focus in the product direction, it's like, hey, this has a little bit of like that demo disease, right? Where it looks cool, but in real life, like nobody's going to love that thing."
+    }
+  },
+  "_source": {
+    "youtube_id": "yG5d5UaGz1M",
+    "title": "Everything is ugly, so go build something that isn't — Raiza Martin, Huxe (ex NotebookLM)",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 6584,
+    "output_tokens": 519,
+    "total_tokens": 7103
+  }
+}

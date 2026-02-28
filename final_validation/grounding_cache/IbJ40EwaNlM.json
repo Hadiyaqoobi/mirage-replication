@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "it's really dumb at the core of it and it's because of the whole idea that it's autoregressive and whenever it's making a mistake this mistake really amplifies over time because the other generation of tokens is so dependent on what it's already generated",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence for a Phantom Environment Bug, but mentions that LLMs are 'dumb at the core' due to their autoregressive nature, which could be related to context amnesia. However, this is not a clear example of context amnesia.",
+  "youtube_id": "IbJ40EwaNlM",
+  "title": "Navigating Challenges and Technical Debt in LLMs Deployment: Ahmed Menshawy",
+  "elapsed_s": 12.7
+}

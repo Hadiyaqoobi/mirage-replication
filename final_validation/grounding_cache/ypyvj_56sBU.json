@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "Neither Phantom Environment Bug nor Context Amnesia is explicitly mentioned or described in the transcript.",
+  "youtube_id": "ypyvj_56sBU",
+  "title": "Top Ten Challenges to Reach AGI — Stephen Chin, Andreas Kollegger",
+  "elapsed_s": 7.6
+}

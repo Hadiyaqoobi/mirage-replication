@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "Very quickly once we started playing with this and actually using this in practice over and over again we found that the LLM had a real tendency to go down these rabbit holes where you know now that we gave it this tool to use to say I want to move on to the next question it was hard to get it to call that tool the appropriate amount of time",
+    "quote_start_position": 1225
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "So something we introduced here was let's just ask one question at a time, put that one question into the prompt that we're sending to the LLM and then introduce some tool use here where we give the LLM access to a tool where you can say I want to move on to the next question now",
+    "quote_start_position": 1055
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia are explicitly mentioned in the transcript, with direct quotes supporting each classification. The speaker describes their own experience with an AI coding tool (context amnesia) and discusses a general failure mode of LLMs (phantom bug).",
+  "youtube_id": "pzmbleiOfCM",
+  "title": "Voice Agents: the good, the bad, and the ugly",
+  "elapsed_s": 16.8
+}

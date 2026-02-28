@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The AI agent's tool calling functionality was not working during the live demo, which is an environmental or setup issue rather than a code logic error within the application being tested."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "JhJKgRAmfIU",
+    "title": "AI Red Teaming Agent: Azure AI Foundry — Nagkumar Arkalgud & Keiji Kanazawa, Microsoft",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4535,
+    "output_tokens": 266,
+    "total_tokens": 4801
+  }
+}

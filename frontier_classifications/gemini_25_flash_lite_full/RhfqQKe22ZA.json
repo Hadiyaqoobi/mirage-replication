@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Cursor Pro",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "Developers were slowed down by 19% when AI was allowed, indicating that the AI's assistance was not reliable or efficient enough, leading developers to revert to manual coding.",
+      "developer_frustration_quote": "We poured over, you know, many, many, many, many, many hours of screen recordings from these developers working on issues as part of the study. We look to dive into a bunch of hypotheses that might explain what's going on and try to categorize, you know, the things that that we think are going on versus not."
+    }
+  },
+  "_source": {
+    "youtube_id": "RhfqQKe22ZA",
+    "title": "Why Agent Hype can fall short of reality – Joel Becker, METR",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 5538,
+    "output_tokens": 335,
+    "total_tokens": 5873
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The AI tried to fix code when the real issue was the environment (e.g., server reboot needed, bad DB state, occupied port)."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": "Silent regression in fine-tuning reinforcement learning process."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer stopped trusting the AI and wrote code manually due to frustration with its performance.",
+      "developer_frustration_quote": "your iteration speed a lot. So if prompting cognitive architecture, you can do things within hours."
+    }
+  },
+  "_source": {
+    "youtube_id": "R3hTescenDw",
+    "title": "Which Jobs Can Be Replaced Today:  Fryderyk Wiatrowski and Peter Albert",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

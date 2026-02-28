@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The demo of the Knowledge Graph Builder failed to render the graph, and the presenter was unable to recover it after multiple attempts, indicating a failure in the tool's functionality or stability.",
+      "developer_frustration_quote": "Oh, no. Yeah. Oh, my wife isn't. Oh, crap. Oh, no. And it's ticking down. All right. Wait for it. Wait for it. All right. You can do it. Didn't do it."
+    }
+  },
+  "_source": {
+    "youtube_id": "knDDGYHnnSI",
+    "title": "GraphRAG: The Marriage of Knowledge Graphs and RAG: Emil Eifrem",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4481,
+    "output_tokens": 319,
+    "total_tokens": 4800
+  }
+}

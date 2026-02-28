@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "You have a lot of things at a real enterprise company that you're probably concerned with here. Things like single sign on, roll-based access control, integrating with external services in a secure way. Maybe you care about audit logs, maybe you care about compliance like SOC2, maybe you use AWS Secrets Manager, maybe you are multinational corporation needs to be internationalized.",
+    "quote_start_position": 1044
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "You have a lot of things at a real enterprise company that you're probably concerned with here. Things like single sign on, roll-based access control, integrating with external services in a secure way. Maybe you care about audit logs, maybe you care about compliance like SOC2, maybe you use AWS Secrets Manager, maybe you are multinational corporation needs to be internationalized.",
+    "quote_start_position": 1044
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia were mentioned in the same passage, indicating that the speaker is aware of both issues. The speaker also provides specific examples of how these issues can arise, further supporting the verification.",
+  "youtube_id": "Lqq_LcBaJCc",
+  "title": "How agents will unlock the $500B promise of AI - Donald Hruska, Retool",
+  "elapsed_s": 15.9
+}

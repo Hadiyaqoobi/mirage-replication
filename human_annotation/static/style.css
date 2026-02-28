@@ -1,0 +1,1112 @@
+/* ── Reset & Base ───────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 15px;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #fafaf9;
+    color: #1c1917;
+    line-height: 1.55;
+    min-height: 100vh;
+}
+
+/* ── Login Page ─────────────────────────────────────────────────── */
+.login-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #fafaf9 0%, #f0eeec 100%);
+}
+
+.login-container {
+    width: 100%;
+    max-width: 480px;
+    padding: 2rem;
+}
+
+.login-card {
+    background: #fff;
+    border: 1px solid #e7e5e4;
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.login-card h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.login-card .subtitle {
+    color: #78716c;
+    font-size: 0.95rem;
+    margin-bottom: 1.25rem;
+}
+
+.login-card .description {
+    color: #57534e;
+    font-size: 0.875rem;
+    margin-bottom: 1.5rem;
+}
+
+.coder-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.coder-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1.5rem 2.5rem;
+    border: 2px solid #e7e5e4;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.15s;
+    font-family: inherit;
+}
+
+.coder-btn:hover {
+    border-color: #3b82f6;
+    background: #eff6ff;
+    transform: translateY(-1px);
+}
+
+.coder-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: #fff;
+}
+
+.coder1-btn .coder-icon {
+    background: #3b82f6;
+}
+
+.coder2-btn .coder-icon {
+    background: #8b5cf6;
+}
+
+.coder-label {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #1c1917;
+}
+
+.login-note {
+    color: #a8a29e;
+    font-size: 0.8rem;
+}
+
+/* ── Login Mode Selector ───────────────────────────────────────── */
+.mode-selector {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+    margin: 1.25rem 0;
+    flex-wrap: wrap;
+}
+
+.mode-selector-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #57534e;
+}
+
+.mode-option {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.88rem;
+    cursor: pointer;
+    color: #44403c;
+}
+
+.mode-option small {
+    color: #78716c;
+}
+
+.coder-btn.selected {
+    border-color: #3b82f6;
+    background: #eff6ff;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.start-btn {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.15s;
+    margin-bottom: 1rem;
+}
+
+.start-btn:hover {
+    background: #2563eb;
+}
+
+/* ── Blind Mode Badge ──────────────────────────────────────────── */
+.blind-badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    background: #fef3c7;
+    color: #92400e;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+/* ── Top Bar ────────────────────────────────────────────────────── */
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 1rem;
+    background: #fff;
+    border-bottom: 1px solid #e7e5e4;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.top-bar-left,
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.top-bar-center {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1;
+    justify-content: center;
+    max-width: 400px;
+    margin: 0 1rem;
+}
+
+.nav-btn {
+    padding: 0.35rem 0.75rem;
+    border: 1px solid #d6d3d1;
+    border-radius: 6px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-family: inherit;
+    transition: all 0.1s;
+}
+
+.nav-btn:hover {
+    background: #f5f5f4;
+    border-color: #a8a29e;
+}
+
+.nav-btn:active {
+    background: #e7e5e4;
+}
+
+.primary-btn {
+    background: #3b82f6;
+    color: #fff;
+    border-color: #3b82f6;
+}
+
+.primary-btn:hover {
+    background: #2563eb;
+}
+
+.skip-btn {
+    color: #78716c;
+}
+
+.passage-counter {
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 6px;
+    background: #e7e5e4;
+    border-radius: 3px;
+    overflow: hidden;
+    min-width: 100px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #3b82f6;
+    border-radius: 3px;
+    transition: width 0.3s;
+    width: 0;
+}
+
+.progress-pct {
+    font-size: 0.8rem;
+    color: #78716c;
+    white-space: nowrap;
+}
+
+.nav-link {
+    font-size: 0.85rem;
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+.coder-badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    background: #eff6ff;
+    color: #3b82f6;
+    text-transform: capitalize;
+}
+
+/* ── Critical Banner ────────────────────────────────────────────── */
+.critical-banner {
+    background: #fefce8;
+    border-bottom: 1px solid #fde68a;
+    padding: 0.5rem 1rem;
+    font-size: 0.82rem;
+    color: #92400e;
+    text-align: center;
+    line-height: 1.4;
+}
+
+/* ── Main Layout ────────────────────────────────────────────────── */
+.annotate-main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem 1rem 2rem;
+}
+
+/* ── Passage Section ────────────────────────────────────────────── */
+.passage-section {
+    background: #fff;
+    border: 1px solid #e7e5e4;
+    border-radius: 10px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.passage-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.passage-title {
+    font-size: 1rem;
+    font-weight: 600;
+    flex: 1;
+}
+
+.stratum-badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.stratum-badge.positive_rich {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.stratum-badge.borderline {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.stratum-badge.negative {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.passage-text {
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: #292524;
+    max-height: 220px;
+    overflow-y: auto;
+    padding: 0.75rem;
+    background: #fafaf9;
+    border-radius: 6px;
+    border: 1px solid #f5f5f4;
+    user-select: text;
+}
+
+.passage-tip {
+    font-size: 0.78rem;
+    color: #a8a29e;
+    margin-top: 0.5rem;
+}
+
+/* ── Keyword Highlighting ───────────────────────────────────────── */
+.kw-death_loops-t1 {
+    background: rgba(239, 68, 68, 0.25);
+    font-weight: 600;
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+.kw-death_loops-t2 {
+    background: rgba(239, 68, 68, 0.12);
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+.kw-phantom_environment_bugs-t1 {
+    background: rgba(249, 115, 22, 0.25);
+    font-weight: 600;
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+.kw-phantom_environment_bugs-t2 {
+    background: rgba(249, 115, 22, 0.12);
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+.kw-silent_regressions-t1 {
+    background: rgba(234, 179, 8, 0.3);
+    font-weight: 600;
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+.kw-silent_regressions-t2 {
+    background: rgba(234, 179, 8, 0.15);
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+.kw-context_amnesia-t1 {
+    background: rgba(59, 130, 246, 0.2);
+    font-weight: 600;
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+.kw-context_amnesia-t2 {
+    background: rgba(59, 130, 246, 0.10);
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+.kw-human_bail_out-t1 {
+    background: rgba(139, 92, 246, 0.2);
+    font-weight: 600;
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+.kw-human_bail_out-t2 {
+    background: rgba(139, 92, 246, 0.10);
+    border-radius: 2px;
+    padding: 0 1px;
+}
+
+/* ── Failure Mode Cards ─────────────────────────────────────────── */
+.modes-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.mode-card {
+    background: #fff;
+    border: 1px solid #e7e5e4;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid #ccc;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.5rem;
+    align-items: start;
+}
+
+.mode-card[data-mode="death_loops"] {
+    border-left-color: #ef4444;
+}
+
+.mode-card[data-mode="phantom_environment_bugs"] {
+    border-left-color: #f97316;
+}
+
+.mode-card[data-mode="silent_regressions"] {
+    border-left-color: #eab308;
+}
+
+.mode-card[data-mode="context_amnesia"] {
+    border-left-color: #3b82f6;
+}
+
+.mode-card[data-mode="human_bail_out"] {
+    border-left-color: #8b5cf6;
+}
+
+.mode-card.warn-evidence {
+    border-color: #fbbf24;
+    background: #fffbeb;
+}
+
+.mode-top {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.mode-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    min-width: 150px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+    color: #57534e;
+}
+
+.radio-group input[type="radio"] {
+    cursor: pointer;
+    accent-color: #3b82f6;
+}
+
+.codebook-btn {
+    background: none;
+    border: 1px solid #d6d3d1;
+    border-radius: 4px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    color: #78716c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.1s;
+}
+
+.codebook-btn:hover {
+    background: #f5f5f4;
+    color: #1c1917;
+}
+
+.evidence-row {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.evidence-input {
+    flex: 1;
+    padding: 0.4rem 0.6rem;
+    border: 1px solid #e7e5e4;
+    border-radius: 5px;
+    font-size: 0.82rem;
+    font-family: inherit;
+    color: #1c1917;
+    background: #fafaf9;
+}
+
+.evidence-input:focus {
+    border-color: #3b82f6;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+.paste-btn {
+    padding: 0.35rem 0.6rem;
+    border: 1px solid #d6d3d1;
+    border-radius: 5px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 0.75rem;
+    color: #57534e;
+    white-space: nowrap;
+    font-family: inherit;
+    transition: all 0.1s;
+}
+
+.paste-btn:hover {
+    background: #f5f5f4;
+}
+
+/* ── Bottom Controls ────────────────────────────────────────────── */
+.bottom-controls {
+    background: #fff;
+    border: 1px solid #e7e5e4;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.confidence-group {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.control-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #57534e;
+}
+
+.conf-btn {
+    padding: 0.3rem 0.6rem;
+    border: 1px solid #d6d3d1;
+    border-radius: 5px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-family: inherit;
+    transition: all 0.1s;
+}
+
+.conf-btn.active {
+    background: #3b82f6;
+    color: #fff;
+    border-color: #3b82f6;
+}
+
+.conf-btn:hover:not(.active) {
+    background: #f5f5f4;
+}
+
+.notes-group {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex: 1;
+    min-width: 200px;
+}
+
+.notes-input {
+    flex: 1;
+    padding: 0.4rem 0.6rem;
+    border: 1px solid #e7e5e4;
+    border-radius: 5px;
+    font-size: 0.82rem;
+    font-family: inherit;
+}
+
+.notes-input:focus {
+    border-color: #3b82f6;
+    outline: none;
+}
+
+.bottom-nav {
+    display: flex;
+    gap: 0.5rem;
+    margin-left: auto;
+}
+
+/* ── Selection Floating Bar ─────────────────────────────────────── */
+.selection-bar {
+    position: fixed;
+    bottom: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1c1917;
+    color: #fff;
+    border-radius: 10px;
+    padding: 0.5rem 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    max-width: 90vw;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    z-index: 200;
+    animation: slideUp 0.15s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateX(-50%) translateY(10px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(-50%) translateY(0);
+        opacity: 1;
+    }
+}
+
+.selection-text {
+    font-size: 0.8rem;
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #d6d3d1;
+}
+
+.selection-buttons {
+    display: flex;
+    gap: 0.35rem;
+    flex-wrap: nowrap;
+}
+
+.sel-btn {
+    padding: 0.25rem 0.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #fff;
+    transition: opacity 0.1s;
+    font-family: inherit;
+}
+
+.sel-btn:hover {
+    opacity: 0.85;
+}
+
+.sel-btn[data-mode="death_loops"] {
+    background: #ef4444;
+}
+
+.sel-btn[data-mode="phantom_environment_bugs"] {
+    background: #f97316;
+}
+
+.sel-btn[data-mode="silent_regressions"] {
+    background: #eab308;
+    color: #1c1917;
+}
+
+.sel-btn[data-mode="context_amnesia"] {
+    background: #3b82f6;
+}
+
+.sel-btn[data-mode="human_bail_out"] {
+    background: #8b5cf6;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ── Modal ──────────────────────────────────────────────────────── */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    max-width: 600px;
+    width: 90vw;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.modal-close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #78716c;
+}
+
+.modal-close:hover {
+    color: #1c1917;
+}
+
+.modal-content h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.modal-content h4 {
+    font-size: 0.95rem;
+    margin: 0.75rem 0 0.3rem;
+    color: #57534e;
+}
+
+.modal-content p,
+.modal-content li {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: #44403c;
+}
+
+.modal-content ul {
+    padding-left: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.example-pos {
+    color: #166534;
+}
+
+.example-neg {
+    color: #991b1b;
+}
+
+/* ── Save Indicator ─────────────────────────────────────────────── */
+.save-indicator {
+    position: fixed;
+    top: 0.75rem;
+    right: 1rem;
+    background: #dcfce7;
+    color: #166534;
+    padding: 0.35rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    z-index: 150;
+    animation: fadeInOut 1.5s ease-out forwards;
+}
+
+@keyframes fadeInOut {
+    0% {
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+/* ── Progress Page ──────────────────────────────────────────────── */
+.progress-main {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.progress-card {
+    background: #fff;
+    border: 1px solid #e7e5e4;
+    border-radius: 12px;
+    padding: 2rem;
+}
+
+.progress-card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.big-progress-bar {
+    height: 12px;
+    background: #e7e5e4;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
+
+.big-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+    border-radius: 6px;
+    transition: width 0.5s;
+}
+
+.progress-text {
+    font-size: 0.9rem;
+    color: #57534e;
+    margin-bottom: 1.5rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card {
+    border: 1px solid #e7e5e4;
+    border-radius: 8px;
+    padding: 0.75rem;
+    border-left: 4px solid #ccc;
+}
+
+.stat-label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 0.25rem;
+}
+
+.stat-values {
+    font-size: 0.82rem;
+    color: #57534e;
+}
+
+.stat-present {
+    color: #dc2626;
+    margin-right: 0.5rem;
+}
+
+.stat-absent {
+    color: #16a34a;
+}
+
+.meta-stats {
+    display: flex;
+    gap: 2rem;
+}
+
+.meta-stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.meta-label {
+    font-size: 0.78rem;
+    color: #78716c;
+}
+
+.meta-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* ── AI Pre-fill Chips ──────────────────────────────────────────── */
+.ai-prefill-row {
+    grid-column: 1 / -1;
+    margin-bottom: 0.15rem;
+}
+
+.ai-chip {
+    display: inline-block;
+    font-size: 0.78rem;
+    padding: 0.15rem 0.55rem;
+    border-radius: 4px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.ai-chip.ai-absent {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.ai-chip.ai-present {
+    background: #fff7ed;
+    color: #9a3412;
+    border: 1px solid #fed7aa;
+}
+
+/* ── Status Badges ──────────────────────────────────────────────── */
+.status-badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    margin-left: auto;
+    white-space: nowrap;
+}
+
+.status-badge.confirmed {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-badge.overridden {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+/* ── Quick Confirm Bar ──────────────────────────────────────────── */
+.quick-confirm-bar {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    justify-content: center;
+}
+
+.quick-confirm-btn {
+    padding: 0.5rem 1.25rem;
+    border: 2px solid #16a34a;
+    border-radius: 8px;
+    background: #f0fdf4;
+    color: #166534;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+}
+
+.quick-confirm-btn:hover:not(.disabled) {
+    background: #dcfce7;
+    border-color: #15803d;
+}
+
+.quick-confirm-btn.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    border-color: #d6d3d1;
+    background: #f5f5f4;
+    color: #78716c;
+}
+
+.quick-confirm-timer {
+    font-size: 0.8rem;
+    color: #78716c;
+    font-weight: 500;
+}
+
+/* ── Override Stats (Progress page) ─────────────────────────────── */
+.override-section {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e7e5e4;
+}
+
+.override-section h3 {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.override-summary {
+    font-size: 0.9rem;
+    color: #57534e;
+    margin-bottom: 0.75rem;
+}
+
+.override-bar {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.override-item {
+    font-size: 0.82rem;
+    padding: 0.25rem 0.6rem;
+    background: #eff6ff;
+    border-radius: 4px;
+    color: #1e40af;
+}
+
+/* ── Confirm & Save Buttons ─────────────────────────────────────── */
+.confirm-next-btn {
+    background: #16a34a;
+    color: #fff;
+    border-color: #16a34a;
+    font-weight: 600;
+}
+
+.confirm-next-btn:hover {
+    background: #15803d;
+    border-color: #15803d;
+}
+
+.save-now-btn {
+    background: #f0fdf4;
+    color: #166534;
+    border-color: #16a34a;
+    font-weight: 600;
+}
+
+.save-now-btn:hover {
+    background: #dcfce7;
+}
+
+.save-error {
+    background: #fee2e2 !important;
+    color: #991b1b !important;
+}
+
+/* ── Keyboard hint ──────────────────────────────────────────────── */
+@media (max-width: 900px) {
+    .annotate-main {
+        padding: 0.5rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .bottom-nav {
+        justify-content: center;
+    }
+}

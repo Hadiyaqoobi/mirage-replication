@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "Logging a packet drop on a microcontroller took enough time to cause the next packet to be dropped, leading to a continuous cycle of logging and packet drops.",
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Actuator/Motor Control",
+      "description": "The AI's attempts to fix synchronization issues in a multi-threaded system led to desynchronization in the receive side, causing the policy to work with stale data and resulting in skipped data processing and a 'jittery' or 'catching up' behavior in the motors."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "bCGbuyv8PMk",
+    "title": "Rishabh Garg, Tesla Optimus — Challenges in High Performance Robotics Systems",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 3693,
+    "output_tokens": 318,
+    "total_tokens": 4011
+  }
+}

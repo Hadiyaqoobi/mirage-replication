@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude Code",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The AI tried to fix code when the real issue was the environment (e.g., server reboot needed, bad DB state, occupied port)."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI's unreliability and tendency to produce incorrect results led the developer to stop trusting it and write the code manually.",
+      "developer_frustration_quote": "How is this even possible? But I think you get where I'm going with this."
+    }
+  },
+  "_source": {
+    "youtube_id": "L8OoYeDI_ls",
+    "title": "Evals Are Not Unit Tests — Ido Pesok, Vercel v0",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "Now, if you're building MCP servers and remote MCP servers specifically, one of the things that you're connecting to are likely third party APIs, whether it's your own or somebody else's, and that API requires user context.",
+    "quote_start_position": 246
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug. However, there is some indirect discussion about the importance of considering environmental factors when building MCP servers.",
+  "youtube_id": "PHBGhUKAM-w",
+  "title": "Building Protected MCP Servers — Den Delimarsky and Julia Kasper, MCP Steering Committee & Microsoft",
+  "elapsed_s": 11.6
+}

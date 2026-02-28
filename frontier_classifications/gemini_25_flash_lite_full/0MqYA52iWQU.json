@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The speaker describes a scenario where the Wi-Fi did not work when trying to purchase a shirt through the MCP system, implying a failure in the system's ability to complete a transaction due to connectivity issues, leading to a manual intervention to provide details.",
+      "developer_frustration_quote": "And of course the Wi-Fi will not work."
+    }
+  },
+  "_source": {
+    "youtube_id": "0MqYA52iWQU",
+    "title": "(possible dupe but better sound) What does Enterprise Ready MCP mean? — Tobin South, WorkOS",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 3669,
+    "output_tokens": 290,
+    "total_tokens": 3959
+  }
+}

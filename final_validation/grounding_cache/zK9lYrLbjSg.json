@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "And that's how we can calculate the total cost of a request, where we use the input token price, and then our candidate tokens, and the thought tokens.",
+    "quote_start_position": 2345
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "There is no direct evidence of a Phantom Environment Bug in the transcript. However, there is an instance where the speaker discusses how to calculate the total cost of a request, which implies that they are aware of the context and can recall it.",
+  "youtube_id": "zK9lYrLbjSg",
+  "title": "AI Engineering with the Google Gemini 2.5 Model Family - Philipp Schmid, Google DeepMind",
+  "elapsed_s": 11.9
+}

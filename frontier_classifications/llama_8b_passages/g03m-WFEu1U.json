@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": "Cursor",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The AI tried to fix code when the real issue was the environment (e.g., server reboot needed, bad DB state)"
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI forgot or silently deleted key files being taken out of the context window"
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "g03m-WFEu1U",
+    "title": "How to Improve your Vibe Coding — Ian Butler",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

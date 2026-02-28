@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Cursor Composer",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI agent was too slow (taking 10-20 minutes for tasks) and frustrating, leading to a desire to abandon it and code manually.",
+      "developer_frustration_quote": "it works. But it's kind of frustrating. You really want to do whatever you're trying to do, but it's a little slow, almost to or sometimes you wish that you just didn't have Wi-Fi at all."
+    }
+  },
+  "_source": {
+    "youtube_id": "fL1iJHtl51Q",
+    "title": "Building Cursor Composer – Lee Robinson, Cursor",
+    "model": "gemini-2.5-flash",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4155,
+    "output_tokens": 313,
+    "total_tokens": 6733
+  }
+}

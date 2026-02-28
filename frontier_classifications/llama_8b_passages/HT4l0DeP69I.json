@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": "AWS Lambda"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "Developer expressed frustration with the AI's inability to launch a rocket and implied that they wanted to do it manually.",
+      "developer_frustration_quote": "Actually, I'd really like to see launching a rocket. So I say that from time to time. We need to go do that. We need to build that."
+    }
+  },
+  "_source": {
+    "youtube_id": "HT4l0DeP69I",
+    "title": "Ship it! Building Production Ready Agents — Mike Chambers, AWS",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

@@ -1,0 +1,21 @@
+mode,method,precision,recall,f1,n
+Death Loops,Gemini-2.5-Pro,1.000,1.000,1.000,73
+Death Loops,LLM-3B,0.000,0.000,0.000,73
+Death Loops,LLM-8B,0.000,0.000,0.000,73
+Death Loops,Dictionary,0.000,0.000,0.000,73
+Phantom Env Bugs,Gemini-2.5-Pro,1.000,1.000,1.000,74
+Phantom Env Bugs,LLM-3B,0.000,0.000,0.000,74
+Phantom Env Bugs,LLM-8B,0.000,0.000,0.000,74
+Phantom Env Bugs,Dictionary,0.024,1.000,0.047,74
+Silent Regressions,Gemini-2.5-Pro,1.000,1.000,1.000,74
+Silent Regressions,LLM-3B,0.062,0.333,0.105,74
+Silent Regressions,LLM-8B,0.143,0.667,0.235,74
+Silent Regressions,Dictionary,0.200,0.667,0.308,74
+Context Amnesia,Gemini-2.5-Pro,1.000,1.000,1.000,73
+Context Amnesia,LLM-3B,0.100,0.333,0.154,73
+Context Amnesia,LLM-8B,0.000,0.000,0.000,73
+Context Amnesia,Dictionary,0.050,1.000,0.095,73
+Human Bail-Out,Gemini-2.5-Pro,1.000,1.000,1.000,72
+Human Bail-Out,LLM-3B,0.000,0.000,0.000,72
+Human Bail-Out,LLM-8B,0.020,0.500,0.039,72
+Human Bail-Out,Dictionary,0.037,0.500,0.069,72

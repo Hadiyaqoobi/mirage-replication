@@ -1,0 +1,5 @@
+passage_id,title,mode,ai_said,coder1,coder1_status,coder1_evidence,coder2,coder2_status,coder2_evidence,both_overrode,disagree_on_override
+P007,"Five hard earned lessons about Evals — Ankur Goyal, Braintrust",Human Bail-Out,0,0,confirmed,,1,overridden,,False,True
+P012,Don't just slap on a chatbot: building AI that works before you ask,Context Amnesia,0,0,confirmed,,1,overridden,,False,True
+P025,Agentic GraphRAG: Simplifying Retrieval Across Structured & Unstructured Data — Zach Blumenfeld,Death Loops,0,0,confirmed,,1,overridden,,False,True
+P059,"Building AI Agents that actually automate Knowledge Work - Jerry Liu, LlamaIndex",Human Bail-Out,0,0,confirmed,,1,overridden,,False,True

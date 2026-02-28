@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "If you can get away with starting with a prompt model like GPT-4, then you're in a great spot because you can very accurately capture that input distribution, you know what your model is going to need to do, and you can just train a model that's really, really going to doing that.",
+    "quote_start_position": 1345
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "There is some evidence of context amnesia in the transcript, but it's not directly related to the speaker's own experience. The quote suggests that using a prompt model like GPT-4 can help capture the input distribution and train a model that meets those needs.",
+  "youtube_id": "-hYqt8M9u_M",
+  "title": "The GenAI Maturity Curve or  You Probably Don't Need Fine Tuning: Kyle Corbitt",
+  "elapsed_s": 20.3
+}

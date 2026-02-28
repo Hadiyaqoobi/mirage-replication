@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "And then in the next phase what you can do is you can run graph algorithms for enrichment which then for instance can do clustering on the entity graph and then you generate something like communities where an LLM can generate summaries across them as such and for especially last one it's interesting because what you identify is actually cross document topics right so because it's basically each document is in busy temporal vertical representation of information but what this is actually it looks at which topics are reoccurring across many different documents so you find these kind of topic clusters across documents as well",
+    "quote_start_position": 2465
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "There is no direct evidence of a Phantom Environment Bug in the transcript, and while there are mentions of environmental factors affecting AI performance, they do not relate to an AI coding agent trying to fix code when the real issue was environmental. The only mention of context amnesia is in the third-party discourse section where it discusses graph algorithms for enrichment and clustering on entity graphs.",
+  "youtube_id": "XNneh6-eyPg",
+  "title": "Practical GraphRAG: Making LLMs smarter with Knowledge Graphs — Michael, Jesus, and Stephen, Neo4j",
+  "elapsed_s": 15.6
+}

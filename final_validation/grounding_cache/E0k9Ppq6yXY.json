@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "And that's like a devastating error if you're trying to build like a consumer app right and it's also something that just a human would never do I think like humans something like this would get like written to your quote unquote core memory very aggressively.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript mentions context amnesia as a problem, but it does not explicitly discuss phantom environment bugs. However, the speaker does describe a scenario where an AI makes a mistake due to lack of memory, which is related to the concept of phantom environment bugs.",
+  "youtube_id": "E0k9Ppq6yXY",
+  "title": "Stateful Agents — Full Workshop with Charles Packer of Letta and MemGPT",
+  "elapsed_s": 13.1
+}

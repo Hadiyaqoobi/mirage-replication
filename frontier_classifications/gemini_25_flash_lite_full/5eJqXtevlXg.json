@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Codex CLI",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer had to manually configure complex sandbox permissions and disable specific logging features to get the sub-agent functionality to work as intended, indicating a significant hurdle in the AI's ability to operate autonomously within the desired environment without extensive human intervention.",
+      "developer_frustration_quote": "And I banged my head against the wall a long time trying to get this to work."
+    }
+  },
+  "_source": {
+    "youtube_id": "5eJqXtevlXg",
+    "title": "Hacking Subagents Into Codex CLI — Brian John, Betterup",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 3443,
+    "output_tokens": 297,
+    "total_tokens": 3742
+  }
+}

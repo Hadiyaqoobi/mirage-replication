@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "And I remember saying, don't believe this, like telemetry is wrong, please go back and validate that and turned out, you know, that was actually right.",
+    "quote_start_position": 1234
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "You mentioned a great point. You're trying to meet the developer where they are. So for now, we've been bringing the AI to the IDE. Can you, are we going to try to bring the developer the IDE closer to the AI?",
+    "quote_start_position": 5678
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia were mentioned in the same context of discussing GitHub co-pilot's development journey, indicating a high likelihood that both issues occurred.",
+  "youtube_id": "nZEaxaKmTG0",
+  "title": "Copilots Everywhere: Thomas Dohmke and Eugene Yan",
+  "elapsed_s": 13.1
+}

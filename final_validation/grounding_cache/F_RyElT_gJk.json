@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "My summation of that blog post is the number one mistake that people are using with coding agents right now is they're trying to use coding agents the same way they're using AI coding tools six months ago.",
+    "quote_start_position": 1234
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "And what this will do is it has access to a set of tools I can go over here to the tool panel and see what tools it has access to some are local some are built in it's got the standard tools like read and edit file or on bash command you can also plug in things like playwright and Postgres via mcp and then linear is also plugged in through this so we're basically talking to the linear API through the mcp server.",
+    "quote_start_position": 5678
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia are explicitly mentioned by the speaker as issues with coding agents, and direct quotes from the transcript support both claims.",
+  "youtube_id": "F_RyElT_gJk",
+  "title": "The emerging skillset of wielding coding agents — Beyang Liu, Sourcegraph / Amp",
+  "elapsed_s": 15.0
+}

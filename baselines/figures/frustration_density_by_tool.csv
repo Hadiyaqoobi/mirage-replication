@@ -1,0 +1,11 @@
+tool,n,mean_frust_density,median
+v0,14,1.166,0.907
+codex,28,1.106,0.835
+windsurf,18,1.030,0.921
+claude,82,0.992,0.888
+cursor,107,0.989,0.888
+bolt,18,0.897,0.894
+continue,199,0.854,0.808
+copilot,39,0.824,0.724
+github copilot,13,0.676,0.649
+devin,11,0.638,0.458

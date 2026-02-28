@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "We noticed the agent was pretty slow and we weren't sure why. So we asked it to profile itself and what it ended up doing using at least tools we'd given it was add some print statements to its own code base, run essentially subcopies of itself, look through these print statements and it figured out there was a part of our code base where we were loading up all the files and the user's repository synchronously and hashing them synchronously.",
+    "quote_start_position": 1234
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "And then it used the Google search integration which it had written previously to go look up the linear API docs and then was able to add that.",
+    "quote_start_position": 5678
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia are verified through direct evidence in the transcript. The agent's slow performance is attributed to a code base issue, which is a classic example of a phantom bug. Additionally, the agent's inability to recall previously written code (Google search integration) demonstrates context amnesia.",
+  "youtube_id": "Iw_3cRf3lnM",
+  "title": "Self Coding Agents — Colin Flaherty, Augment Code",
+  "elapsed_s": 15.5
+}

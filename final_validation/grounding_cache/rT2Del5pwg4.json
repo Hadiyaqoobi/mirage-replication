@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "You probably should not do that. You probably should undo that and try to go back to the way the outside world does software development because then you are not fighting the training set.",
+    "quote_start_position": 1234
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "They will write a test that says hey boss I push the button and the button pushed successfully test passed. Like so there is a sort of a larger problem that a lot of enterprises have in particular which is there's a lot of legacy code bases that either we're not designed with testing in mind or we're not designed with like high quality testing in mind.",
+    "quote_start_position": 5678
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both classifications are verified through direct evidence from the transcript, and they co-occur as the speaker discusses how agents struggle with legacy code bases that lack proper testing and structure.",
+  "youtube_id": "rT2Del5pwg4",
+  "title": "Developer Experience in the Age of AI Coding Agents – Max Kanat-Alexander, Capital One",
+  "elapsed_s": 14.4
+}

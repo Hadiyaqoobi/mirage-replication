@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annotation Tool &mdash; Progress{% if blind %} (Blind){% endif %}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <a href="/annotate" class="nav-link">&larr; Back to Annotating</a>
+        </div>
+        <div class="top-bar-center">
+            <strong>{% if blind %}Blind Re-Annotation{% else %}Progress Dashboard{% endif %}</strong>
+        </div>
+        <div class="top-bar-right">
+            {% if blind %}<span class="blind-badge">BLIND MODE</span>{% endif %}
+            <span id="coder-label" class="coder-badge">{{ coder }}</span>
+            <a href="/logout" class="nav-link">Logout</a>
+        </div>
+    </header>
+
+    <main class="progress-main">
+        <div class="progress-card" id="progress-card">
+            <h2 id="progress-title">Loading&hellip;</h2>
+            <div class="big-progress-bar">
+                <div class="big-progress-fill" id="big-progress-fill"></div>
+            </div>
+            <p id="progress-text" class="progress-text"></p>
+
+            <div class="stats-grid" id="stats-grid"></div>
+
+            <div class="meta-stats" id="meta-stats"></div>
+
+            <!-- Override tracking (standard mode only) -->
+            <div class="override-section" id="override-section"></div>
+        </div>
+    </main>
+
+    <script>
+        const BLIND = {{ 'true' if blind else 'false' }};
+        const MODE_LABELS = {
+            'death_loops': 'Death Loops',
+            'phantom_environment_bugs': 'Phantom Env Bugs',
+            'silent_regressions': 'Silent Regressions',
+            'context_amnesia': 'Context Amnesia',
+            'human_bail_out': 'Human Bail-Out',
+        };
+        const MODE_COLORS = {
+            'death_loops': '#ef4444',
+            'phantom_environment_bugs': '#f97316',
+            'silent_regressions': '#eab308',
+            'context_amnesia': '#3b82f6',
+            'human_bail_out': '#8b5cf6',
+        };
+
+        async function loadProgress() {
+            const resp = await fetch('/api/progress');
+            const data = await resp.json();
+
+            const pct = data.total > 0 ? Math.round(data.completed / data.total * 100) : 0;
+            const coderLabel = data.coder === 'coder1' ? 'Coder 1' : 'Coder 2';
+            const modeLabel = BLIND ? 'Blind Re-Annotation' : 'Progress';
+            document.getElementById('progress-title').textContent = `${coderLabel} ${modeLabel}`;
+            document.getElementById('big-progress-fill').style.width = pct + '%';
+            document.getElementById('progress-text').textContent =
+                `${data.completed} of ${data.total} passages completed (${pct}%)`;
+
+            const modes = Object.keys(MODE_LABELS);
+
+            let gridHTML = '';
+            for (const key of modes) {
+                const stats = data.mode_stats[key] || { present: 0, absent: 0 };
+                gridHTML += `
+                    <div class="stat-card" style="border-left-color: ${MODE_COLORS[key]}">
+                        <div class="stat-label">${MODE_LABELS[key]}</div>
+                        <div class="stat-values">
+                            <span class="stat-present">${stats.present} present</span>
+                            <span class="stat-absent">${stats.absent} absent</span>
+                        </div>
+                    </div>`;
+            }
+            document.getElementById('stats-grid').innerHTML = gridHTML;
+
+            const avgTime = data.avg_time_seconds > 0
+                ? (data.avg_time_seconds / 60).toFixed(1) + ' min'
+                : '&mdash;';
+            document.getElementById('meta-stats').innerHTML = `
+                <div class="meta-stat">
+                    <span class="meta-label">Avg Confidence</span>
+                    <span class="meta-value">${data.avg_confidence > 0 ? data.avg_confidence.toFixed(1) + '/3.0' : '&mdash;'}</span>
+                </div>
+                <div class="meta-stat">
+                    <span class="meta-label">Avg Time per Passage</span>
+                    <span class="meta-value">${avgTime}</span>
+                </div>
+            `;
+
+            // Override section (standard mode only)
+            const overrideEl = document.getElementById('override-section');
+            if (BLIND) {
+                overrideEl.innerHTML = '';
+            } else {
+                const totalCls = data.total_classifications || 0;
+                const totalOvr = data.total_overrides || 0;
+                const ovrPct = totalCls > 0 ? (totalOvr / totalCls * 100).toFixed(1) : 0;
+                let html = '<h3>AI Override Tracking</h3>';
+                if (totalCls > 0) {
+                    html += `<p class="override-summary">You overrode the AI on <strong>${totalOvr}/${totalCls}</strong> classifications (<strong>${ovrPct}%</strong>)</p>`;
+                    html += '<div class="override-bar">';
+                    for (const key of modes) {
+                        const ovr = (data.override_by_mode || {})[key] || 0;
+                        if (ovr > 0) html += `<span class="override-item">${MODE_LABELS[key]}: ${ovr}</span>`;
+                    }
+                    if (totalOvr === 0) html += '<span class="override-item" style="background:#dcfce7;color:#166534">No overrides yet</span>';
+                    html += '</div>';
+                } else {
+                    html += '<p class="override-summary">No annotations yet</p>';
+                }
+                overrideEl.innerHTML = html;
+            }
+        }
+        loadProgress();
+    </script>
+</body>
+
+</html>

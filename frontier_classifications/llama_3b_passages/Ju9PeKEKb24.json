@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": "Cursor",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer expressed frustration with the AI's inability to make decisions without human intervention.",
+      "developer_frustration_quote": "Agents should be able to do all these things in one simple step."
+    }
+  },
+  "_source": {
+    "youtube_id": "Ju9PeKEKb24",
+    "title": "Ionic Launch: Opening the economy to AI agents",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

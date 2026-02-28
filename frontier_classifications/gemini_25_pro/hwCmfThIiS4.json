@@ -1,0 +1,42 @@
+{
+  "video_metadata": {
+    "agent_used": "strands",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "hwCmfThIiS4",
+    "title": "VoiceVision RAG - Integrating Visual Document Intelligence with Voice Response — Suman Debnath, AWS",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  },
+  "_usage": {
+    "input_tokens": 971,
+    "output_tokens": 233,
+    "total_tokens": 2299
+  }
+}

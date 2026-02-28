@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "The AI gets stuck trying to fix the same error, using multiple techniques, and polluting the context window with incorrect error information.",
+      "turns_wasted": "Potentially dozens of turns, leading to a day's worth of work if not optimized."
+    },
+    "phantom_environment_bugs": {
+      "occurred": null,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Code generation/modification",
+      "description": "An AI model (Cloud Sonnet 3.5) generated code that looked reasonable but was incorrect due to type signature mismatches between different systems (Grit's VS Code extension and LSP ranges), causing it to break in production. Humans could not easily identify the error by visual inspection."
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI forgot or failed to utilize a necessary function ('convert LSP range to grip range') that was present in its context window, leading to an incorrect code generation until a compiler error forced its use."
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "Ve-akpov78Q",
+    "title": "Code Generation and Maintenance at Scale: Morgante Pell",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 5579,
+    "output_tokens": 375,
+    "total_tokens": 5954
+  }
+}

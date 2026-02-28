@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "Agents would lose logical links to stuff they've already read and their ability to reason and come up with connections across a code base. When agents reached context limits, they would summarize or compact files, reducing their ability to detect and understand bugs."
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "An agent generated 70 false positive bug reports for a single task, making it impractical and untrustworthy for developers to review them.",
+      "developer_frustration_quote": "no developers are going to go through all of those. You're not going to sit there and try to figure out what bugs actually exist."
+    }
+  },
+  "_source": {
+    "youtube_id": "g03m-WFEu1U",
+    "title": "How to Improve your Vibe Coding — Ian Butler",
+    "model": "gemini-2.5-flash",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 2171,
+    "output_tokens": 334,
+    "total_tokens": 3942
+  }
+}

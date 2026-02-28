@@ -1,0 +1,37 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "A slow CI/test cycle (15-20 minutes) causing the agent to repeatedly try and fail without efficient feedback.",
+      "turns_wasted": 5
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Unspecified backend logic",
+      "description": "The agent makes a change that passes superficial tests (e.g., 'the button pushed successfully'), but causes an unseen failure ('the explosion behind it') due to a lack of deep, high-quality validation in the test suite."
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The 'why' behind the code: business requirements, system specifications, and tribal knowledge from verbal meetings that were never written down."
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The agent produced 'relative levels of nonsense' when working on a bad codebase with a confusing environment, leading to developer frustration and eventual capitulation.",
+      "developer_frustration_quote": "I think it works"
+    }
+  },
+  "_source": {
+    "youtube_id": "rT2Del5pwg4",
+    "variant": "original",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  }
+}

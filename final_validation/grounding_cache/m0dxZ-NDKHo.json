@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "So we decided that for immediate results we were going to fine tune it. So we did some fine tuning of this agent with some schema information as well as example queries.",
+    "quote_start_position": 2345
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript does not provide direct evidence for a Phantom Environment Bug, but it mentions an attempt to use RAG to query the knowledge graph that was not working out well. For Context Amnesia, there is a clear example of fine-tuning an agent with schema information and example queries after realizing the initial approach was not effective.",
+  "youtube_id": "m0dxZ-NDKHo",
+  "title": "Multi Agent AI and Network Knowledge Graphs for Change — Ola Mabadeje, Cisco",
+  "elapsed_s": 12.2
+}

@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI repeatedly failed to correctly identify and add the book 'Dream Count' to the reading list, and also struggled with the 'three-body problem trilogy' books, instead adding 'segmentation false' multiple times. It also failed to correctly spell the name 'Quinn'."
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI repeatedly failed to perform the requested tasks accurately, specifically with adding books to a reading list and spelling a name correctly, leading to frustration and a loss of confidence in the AI's ability to execute the commands.",
+      "developer_frustration_quote": "Segmentation false is great, but I would really like to read Dream Count."
+    }
+  },
+  "_source": {
+    "youtube_id": "fWY1FQwpWkY",
+    "title": "Milliseconds to Magic: Real‑Time Workflows using the Gemini Live API and Pipecat",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4612,
+    "output_tokens": 343,
+    "total_tokens": 4955
+  }
+}

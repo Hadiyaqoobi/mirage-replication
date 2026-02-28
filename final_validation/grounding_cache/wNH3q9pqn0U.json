@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "And then I also played with different samples. So I had samples that I would put in the fridge and in the room and like a different temperature. So I could also measure and have like control groups for that.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not contain direct evidence of a Phantom Environment Bug, but it does show an instance where the speaker forgot or lost track of previously established context (context amnesia).",
+  "youtube_id": "wNH3q9pqn0U",
+  "title": "Real-time Experiments with an AI Co-Scientist - Stefania Druga, fmr. Google Deepmind",
+  "elapsed_s": 11.4
+}

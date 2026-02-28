@@ -1,0 +1,31 @@
+{
+  "video_metadata": {
+    "agent_used": "Cursor",
+    "primary_language_or_framework": "null"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": "Database Schema, UI, Routing",
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "Agents need either a CLI or an API to take action.",
+      "developer_frustration_quote": "Exactly what I said, why would you choose to do something else?"
+    }
+  }
+}

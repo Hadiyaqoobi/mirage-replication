@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "And managing context ourselves was kind of a pain. So then we get into phase two. Where the host application is like, hey, I'm like regular code. I interface with this LLM. I could tell the LLM, hey, I need you to let me know if you need more context. And I can go get it for you.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript mentions 'context amnesia' as a problem in phase one, but the speaker does not describe their own experience with an AI coding tool. The quote from phase two suggests that managing context was a pain and that the host application can interface with the LLM to get more context.",
+  "youtube_id": "EyZiAp0pelw",
+  "title": "Letting AI Interface with your App with MCP — Kent C Dodds",
+  "elapsed_s": 13.7
+}

@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "Then he thought for 17 seconds, obviously, it's all calling those Python analysis, OpenCV goes crazy.",
+    "quote_start_position": "approx. word position: 147"
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "And then I re-render the image, and I see the same. It's like, like, philosophers always tell you about, like, oh, we are limited by our senses.",
+    "quote_start_position": "approx. word position: 563"
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia were directly mentioned in the transcript with clear evidence from the speaker's personal experience.",
+  "youtube_id": "h5ItAJuB3Fc",
+  "title": "Perceptual Evaluations: Evals for Aesthetics — Diego Rodriguez, Krea.ai",
+  "elapsed_s": 12.1
+}

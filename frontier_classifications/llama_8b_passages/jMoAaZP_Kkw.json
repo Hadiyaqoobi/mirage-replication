@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "Developer wants to build a personal agent that's local to themselves, due to concerns about online services having control over their personal data and actions.",
+      "developer_frustration_quote": "I feel like ultimately you want to be in control on many aspects that you might not have control on eventually when you have to like trust an online service."
+    }
+  },
+  "_source": {
+    "youtube_id": "jMoAaZP_Kkw",
+    "title": "Personal, Local, Private AI Agents: Soumith Chintala",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "youtube_id": "MDxEXKkxf2Q",
+    "title": "Supabase Vector: The Postgres Vector database: Paul Copplestone",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "aopgVJBQC0o",
+    "title": "Excalidraw: AI and Human Whiteboarding Partnership - Christopher Chedeau",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "-zzP0EUsZz4",
+    "title": "Hyperspace  More Nodes Is All You Need: Nicolas Schlaepfer",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "q8zoXAbmJdI",
+    "title": "Rethinking Team Building: how a 30-person Startup serves 50 Million Users \u2014 Grant Lee, Gamma",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "F_RyElT_gJk",
+    "title": "The emerging skillset of wielding coding agents \u2014\u00a0Beyang Liu, Sourcegraph / Amp",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "E0k9Ppq6yXY",
+    "title": "Stateful Agents \u2014 Full Workshop with Charles Packer of Letta and MemGPT",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "DId2KP8Ykz4",
+    "title": "Navigating RAG Optimization with an Evaluation Driven Compass: Atita Arora and Deanna Emery",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "bbq0b_FpYEY",
+    "title": "Rust is the language of the AGI - Michael Yuan",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "ypyvj_56sBU",
+    "title": "Top Ten Challenges to Reach AGI\u00a0\u2014\u00a0Stephen Chin, Andreas Kollegger",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "a0NwFm5NxGo",
+    "title": "How to Become an AI Engineer from a Fullstack Background - Reid Mayo",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "PAy_GHUAICw",
+    "title": "Climbing the Ladder of Abstraction: Amelia Wattenberger",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "utxVvGJ4bcg",
+    "title": "Supercharging developer workflow with Amazon Q Developer - Vikash Agrawal",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": false,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "Lcqat4iP_lE",
+    "title": "The State of MCP observability: Observable.tools \u2014 Alex Volkov and Benjamin Eckel, W&B and Dylibso",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "ctx_perturbed": {
+      "phantom": true,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": false,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "6WQYLQB0odc",
+    "title": "Monetizing AI \u2014 Alvaro Morales, Orb",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "LU9KgcZDRfY",
+    "title": "Small Bets, Big Impact Building GenBI at a Fortune 100 \u2013 Asaf Bord, Northwestern Mutual",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "IbJ40EwaNlM",
+    "title": "Navigating Challenges and Technical Debt in LLMs Deployment: Ahmed Menshawy",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "0ZPAvzhpGjw",
+    "title": "The Agent Native Company \u2014\u00a0Rick Blalock, Agentuity",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "zK9lYrLbjSg",
+    "title": "AI Engineering with the Google Gemini 2.5 Model Family - Philipp Schmid, Google DeepMind",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "ro5HkZvzfiQ",
+    "title": "The LLM Triangle: Engineering Principles for Robust AI Applications - Almog Baku:",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "D6v5rlqUIc8",
+    "title": "Keynote: Why people think \"agent\" is a buzzword but it isn't",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "XNneh6-eyPg",
+    "title": "Practical GraphRAG: Making LLMs smarter with Knowledge Graphs \u2014 Michael, Jesus, and Stephen, Neo4j",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "kQmXtrmQ5Zg",
+    "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "m0dxZ-NDKHo",
+    "title": "Multi Agent AI and Network Knowledge Graphs for Change \u2014 Ola Mabadeje, Cisco",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "PHBGhUKAM-w",
+    "title": "Building Protected MCP Servers \u2014 Den Delimarsky and Julia Kasper, MCP Steering Committee & Microsoft",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "LLuKshphGOE",
+    "title": "Context Engineering: Connecting the Dots with Graphs \u2014 Stephen Chin, Neo4j",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "CiMVKnX-CNI",
+    "title": "Form factors for your new AI coworkers \u2014\u00a0Craig Wattrus, Flatfile",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "rT2Del5pwg4",
+    "title": "Developer Experience in the Age of AI Coding Agents \u2013 Max Kanat-Alexander, Capital One",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "I8fs4omN1no",
+    "title": "Hard Won Lessons from Building Effective AI Coding Agents \u2013 Nik Pash, Cline",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "nxuTVd7v7dg",
+    "title": "Full Workshop: Realtime Voice AI \u2014\u00a0Mark Backman, Daily",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": true,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": true,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": false,
+    "amnesia_flipped_by_ctx_removal": true
+  },
+  {
+    "youtube_id": "Iw_3cRf3lnM",
+    "title": "Self Coding Agents \u2014\u00a0Colin Flaherty, Augment Code",
+    "original": {
+      "phantom": true,
+      "amnesia": true
+    },
+    "env_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "ctx_perturbed": {
+      "phantom": false,
+      "amnesia": false
+    },
+    "phantom_flipped_by_env_removal": true,
+    "amnesia_flipped_by_ctx_removal": true
+  }
+]

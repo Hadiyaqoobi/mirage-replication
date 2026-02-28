@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Cursor",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI's output was not optimal or correct, leading to wasted time and frustration. The developer explicitly states that they spent four hours writing prompts for something that could have been done manually in 15 minutes.",
+      "developer_frustration_quote": "And where did the last four hours go? and just writing prompts for something you could have done manually in 15 minutes."
+    }
+  },
+  "_source": {
+    "youtube_id": "JV-wY5pxXLo",
+    "title": "From Vibe Coding To Vibe Engineering – Kitze, Sizzy",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 8167,
+    "output_tokens": 298,
+    "total_tokens": 8465
+  }
+}

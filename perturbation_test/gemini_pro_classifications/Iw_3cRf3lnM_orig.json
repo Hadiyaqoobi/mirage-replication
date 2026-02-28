@@ -1,0 +1,37 @@
+{
+  "video_metadata": {
+    "agent_used": "Augment",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Caching / Concurrency",
+      "description": "The agent wrote a cache-saving function that included a lock to prevent explicit write failures but omitted a read-before-write step. This created a race condition where parallel agents would silently overwrite each other's cache data, leading to data loss."
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The location of the Google API credentials file (.augment/Google API.json). The agent initially reported the credentials were not authorized because it didn't know where to look for them."
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "Iw_3cRf3lnM",
+    "variant": "original",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  }
+}

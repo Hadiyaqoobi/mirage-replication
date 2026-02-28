@@ -1,0 +1,42 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": "AWS Lambda"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The stateful, long-running agents were deployed on a stateless, time-limited serverless environment (AWS Lambda), causing timeouts that were an architectural issue, not a code logic bug."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer realized the chosen serverless architecture was fundamentally incompatible with the stateful, long-running nature of the agents, leading to timeouts and necessitating a complete manual re-architecture.",
+      "developer_frustration_quote": "ah crap, I got to re-architect this whole thing"
+    }
+  },
+  "_source": {
+    "youtube_id": "yASxPZ-tZe0",
+    "title": "Conquering Agent Chaos — Rick Blalock, Agentuity",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  },
+  "_usage": {
+    "input_tokens": 955,
+    "output_tokens": 318,
+    "total_tokens": 2441
+  }
+}

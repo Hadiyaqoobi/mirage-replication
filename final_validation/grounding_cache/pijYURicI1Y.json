@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "Large language models are great, but they're frozen in time and they cannot solve task on data they have not seen before.",
+    "quote_start_position": 123
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "There is no direct evidence of a Phantom Environment Bug in the transcript, but there is an indirect mention of large language models being 'frozen in time' which could be related to context amnesia.",
+  "youtube_id": "pijYURicI1Y",
+  "title": "Building efficient hybrid context query for LLM grounding: Simrat Hanspal",
+  "elapsed_s": 10.1
+}

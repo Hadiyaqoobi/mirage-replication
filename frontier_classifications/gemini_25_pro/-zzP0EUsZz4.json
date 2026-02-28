@@ -1,0 +1,42 @@
+{
+  "video_metadata": {
+    "agent_used": "Hyperspace / HyperEngine B3",
+    "primary_language_or_framework": "Python, React"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "-zzP0EUsZz4",
+    "title": "Hyperspace  More Nodes Is All You Need: Nicolas Schlaepfer",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  },
+  "_usage": {
+    "input_tokens": 945,
+    "output_tokens": 241,
+    "total_tokens": 2522
+  }
+}

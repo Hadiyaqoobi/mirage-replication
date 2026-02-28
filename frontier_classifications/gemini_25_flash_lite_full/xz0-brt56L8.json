@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The speaker encountered technical difficulties and encountered errors, leading them to switch to pre-written code to continue the presentation.",
+      "developer_frustration_quote": "I feel like I'm encountering some technical difficulties, but I just want to explain a little bit of what I'm happening. I'm really sorry."
+    }
+  },
+  "_source": {
+    "youtube_id": "xz0-brt56L8",
+    "title": "Building Intelligent Research Agents with Manus - Ivan Leo, Manus AI (now Meta Superintelligence)",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 17477,
+    "output_tokens": 284,
+    "total_tokens": 17761
+  }
+}

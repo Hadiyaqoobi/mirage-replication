@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "I almost wish like in hindsight we could have like really just taken our time to appreciate how much things are changing and evolving before going to like full steam ahead like let's just build build because part of that I think realization that we did have starting to build is that hey because things are moving so fast like are there infrastructure decisions we should be thinking about earlier much earlier on before things become too late you get to scale where it's impossible to unwind",
+    "quote_start_position": 1341
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug, but there is some indirect discussion about the importance of taking time to appreciate how much things are changing and evolving before moving too quickly. This could be related to context amnesia, where an AI coding agent forgets or loses track of previously established context.",
+  "youtube_id": "q8zoXAbmJdI",
+  "title": "Rethinking Team Building: how a 30-person Startup serves 50 Million Users — Grant Lee, Gamma",
+  "elapsed_s": 15.5
+}

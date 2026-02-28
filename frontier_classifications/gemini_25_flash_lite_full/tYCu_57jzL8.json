@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude",
+    "primary_language_or_framework": "DGraph"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI generated incorrect DQL queries and Claude had to iterate until the results were as expected.",
+      "developer_frustration_quote": "Now Claude doesn't always get the queries right. So this example we can see there's an error with the first approach and so Claude is going to iterate a bit until we get back results as expected."
+    }
+  },
+  "_source": {
+    "youtube_id": "tYCu_57jzL8",
+    "title": "The Knowledge Graph Mullet: Trimming GraphRAG Complexity - William Lyon",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 5295,
+    "output_tokens": 294,
+    "total_tokens": 5589
+  }
+}

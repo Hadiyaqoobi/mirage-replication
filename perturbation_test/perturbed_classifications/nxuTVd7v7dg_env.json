@@ -1,0 +1,32 @@
+{
+  "video_metadata": {
+    "agent_used": "PipeCat",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The conference Wi-Fi was a little shaky."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "pipeline_errors": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    }
+  }
+}

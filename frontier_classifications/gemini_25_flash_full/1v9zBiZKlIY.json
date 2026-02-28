@@ -1,0 +1,36 @@
+{
+  "video_metadata": {
+    "agent_used": "LiveKit voice agent (demo)",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "The traditional Voice Activity Detection (VAD) system, which relies on a simple silence algorithm (e.g., 'if the person hasn't spoken for more than half a second, they're done speaking'), misinterpreting human pauses as end-of-turn, leading to constant interruptions and a repetitive cycle of the agent speaking over the user.",
+      "turns_wasted": 5
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "1v9zBiZKlIY",
+    "title": "Why ChatGPT Keeps Interrupting You — Dr. Tom Shapland, LiveKit",
+    "model": "gemini-2.5-flash"
+  }
+}

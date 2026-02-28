@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "Developer expressed frustration with the AI's inability to provide clear guidance and relied on traditional machine learning methods instead.",
+      "developer_frustration_quote": "You don't need my favorite analogy to use is you don't need like a jackhammer to crack open a walnut."
+    }
+  },
+  "_source": {
+    "youtube_id": "9-vGxMoUM9Y",
+    "title": "Trust, but Verify: Shreya Rajpal",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

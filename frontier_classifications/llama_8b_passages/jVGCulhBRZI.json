@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Database Schema",
+      "description": "The AI silently broke the database schema while trying to transform unnormalized Excel spreadsheets into a normalized 2D format."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer stopped trusting the AI because it silently broke the database schema.",
+      "developer_frustration_quote": "It's been unsolved by all of them. If you look at the document to the right, neither rag nor Texas CSV techniques will actually work over this because it's not really a structured 2D table."
+    }
+  },
+  "_source": {
+    "youtube_id": "jVGCulhBRZI",
+    "title": "Building AI Agents that actually automate Knowledge Work - Jerry Liu, LlamaIndex",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

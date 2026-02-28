@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "Bad user prompt, or prompt for the task, or the agents are not, cannot address those things.",
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": null,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": null,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": null,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": null,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "G7aSH6N7qY4",
+    "title": "AI + Security & Safety — Don Bosco Durai",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 3977,
+    "output_tokens": 249,
+    "total_tokens": 4226
+  }
+}

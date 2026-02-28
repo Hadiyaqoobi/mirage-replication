@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "We generally recommend starting with a single agent that's purpose-built for a single task. Put that into production with a limited set of users and observe how it performs.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug, but there is some discussion about the importance of understanding constraints and failure points in agent development. The quote provided for Context Amnesia suggests that teams should start with simple systems and incrementally add complexity, which implies a lack of context or memory retention.",
+  "youtube_id": "joHR2pmxDQE",
+  "title": "OpenAI for VP's of AI + Advice for Building Agents",
+  "elapsed_s": 12.2
+}

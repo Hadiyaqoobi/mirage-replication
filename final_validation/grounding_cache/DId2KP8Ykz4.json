@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "Response generation can face challenges such as incorrect and incomplete answers to all the previously mentioned issues and the issues of string from the provided context.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript discusses various challenges in rag optimization, including response generation issues. However, there is no clear evidence of an AI coding agent trying to fix code when the real issue was environmental.",
+  "youtube_id": "DId2KP8Ykz4",
+  "title": "Navigating RAG Optimization with an Evaluation Driven Compass: Atita Arora and Deanna Emery",
+  "elapsed_s": 11.4
+}

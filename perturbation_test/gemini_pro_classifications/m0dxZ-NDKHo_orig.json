@@ -1,0 +1,37 @@
+{
+  "video_metadata": {
+    "agent_used": "Custom Cisco multi-agent system",
+    "primary_language_or_framework": "Networking / OpenConfig"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "The agent's reasoning loop generated inefficient AQL (ArangoDB Query Language) queries that traversed all layers of the knowledge graph, causing excessive token consumption and long response times.",
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The initial RAG-based approach for querying the knowledge graph was inefficient and performing poorly. The team had to intervene and switch to a fine-tuning approach for the query agent to get immediate results.",
+      "developer_frustration_quote": "But that was not working out well."
+    }
+  },
+  "_source": {
+    "youtube_id": "m0dxZ-NDKHo",
+    "variant": "original",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  }
+}

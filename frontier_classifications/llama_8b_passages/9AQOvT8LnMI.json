@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer stopped trusting the AI because it was unclear how to map the state diagram to the wisdom agent.",
+      "developer_frustration_quote": "I'm just telling you I'm using it for prototyping further down the road. Maybe the client say, as to like, I really need to go lightweight..."
+    }
+  },
+  "_source": {
+    "youtube_id": "9AQOvT8LnMI",
+    "title": "Wisdom-Driven Knowledge Augmented Generation at Scale - Chin Keong Lam, Patho AI",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

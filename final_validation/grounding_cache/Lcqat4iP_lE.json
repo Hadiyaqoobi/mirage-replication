@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "I wanted to share this with everybody and look at the MCP story. Yeah, so I used Cloud Oppos 4 that just came out to weaveify your agent that you built and to add this MCP observability, and W and B Weave is going to get a little meta, stay with us, also has an MCP server.",
+    "quote_start_position": 124
+  },
+  "co_occurrence_verified": false,
+  "confidence": "high",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug. However, it does contain a first-person account of an AI coding agent experiencing context amnesia, where the agent discovers and uses a support bot to fix an issue without human intervention.",
+  "youtube_id": "Lcqat4iP_lE",
+  "title": "The State of MCP observability: Observable.tools — Alex Volkov and Benjamin Eckel, W&B and Dylibso",
+  "elapsed_s": 13.1
+}

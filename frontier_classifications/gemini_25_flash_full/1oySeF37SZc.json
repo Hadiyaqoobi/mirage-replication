@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "GitHub Co-pilot Workspace",
+    "primary_language_or_framework": "JavaScript/Node.js"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI suggested an incorrect command to install and run the repository, which the human immediately corrected manually.",
+      "developer_frustration_quote": "a suggestion is going to load, and apparently not the right thing. But I can quickly go and edit it and say that, all right, this is the command that I'm specifically looking for, and I can go and run."
+    }
+  },
+  "_source": {
+    "youtube_id": "1oySeF37SZc",
+    "title": "GitHub Next Explorations: Rahul Pandita",
+    "model": "gemini-2.5-flash",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4323,
+    "output_tokens": 307,
+    "total_tokens": 6613
+  }
+}

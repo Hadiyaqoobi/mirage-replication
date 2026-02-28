@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude Code",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "No specific traceback or logic bug mentioned, but the developer talks about 'e-vail loops' and how they can break everything.",
+      "turns_wasted": 0
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Database Schema",
+      "description": "The AI silently broke the database schema, causing issues with the code."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer mentions that they 'stop trusting the AI and write the code manually' when it's not working correctly.",
+      "developer_frustration_quote": "None mentioned in the transcript"
+    }
+  },
+  "_source": {
+    "youtube_id": "kDczF4wBh8s",
+    "title": "From Self-driving to Autonomous Voice Agents — Brooke Hopkins, Coval",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

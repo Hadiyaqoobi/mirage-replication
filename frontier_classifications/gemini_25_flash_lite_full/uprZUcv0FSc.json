@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude Code",
+    "primary_language_or_framework": "React, Next.js"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI lost track of available tools when navigating between pages."
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI could not see the tools available on a different page after navigation, requiring manual intervention to add an item to the cart.",
+      "developer_frustration_quote": "We were on the homepage and I went into the product page and we got an add toart button. But when it was on the product page, it couldn't really see that button. So, we had to manually add an item to the cart to demo this."
+    }
+  },
+  "_source": {
+    "youtube_id": "uprZUcv0FSc",
+    "title": "Google Just Solved The Greatest Limitation of AI Agents",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 3148,
+    "output_tokens": 329,
+    "total_tokens": 3477
+  }
+}

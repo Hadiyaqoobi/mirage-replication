@@ -1,0 +1,37 @@
+{
+  "video_metadata": {
+    "agent_used": "GPT-5",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Slide Content/Layout",
+      "description": "While attempting to refresh an existing presentation draft, the AI broke the existing content and structure of the slides."
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI forgot or ignored the existing content and structure of a presentation draft when asked to refresh it."
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI completely messed up the user's existing presentation slides when asked to refresh them, forcing the user to redo the work manually.",
+      "developer_frustration_quote": "GPT-5 took over, completely messed up my slide. So I ended up doing it manually kind of old-fashioned."
+    }
+  },
+  "_source": {
+    "youtube_id": "LU9KgcZDRfY",
+    "variant": "ctx_removed",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  }
+}

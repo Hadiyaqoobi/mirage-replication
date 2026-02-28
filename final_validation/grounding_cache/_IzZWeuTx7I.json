@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "And so, actually, nine months ago, I was right here in this room and it just released a library called Verifiers, which I'm still working on today. It's come a long way, but it's a toolkit for building these things.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "There is no direct evidence of a Phantom Environment Bug in the transcript. However, there is an instance where the speaker discusses their own experience with a library called Verifiers, which they are still working on, indicating that they may have forgotten or lost track of previously established context.",
+  "youtube_id": "_IzZWeuTx7I",
+  "title": "RL Environments at Scale – Will Brown, Prime Intellect",
+  "elapsed_s": 12.5
+}

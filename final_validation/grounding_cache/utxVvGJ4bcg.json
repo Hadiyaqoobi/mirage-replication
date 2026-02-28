@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "One thing I forgot and check this out. One thing I forgot is look, it's putting it inside just my regular folder. I actually wanted to move the whole thing into my development folder.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript contains evidence of context amnesia, but not phantom environment bug. The speaker explicitly mentions forgetting something and correcting it later.",
+  "youtube_id": "utxVvGJ4bcg",
+  "title": "Supercharging developer workflow with Amazon Q Developer - Vikash Agrawal",
+  "elapsed_s": 10.8
+}

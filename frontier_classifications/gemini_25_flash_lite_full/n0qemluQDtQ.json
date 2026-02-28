@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The supervisor agent in a multi-agent architecture was stuck in a loop, repeatedly returning 'this is not good enough. Please try again.' and not allowing the first agent's output to progress.",
+      "developer_frustration_quote": "And it just kept doing that. It did not like anything my first agent did until I went back and re-created the whole thing."
+    }
+  },
+  "_source": {
+    "youtube_id": "n0qemluQDtQ",
+    "title": "Agentic Workflows on Vertex AI: Rukma Sen",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4083,
+    "output_tokens": 296,
+    "total_tokens": 4379
+  }
+}

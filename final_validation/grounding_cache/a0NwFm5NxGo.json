@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "So regarding the course materials, first, completely go through the OpenAI fine-tuning hands-on cookbook. After that, we'll walk through any scale's tutorial that demonstrates how to fine-tune an Open Source model, NetAslama 2, such that it can match or even beat OpenAI's models and target tasks.",
+    "quote_start_position": 1347
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug. However, there is an instance where the speaker discusses forgetting or losing track of previously established context, which is related to Context Amnesia.",
+  "youtube_id": "a0NwFm5NxGo",
+  "title": "How to Become an AI Engineer from a Fullstack Background - Reid Mayo",
+  "elapsed_s": 13.1
+}

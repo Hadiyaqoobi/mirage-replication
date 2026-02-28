@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "So, instead of measuring how they can code, we're actually measuring them on skills that matter. How do they collaborate with AI? How do they handle ambiguity? How do they communicate these technical decisions in pull requests, in comments, on tickets?",
+    "quote_start_position": 1045
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug. However, it mentions the importance of collaboration with AI and handling ambiguity, which suggests that context is being considered in the hiring process.",
+  "youtube_id": "Zqu0VaJw3vo",
+  "title": "How to Hire AI Engineers when EVERYONE is cheating with AI — Beth Glenfield, DevDay",
+  "elapsed_s": 10.6
+}

@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "You wrote that essay. Your teacher marked it. There's some writing on it. You never probably reviewed that essay again.",
+    "quote_start_position": 1065
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "There is no direct evidence of a Phantom Environment Bug in the transcript, and only one quote related to Context Amnesia, which does not clearly indicate an AI coding agent's loss of context.",
+  "youtube_id": "3E7VAZaTG9M",
+  "title": "Scaling AI in Education: A Khanmigo case study: Shawn Jansepar",
+  "elapsed_s": 11.8
+}

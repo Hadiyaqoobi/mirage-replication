@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "But it works and it works despite the fact that it's going to two or three different places and getting data from them and it works pretty well, it handles all kinds of situations and I'm going to talk to you about three key ideas about how it works... So when you're asking, and when we're asking our LLMs to figure out how to retrieve data, we just ask it to run Python code to fetch the data that we want.",
+    "quote_start_position": 104
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The speaker mentions a specific example where their LLM is able to retrieve data from multiple sources, but they don't mention any instances of the AI losing track of context or forgetting previously established information. The only relevant quote is about asking the LLM to run Python code to fetch data, which suggests that the speaker may be using workarounds to avoid issues with context amnesia.",
+  "youtube_id": "himhGiWJXjo",
+  "title": "Realtime Data Connectivity for AI: Tanmai Gopal",
+  "elapsed_s": 14.0
+}

@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Cursor",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The AI tried to use a tool (PostgreSQL) that required Docker to be running, but Docker was not running, causing the tool execution to fail."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "o_LRtAomJCs",
+    "title": "Human seeded Evals — Samuel Colvin, Pydantic",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 3276,
+    "output_tokens": 263,
+    "total_tokens": 3539
+  }
+}

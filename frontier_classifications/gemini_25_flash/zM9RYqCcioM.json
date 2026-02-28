@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "GPT",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "AI's inability to generalize solutions across different financial use cases, leading to a 'cat and mouse chase' where fixing one scenario breaks another, and vice-versa, resulting in continuous back-and-forth iteration without stable progress.",
+      "turns_wasted": 5
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Business Logic",
+      "description": "The AI would fix a problem for a specific financial scenario, but this change would silently break the functionality for a different or previously working scenario."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "zM9RYqCcioM",
+    "title": "Finetuning: 500m AI agents in production with 2 engineers — Mustafa Ali & Kyle Corbitt",
+    "model": "gemini-2.5-flash",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 933,
+    "output_tokens": 307,
+    "total_tokens": 3193
+  }
+}

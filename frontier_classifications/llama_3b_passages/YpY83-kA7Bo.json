@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "artistic vision"
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "AI's memory feature compromised developer's artistic vision",
+      "developer_frustration_quote": "That's like my artistic vision has been completely compromised."
+    }
+  },
+  "_source": {
+    "youtube_id": "YpY83-kA7Bo",
+    "title": "2025 in LLMs so far, illustrated by Pelicans on Bicycles — Simon Willison",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

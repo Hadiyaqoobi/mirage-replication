@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "So we break out the individual tokens. We calculate these offsets and store them.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug, but it does show an instance where the speaker is explaining how their AI coding tool handles tokenization and offset calculation. This could be related to Context Amnesia if the speaker had previously discussed this topic, but there is no clear indication that they have forgotten previous context.",
+  "youtube_id": "4Xe_iMYxBQc",
+  "title": "Information Retrieval from the Ground Up - Philipp Krenn, Elastic",
+  "elapsed_s": 12.7
+}

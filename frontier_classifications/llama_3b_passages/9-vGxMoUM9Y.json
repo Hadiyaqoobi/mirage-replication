@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude Code",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Database Schema",
+      "description": "The AI silently broke the database schema, causing incorrect results."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer stopped trusting the AI due to its inability to generate correct responses.",
+      "developer_frustration_quote": "I don't know why it's not working, I've tried everything."
+    }
+  },
+  "_source": {
+    "youtube_id": "9-vGxMoUM9Y",
+    "title": "Trust, but Verify: Shreya Rajpal",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

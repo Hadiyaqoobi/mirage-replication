@@ -1,0 +1,5440 @@
+[
+  {
+    "youtube_id": "-OXiljTJxQU",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "-T6uZYYzkWw",
+    "tools": [
+      "cursor"
+    ],
+    "languages": []
+  },
+  {
+    "youtube_id": "-cKUW6n8hBU",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "-hYqt8M9u_M",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "-mRi-B3t6fA",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "-rsTkYgnNzM",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "-tgQa8Fzf80",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "-zzP0EUsZz4",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "08mH36_NVos",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "0F8mnGPUycY",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "0ML7ZLMdcl4",
+    "tools": [],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "0MqYA52iWQU",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "0NHCyq8bBcM",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "0ZPAvzhpGjw",
+    "tools": [
+      "devin",
+      "bolt"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "0oTlgBfzNJ0",
+    "tools": [
+      "cody"
+    ],
+    "languages": [
+      "go",
+      "java",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "0tVu-V3_fFw",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "0uj9lMI-sIo",
+    "tools": [],
+    "languages": [
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "0vBKv9yAQi4",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "12v5S1n1eOY",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1B9i7FBsRVQ",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1C2TdPkj6aQ",
+    "tools": [
+      "cursor",
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "1C3sZbaxOmw",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1MVh05GDydE",
+    "tools": [
+      "cursor",
+      "codex",
+      "lovable",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1XvN5EBDnDw",
+    "tools": [
+      "cursor",
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1__V4KTv_Gw",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1cQlnfwmIdU",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1izYWsokr9s",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1nOTQsfe1RU",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1oySeF37SZc",
+    "tools": [],
+    "languages": [
+      "python",
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "1t-9-s1brcg",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "react",
+      "flask"
+    ]
+  },
+  {
+    "youtube_id": "1v9zBiZKlIY",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "2CXn-CByNoo",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "2DyHW23L6Cs",
+    "tools": [
+      "bolt",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "2Ey275TX4ZU",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "2HNSG990Ew8",
+    "tools": [
+      "cursor",
+      "claude",
+      "bolt"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "2Jom-4Brg6Q",
+    "tools": [],
+    "languages": [
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "2Wtq2GvUicw",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "2cEGQEllBGc",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "2goSS66XRBk",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "2p2ErKRELHM",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "2vlCqD6igVA",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "3E7VAZaTG9M",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "3MZS5gNElZM",
+    "tools": [
+      "cursor",
+      "claude",
+      "windsurf",
+      "bolt",
+      "lovable"
+    ],
+    "languages": [
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "3WV1vT0B0cg",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "3XmFPwjG8pg",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "3YGRcgZJ3yc",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "3YRrBFeQ1aw",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "3j1dHivahFQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "3jwClx0Ft2E",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "42q8OmAF_Gw",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "4J8-D0sgU9A",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "4Xe_iMYxBQc",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "java",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "4mRekpZpBZs",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "5N33E9tC400",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "5_QWh4LGoxg",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "5eJqXtevlXg",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "5nOLb27hQ5w",
+    "tools": [
+      "claude",
+      "v0"
+    ],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "5qNXdLbEdew",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "5rMc-moNVx0",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "5s6Q-y42ZZA",
+    "tools": [
+      "cursor",
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "rust",
+      "go",
+      "java",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "62U6FLUCPWs",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "640KMYtxCeI",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "6AVMHZPjpTQ",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "6NIr_cYPglk",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "6Tpm4m1YxHk",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "6WQYLQB0odc",
+    "tools": [
+      "v0",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "6YdPI9YbjbI",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "java",
+      "ruby",
+      "kotlin"
+    ]
+  },
+  {
+    "youtube_id": "6d60zVdcCV4",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "6guQG_tGt0o",
+    "tools": [
+      "v0"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "express",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "6lTxD_oUjXQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "72XxWkd8Jrk",
+    "tools": [],
+    "languages": [
+      "python",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "7AYUCAuFYeA",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "7Dtu2bilcFs",
+    "tools": [
+      "claude_code",
+      "claude",
+      "codex"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "7MiFIhlkBoE",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "7TnkqfX84gI",
+    "tools": [],
+    "languages": [
+      "python",
+      "rust",
+      "go",
+      "c++",
+      "pytorch",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "7_WhRAuP2Wg",
+    "tools": [],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "7e7eVtcygCM",
+    "tools": [],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "84Vtz2IL1Ug",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "89NuzmKokIk",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "89aQ7T6cMwA",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "8D_VdU6DBhI",
+    "tools": [],
+    "languages": [
+      "go",
+      "react",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "8EQo4J2BWKw",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "8RbTZl7bs5U",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "8SUJEqQNClw",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "8k848OeLc9E",
+    "tools": [],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "8kMaTybvDUw",
+    "tools": [],
+    "languages": [
+      "go",
+      "ruby"
+    ]
+  },
+  {
+    "youtube_id": "8rABwKRsec4",
+    "tools": [],
+    "languages": [
+      "typescript",
+      "rust",
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "9-vGxMoUM9Y",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "90Ir4TMMbS0",
+    "tools": [
+      "claude",
+      "amazon_q"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "96G7FLab8xc",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "9AQOvT8LnMI",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "9iN-cPnp7xg",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "9k3xPh-40mo",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "9mzfioh1Zag",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "9tvJ_GYJA-o",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "flask",
+      "pytorch",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "9u6xvcNJaxc",
+    "tools": [
+      "bolt"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "A0PxE39xaMc",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "AUuktOQPWYg",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "AVjrkXGnF2M",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "AXMdSqdoGHM",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "AbZ4IYGbfpQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Ahtaha9fEM0",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "AjLVoAu-u-Q",
+    "tools": [
+      "claude",
+      "replit"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "AvVoJBxgSQk",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "BS92RdBvI90",
+    "tools": [],
+    "languages": [
+      "python",
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "BWqB6aatreE",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "BZtD0yYAgCQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Bf71xMwd-Y0",
+    "tools": [
+      "copilot",
+      "bolt",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "C0ZUdFg-iTo",
+    "tools": [
+      "cursor",
+      "replit",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "ruby",
+      "swift"
+    ]
+  },
+  {
+    "youtube_id": "C13jiFWNuo8",
+    "tools": [],
+    "languages": [
+      "go",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "C1CXwRYbwuQ",
+    "tools": [
+      "devin",
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "C1NivhYS1sI",
+    "tools": [
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "flask"
+    ]
+  },
+  {
+    "youtube_id": "C3geUfBR2js",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "CB-4NKDYnRs",
+    "tools": [
+      "copilot",
+      "bolt"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "CCsWZ5bJlO8",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "CEvIs9y1uog",
+    "tools": [
+      "claude_code",
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "CQGuvf6gSrM",
+    "tools": [],
+    "languages": [
+      "go",
+      "swift"
+    ]
+  },
+  {
+    "youtube_id": "CXsbjcrf_5g",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "CbiR9xS2skQ",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "CiMVKnX-CNI",
+    "tools": [
+      "cursor",
+      "claude",
+      "v0"
+    ],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "CoaL4JZKsWI",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "CzM3cW6FdBs",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "D4Dswf-__RM",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "D6v5rlqUIc8",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "D7_ipDqhtwk",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "DId2KP8Ykz4",
+    "tools": [],
+    "languages": [
+      "rust"
+    ]
+  },
+  {
+    "youtube_id": "Dc3qOA9WOnE",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Dc99-zTMyMg",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "DdaAABdAqZY",
+    "tools": [
+      "cursor",
+      "claude",
+      "copilot",
+      "windsurf"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "react",
+      "flask"
+    ]
+  },
+  {
+    "youtube_id": "DeFF3J8T5Pk",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Dj0b_cEBHBI",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "DjUIecgpYAo",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Djv8Sp11UjI",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "DuZXbinJ4Uc",
+    "tools": [
+      "cody"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "E0k9Ppq6yXY",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "rust",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "E71YtNbCFXY",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "EAfP8pDs7h4",
+    "tools": [
+      "claude",
+      "copilot",
+      "v0",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "java",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "EUHx5ooJHuQ",
+    "tools": [
+      "cursor"
+    ],
+    "languages": []
+  },
+  {
+    "youtube_id": "EY4O9M6AsWI",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "EnT4Wej5M5k",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "EuC1GWhQdKE",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "ExeD-8gFUMM",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "EyZiAp0pelw",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "FCi4jT86gSw",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "FDEmbYPgG-s",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "FWlRHPZWyHE",
+    "tools": [
+      "cursor",
+      "windsurf",
+      "v0",
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "typescript",
+      "go",
+      "ruby",
+      "kotlin",
+      "vue",
+      "next.js",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "FZoMSupg37E",
+    "tools": [],
+    "languages": [
+      "python",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "F_RyElT_gJk",
+    "tools": [
+      "cursor",
+      "cody"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Fzb1a24hF-o",
+    "tools": [],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "G7aSH6N7qY4",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "GGxAQVbwBL4",
+    "tools": [
+      "devin",
+      "bolt"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "GVbPiq3Pet0",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Ghc-qalQFLw",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Gi4V8viBGYQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "H6MrR5NbTZA",
+    "tools": [
+      "cursor",
+      "copilot",
+      "v0"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "HIGpxVjGFBw",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "HN-F-OQe6j0",
+    "tools": [
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "HOYLZ7IVgJo",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "HS5a8VIKsvA",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "HT4l0DeP69I",
+    "tools": [
+      "amazon_q"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "HY_JyxAZsiE",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "rust",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "Hp4MzVTXcKw",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "I8fs4omN1no",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "IA4lZjh9sTs",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "IAdZxqjZ45U",
+    "tools": [],
+    "languages": [
+      "go",
+      "react",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "IHkyFhU6JEY",
+    "tools": [],
+    "languages": [
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "IIL2tE4n1Q0",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "IQc05eCvNYE",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "IRp7lvBlbHs",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "IbJ40EwaNlM",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "In7K-4JZKR4",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "IoiHI7p12Ao",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Iw_3cRf3lnM",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "IxXMKT2FDRk",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "J-9EbJBxcbg",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "java",
+      "ruby",
+      "swift",
+      "kotlin",
+      "scala",
+      "react",
+      "django",
+      "flask",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "J3oJqan2Gv8",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "J4vPq2i0QzE",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "JIsgyk0Paic",
+    "tools": [
+      "cursor",
+      "windsurf"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "JV-wY5pxXLo",
+    "tools": [
+      "cursor",
+      "codex",
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "typescript",
+      "rust",
+      "go",
+      "react",
+      "angular"
+    ]
+  },
+  {
+    "youtube_id": "JVuNPL5QO8Q",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "JbyictbPFV0",
+    "tools": [
+      "cody"
+    ],
+    "languages": [
+      "typescript",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "JfaLQqfXqPA",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "JhJKgRAmfIU",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "JsKTQbT58BY",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Jty4s9-Jb78",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "Ju9PeKEKb24",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "JvosMkuNxF8",
+    "tools": [
+      "cursor",
+      "copilot"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "K-iYKDMFKhE",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "KJ9eZYTWS1Y",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "java",
+      "ruby",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "KJsUHnwSvTY",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "KUEmEb71vzQ",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "KVgbERRPU4M",
+    "tools": [],
+    "languages": [
+      "python",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "KWmkMV0FNwQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Kcka7rzcxLk",
+    "tools": [],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "KnndhPSVF3E",
+    "tools": [],
+    "languages": [
+      "typescript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "L0kBWyziFlc",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "L6_NiGIEXZQ",
+    "tools": [
+      "cursor",
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "L8-5ezsoI5A",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "javascript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "L8OoYeDI_ls",
+    "tools": [
+      "v0"
+    ],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "LJa1SjCkYas",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "LLuKshphGOE",
+    "tools": [],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "java",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "LU9KgcZDRfY",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Lcqat4iP_lE",
+    "tools": [
+      "windsurf"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Lko9lTGD_9U",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "java",
+      "express",
+      "pytorch",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "LksXn4CLC0g",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Lqq_LcBaJCc",
+    "tools": [
+      "cursor",
+      "windsurf"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "Lue8K2jqfKk",
+    "tools": [
+      "cursor",
+      "claude_code",
+      "claude",
+      "windsurf"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "rust",
+      "go",
+      "java",
+      "swift",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "LxQsQ3vZDqo",
+    "tools": [],
+    "languages": [
+      "go",
+      "swift",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "LzeC1AQ-U5o",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "M6Vbaig1TsM",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "MBWGiWJDlSo",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "MC55hdWLq4o",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "MDxEXKkxf2Q",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "MExbNNG_VcI",
+    "tools": [
+      "cursor",
+      "claude",
+      "devin"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "MGzymaYBiss",
+    "tools": [
+      "cursor",
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "MI83buT_23o",
+    "tools": [],
+    "languages": [
+      "javascript",
+      "typescript",
+      "go",
+      "java",
+      "angular"
+    ]
+  },
+  {
+    "youtube_id": "MLhAA9yguwM",
+    "tools": [],
+    "languages": [
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "MPtCBaZn84A",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "MRM7oA3JsFs",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "MWTJIAwAAnk",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "MarPORTD8vo",
+    "tools": [
+      "v0"
+    ],
+    "languages": [
+      "typescript",
+      "go",
+      "react",
+      "next.js",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "MwqUYRQloGw",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "python",
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "N4vCBM5YbN0",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "N7lJY5IKVLE",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "rust",
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "NTBX-wxUhHs",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "NamKkerrlnQ",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "NjNEdjDvKu8",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Nqb7JTx0Pqo",
+    "tools": [
+      "windsurf"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "OC04sP_QgTI",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "OD13PiXw60o",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "OGCG_QkCcZo",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "rust",
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "OMGPvW8TBHc",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "OimPoLxioYg",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "OkEGJ5G3foU",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "OpVkWc3YnFc",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "OrtBEBLMXdM",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "P370D8Kmlkw",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "PAy_GHUAICw",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "PHBGhUKAM-w",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "PNjMwdCo_YM",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "P_uhFGH4J9Y",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "PbHm2qKnu10",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "PjaVHm_3Ljg",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "PmZDupFP3UM",
+    "tools": [],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "PthmdT92qNg",
+    "tools": [],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "Q3NreEAdKMc",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Q5IVm_CxN2w",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Q81AzlA-VE8",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "QRWdapxMdSY",
+    "tools": [
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "QluDzKVfp6A",
+    "tools": [],
+    "languages": [
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "Qvp9vw4jJQ8",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Qw9P1zvCupE",
+    "tools": [
+      "cursor",
+      "windsurf"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "R2VfIjuWhgw",
+    "tools": [
+      "continue"
+    ],
+    "languages": []
+  },
+  {
+    "youtube_id": "R30col3UPUg",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "R3hTescenDw",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "R7xlYs5p0yA",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "typescript",
+      "go",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "RFKCzGlAU6Q",
+    "tools": [
+      "cursor",
+      "claude_code",
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "ROfHHJmumcc",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "RQ5Jt8zDBp8",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "RVN9HWKmkNU",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "RhfqQKe22ZA",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "RkVILz06y08",
+    "tools": [
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "RmJ4rTLV_x4",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "SZStlIhyTCY",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "SbUxRluVRwk",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "SbcQYbrvAfI",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "ShuJ_CN6zr4",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "T5IMo5ntyhA",
+    "tools": [],
+    "languages": [
+      "python",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "T7NWjoD_OuY",
+    "tools": [
+      "cursor",
+      "copilot"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "T7sxvrJLJ14",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "TKmfBnW0mQA",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "TRjq7t2Ms5I",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Th5e4h-oVmc",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "TnSGx36Ly0Q",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "TqC1qOfiVcQ",
+    "tools": [
+      "claude",
+      "lovable",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "TquUsN1QsWs",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "TswQeKftnaw",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "U0S6CfzAY5c",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "U3MVU6JpocU",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "U9DPRZ0lSIQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "UG9IAdmi2Dg",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "UNKDAo8YNmg",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "UOsOfLnAX3Y",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "UXOLprPvr-0",
+    "tools": [
+      "cody"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "UcW_s4BmuD0",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Up6WVA07QdE",
+    "tools": [
+      "cursor",
+      "copilot",
+      "cody",
+      "sourcegraph"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "VSdV-AdSlis",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "VTJHR7rQ2KI",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "VZzUhELgYk4",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "Ve-akpov78Q",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "VhPfM_aGBVc",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "W1MiZChnkfA",
+    "tools": [],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "W2HVdB4Jbjs",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "W3khHzajE04",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "WJjInLeaJjo",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "WXy8Yy9xGss",
+    "tools": [],
+    "languages": [
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "W_5tzQY-hVs",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "W_CYk2ogcDI",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "WqZq8L-v9pA",
+    "tools": [
+      "cursor",
+      "copilot",
+      "codex",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Wv1tAxKYLeE",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "X4BwOu0GWb8",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "XNneh6-eyPg",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "XdAWgO11zuk",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "XlAIgmi_Vow",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Xmkl27AM2VQ",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go",
+      "pytorch",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "Y2qc0UhDSnc",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "YRGjll7uu5w",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "YYNXFsUutbM",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "YYcNm2RexnY",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "YcOrV-TLNyQ",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "java",
+      "angular"
+    ]
+  },
+  {
+    "youtube_id": "YpY83-kA7Bo",
+    "tools": [
+      "claude",
+      "codex"
+    ],
+    "languages": []
+  },
+  {
+    "youtube_id": "YrUBFXa1KUY",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "YvobVu1l7GI",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Ywl4LsvHKzU",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Yyg_BoeB2LU",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "ZB7l4uxW3Yo",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "ZYoZSU58m_Y",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Zniw5c9_jx8",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "Zqu0VaJw3vo",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "ZuiJjkbX0Og",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "react",
+      "next.js"
+    ]
+  },
+  {
+    "youtube_id": "Zz4QjZsYWK0",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "_-oIuRH4oGA",
+    "tools": [
+      "bolt"
+    ],
+    "languages": [
+      "typescript",
+      "go",
+      "java",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "_2tZaDs-w5s",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "_BRhRh7mOX0",
+    "tools": [
+      "cursor",
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "_FKeSzM9fPc",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "_IzZWeuTx7I",
+    "tools": [
+      "cursor",
+      "codex"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "_KFbT6eph5A",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "_pBfv1rbLBU",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "_zl_zimMRak",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "a0NwFm5NxGo",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "a0WvaMRZ9hc",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "flask"
+    ]
+  },
+  {
+    "youtube_id": "a4BV0gGmXgA",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "aDj9sY2RoG8",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "aNmfvN6S_n4",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "aopgVJBQC0o",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "apZXpgU_klw",
+    "tools": [],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "aqW68Is_Kj4",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "atwSCxWFVMg",
+    "tools": [],
+    "languages": [
+      "go",
+      "react",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "avWhreBUYF0",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "b0xlsQ_6wUQ",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "b2GqTDWtg6s",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "bCGbuyv8PMk",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "bDQn1w0idXs",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "bNZV9s3_u44",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "bUBF5V6oDKw",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "typescript",
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "bVNNvWq6dKo",
+    "tools": [
+      "cursor",
+      "copilot",
+      "windsurf",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "bbq0b_FpYEY",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "rust",
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "bjNYEc908oQ",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "bk0TmxoZlUY",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "java",
+      "kotlin"
+    ]
+  },
+  {
+    "youtube_id": "blW-lSd5CYQ",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "typescript"
+    ]
+  },
+  {
+    "youtube_id": "blmAkayzE8M",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "blrovBxxN9o",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "bmWZk9vTze0",
+    "tools": [
+      "cursor",
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "c5qJHr3DnT4",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "python",
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "cGLa8DsOYdk",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "cS6M6Jec0lU",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "cXPYtkosXG4",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "cZ5ZJy19KMo",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "ckLXb15BnM8",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "coKKKKh8Vns",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "cwjs1WAG9CM",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "d5EltXhbcfA",
+    "tools": [
+      "claude",
+      "devin",
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "d7ds6m7fbqg",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "d9rsC6_VLoA",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "dQmseZ6kz8w",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "dQw4w9WgXcQ",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "dRQHikOrH2A",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "dvft0Gp9sEE",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "e9sLVMN76qU",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "eD_6jP1fkKs",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "eDr0m6R7fI4",
+    "tools": [],
+    "languages": [
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "eIoohUmYpGI",
+    "tools": [
+      "cursor",
+      "claude"
+    ],
+    "languages": [
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "eJOjdjO45Sc",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "eLXF0VojuSs",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "eOxOzcw70f0",
+    "tools": [
+      "claude",
+      "copilot",
+      "v0",
+      "continue"
+    ],
+    "languages": [
+      "typescript",
+      "go",
+      "java",
+      "react",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "ePMvfa8vgL8",
+    "tools": [
+      "devin",
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "eSvXbb2EBYc",
+    "tools": [
+      "codex",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "eTTMUWP5B0s",
+    "tools": [
+      "claude",
+      "copilot"
+    ],
+    "languages": []
+  },
+  {
+    "youtube_id": "ehQFj6VmuI8",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "fL1iJHtl51Q",
+    "tools": [
+      "cursor",
+      "codex"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "fOtTHWeU6B8",
+    "tools": [
+      "copilot",
+      "cody"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "fWY1FQwpWkY",
+    "tools": [],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "fcPUqxfrE6Y",
+    "tools": [
+      "cursor",
+      "v0",
+      "lovable"
+    ],
+    "languages": [
+      "javascript",
+      "typescript",
+      "go",
+      "react",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "fgkXEIbZpGc",
+    "tools": [
+      "cody"
+    ],
+    "languages": [
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "fh9LgKXBGnQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "fiXjTif1nS4",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "flf_IKnFYnE",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "fmZWvE7yDZo",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "g03m-WFEu1U",
+    "tools": [
+      "cursor",
+      "codex"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "gADhNzFjGeI",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "gEDl9C8s_-4",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "gFyBdBm0AGo",
+    "tools": [],
+    "languages": [
+      "go",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "gL9kfxt6uo0",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "gWLVu9OGvBg",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "gbM7k3NauNI",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "gcseUQJ6Gbg",
+    "tools": [
+      "cursor",
+      "v0",
+      "bolt",
+      "lovable"
+    ],
+    "languages": [
+      "typescript",
+      "go",
+      "swift",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "gmTHs5T_YAE",
+    "tools": [],
+    "languages": [
+      "go",
+      "pytorch",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "gsedOXz8FX4",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "gvIAkmZUEZY",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "h5ItAJuB3Fc",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "heYmh_lsX5s",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "himhGiWJXjo",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "hkhDdcM5V94",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "hlcAZ2lX_ZI",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "huQPkrwVWwc",
+    "tools": [
+      "cursor",
+      "claude",
+      "windsurf"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "hwCmfThIiS4",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "hxFpUcvWPcU",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "i1uPAN6uW4s",
+    "tools": [
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "rust",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "i2vBaFzCEJw",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "java",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "iS9YFW28XyM",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "iXhba366fQc",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "ib-wTAvCZqg",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "idDnpGqJd80",
+    "tools": [],
+    "languages": [
+      "javascript",
+      "typescript",
+      "rust",
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "ieWT6X2Yh_g",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "iheWKg2Tkrk",
+    "tools": [],
+    "languages": [
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "jJ45Yz1lJao",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "jMoAaZP_Kkw",
+    "tools": [],
+    "languages": [
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "jQcsVk0KWiQ",
+    "tools": [
+      "claude",
+      "codex",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "jUv5WSPo9fk",
+    "tools": [
+      "cursor",
+      "windsurf"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "jVGCulhBRZI",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "j_TKDweOsYE",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "jdeMJJ_oNYg",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "joHR2pmxDQE",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "jpKCIVlS9wM",
+    "tools": [
+      "cody"
+    ],
+    "languages": [
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "jryZvCuA0Uc",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "ju73sWVtvU0",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "jvKf6zXrNO4",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "jxrGodnopHo",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "k0VIgKAUkP4",
+    "tools": [
+      "cursor",
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "k1t2xyWMUdY",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "k8cnVCMYmNc",
+    "tools": [
+      "cursor",
+      "claude",
+      "lovable",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "java",
+      "swift"
+    ]
+  },
+  {
+    "youtube_id": "kDEvo2__Ijg",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "kDczF4wBh8s",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "kDlqpN1JyIw",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "typescript",
+      "go",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "kPL-6-9MVyA",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "kQmXtrmQ5Zg",
+    "tools": [
+      "cursor",
+      "claude",
+      "windsurf",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "rust",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "kTnfJszFxCg",
+    "tools": [
+      "cursor",
+      "claude_code",
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "kWOQS3XPZ10",
+    "tools": [
+      "claude_code",
+      "claude"
+    ],
+    "languages": [
+      "javascript",
+      "typescript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "khcMErjUB8k",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "kjSGc7uwDo8",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "kmV-qg4uoNI",
+    "tools": [
+      "claude_code",
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "typescript",
+      "go",
+      "next.js"
+    ]
+  },
+  {
+    "youtube_id": "knDDGYHnnSI",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "knH3fmGAteQ",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "ksgLoPxEQzM",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "kv-QAuKWllQ",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "kwnCvA9l-TY",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "l614N5W60ls",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "pytorch"
+    ]
+  },
+  {
+    "youtube_id": "lArgRvBV3tQ",
+    "tools": [
+      "cursor",
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "flask"
+    ]
+  },
+  {
+    "youtube_id": "lFMKXnpbhpQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "lG_8rgQqxfc",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "lY1iFbDPRlw",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "liG97YXaTSA",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "lp0pswT_FEI",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "m0dxZ-NDKHo",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "m6MF1OR_9kM",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "mHzJhXppwUA",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "mQ7_Zje7WKE",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "mWKYvT9Lc50",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "mdEh4lBO_R0",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "mpzktdYTcdE",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "n0qemluQDtQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "n6wHJDqlS1I",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "n991Yxo1aOI",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "n9rjuBuShko",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "python",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "nZEaxaKmTG0",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "java",
+      "swift"
+    ]
+  },
+  {
+    "youtube_id": "nbZzSC5A6hs",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "nnktgWtfJHE",
+    "tools": [
+      "cursor",
+      "claude",
+      "windsurf"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "nxuTVd7v7dg",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "o15AaYl7Wu0",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "o3gmwzo-Mik",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "o4scJaQgnFA",
+    "tools": [
+      "continue"
+    ],
+    "languages": []
+  },
+  {
+    "youtube_id": "oJz4wveQ4oM",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "o_LRtAomJCs",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "o_hhkJtlbSs",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "javascript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "of-SV35YqvY",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "p1CmPZ2j6Lk",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "pIPtpBZ6TKk",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "pP_dSNz_EdQ",
+    "tools": [
+      "cursor",
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "pPvoLjYj_mY",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "pQz-PgA1eJw",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "pRM_P6UfdIc",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "pytorch",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "pSqpC7fFLZA",
+    "tools": [],
+    "languages": [
+      "go",
+      "next.js"
+    ]
+  },
+  {
+    "youtube_id": "pZ4DIH2BVqg",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "rust",
+      "go",
+      "java",
+      "ruby",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "pijYURicI1Y",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "pj_hKFhnJCw",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "prttz9_1XDc",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "px2e2OOS2Sk",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "pzmbleiOfCM",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "q2nHsJVy4FE",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "rust",
+      "go",
+      "node.js",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "q8zoXAbmJdI",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "qBHfQT3YtyY",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "qLqttdO33UM",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "q_ixa5EW8DY",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "qaJXBMwUkoE",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "qdmxApz3EJI",
+    "tools": [],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "qeDPKbWjsuk",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "qpPgCA664xw",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "qpmZID27t98",
+    "tools": [],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "qqXdLf3wy1E",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "r0AG44qYKsI",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "rD23-VZZHOo",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "rT2Del5pwg4",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "rcsliSIy_YU",
+    "tools": [
+      "cursor",
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "java",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "rgjF5o2Qjsc",
+    "tools": [
+      "cursor",
+      "copilot",
+      "lovable"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "rmvDxxNubIg",
+    "tools": [
+      "cursor",
+      "claude",
+      "codex"
+    ],
+    "languages": [
+      "rust",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "ro5HkZvzfiQ",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "s8RM8uYxkoY",
+    "tools": [
+      "bolt"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "sKiTUuEV1rw",
+    "tools": [
+      "copilot",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "sRpqPgKeXNk",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "sXXl3YMU7ZI",
+    "tools": [],
+    "languages": [
+      "typescript",
+      "go",
+      "react",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "sYgE4ppDFOQ",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "sl3icG-IjHo",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "sn79oS4MZFI",
+    "tools": [
+      "cursor",
+      "claude",
+      "windsurf",
+      "codex",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "spvXj9tnWAQ",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "tHJSZ1-ZqcA",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "javascript",
+      "go",
+      "react",
+      "flask"
+    ]
+  },
+  {
+    "youtube_id": "tHN44yJoeS8",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "tOou_GJ9Ddk",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "tQTB4MU_z8w",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "tYCu_57jzL8",
+    "tools": [
+      "cursor",
+      "claude"
+    ],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "tbDDYKRFjhk",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "tzRvcTEapzo",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "u3NofYYstaY",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "u825uxb7LnA",
+    "tools": [
+      "cursor",
+      "windsurf",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "uFPAtKIN-FQ",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "uLrOI65XbDw",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "uhoPM-ABuV0",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "java",
+      "django",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "uiq95JYpBGY",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "utTqdQpe39A",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "utxVvGJ4bcg",
+    "tools": [
+      "amazon_q"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "v3u8xc0zLec",
+    "tools": [],
+    "languages": [
+      "python",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "vNssL4u5jb8",
+    "tools": [],
+    "languages": [
+      "go",
+      "next.js"
+    ]
+  },
+  {
+    "youtube_id": "vRFqbEzzDsI",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "ruby",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "vW8wLsb3Nnc",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go",
+      "react",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "w7IMuYsBNr8",
+    "tools": [
+      "codex"
+    ],
+    "languages": [
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "w9u11ioHGA0",
+    "tools": [],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "wAQK7O3WGEE",
+    "tools": [
+      "devin",
+      "codex"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "wE1ZCmCLP5g",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "wFTVEDYVJT0",
+    "tools": [
+      "cursor",
+      "claude_code",
+      "claude",
+      "amazon_q",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "wHhlvcQgi9M",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "wJwTlvb_TSo",
+    "tools": [
+      "cursor",
+      "devin",
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "wNH3q9pqn0U",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "wRJD0inpmjU",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "wVl6ZjELpBk",
+    "tools": [
+      "cursor",
+      "codex"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "wWRRs2zBr5I",
+    "tools": [],
+    "languages": [
+      "python"
+    ]
+  },
+  {
+    "youtube_id": "wXVvfFMTyzY",
+    "tools": [
+      "cursor",
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "typescript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "wsFd22SL1s8",
+    "tools": [
+      "cursor",
+      "claude",
+      "windsurf",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "rust",
+      "go",
+      "golang"
+    ]
+  },
+  {
+    "youtube_id": "wt8gzWR6auQ",
+    "tools": [],
+    "languages": [
+      "python",
+      "rust",
+      "ruby"
+    ]
+  },
+  {
+    "youtube_id": "x-8pBqWiTzk",
+    "tools": [
+      "cursor",
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "x8HbIJh2wpQ",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "xAfp-znTRx8",
+    "tools": [],
+    "languages": []
+  },
+  {
+    "youtube_id": "xJXm4Wcw4m8",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "x_1EumTaXeE",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "xhQfRSueFZI",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "xnXqpUW_Kp8",
+    "tools": [],
+    "languages": [
+      "go",
+      "swift"
+    ]
+  },
+  {
+    "youtube_id": "xq9sz5MksVI",
+    "tools": [
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "xz0-brt56L8",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "xzJdSi2Tsqw",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "xzXdLRUyjUg",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "y-UGrYbJsJk",
+    "tools": [],
+    "languages": [
+      "python",
+      "rust",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "y2Drx0SDZLo",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "y6L5RkEqQ8g",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "y9YQc9a3gNw",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "yASxPZ-tZe0",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "next.js",
+      "node.js"
+    ]
+  },
+  {
+    "youtube_id": "yG5d5UaGz1M",
+    "tools": [
+      "cursor"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "yJHw33cVeHo",
+    "tools": [
+      "cursor",
+      "devin",
+      "continue"
+    ],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "yLa3i3rAdEE",
+    "tools": [
+      "copilot",
+      "codex",
+      "continue"
+    ],
+    "languages": [
+      "javascript",
+      "typescript",
+      "go",
+      "java"
+    ]
+  },
+  {
+    "youtube_id": "ySYLsoAhXmg",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "yYxr6LdXNWM",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "ya_9_niq2as",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "yj-wSRJwrrc",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "ypyvj_56sBU",
+    "tools": [],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "zHYQZFy0UVk",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "zK9lYrLbjSg",
+    "tools": [
+      "cursor",
+      "continue"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "zM9RYqCcioM",
+    "tools": [],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "zMXKhhwiCIc",
+    "tools": [
+      "claude",
+      "codex",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "z_Xh2MzqKDM",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "python",
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "zeAyuLc_f3Q",
+    "tools": [],
+    "languages": [
+      "go",
+      "react"
+    ]
+  },
+  {
+    "youtube_id": "zfvEMNmVlNY",
+    "tools": [
+      "claude",
+      "continue"
+    ],
+    "languages": [
+      "go"
+    ]
+  },
+  {
+    "youtube_id": "zl4EdALzktU",
+    "tools": [
+      "claude"
+    ],
+    "languages": [
+      "go",
+      "java",
+      "react",
+      "tensorflow"
+    ]
+  },
+  {
+    "youtube_id": "zlZz0mDF2eg",
+    "tools": [],
+    "languages": [
+      "go",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "zuMw0pkPXpU",
+    "tools": [],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "react",
+      "angular",
+      "express"
+    ]
+  },
+  {
+    "youtube_id": "zwItokY087U",
+    "tools": [
+      "copilot"
+    ],
+    "languages": [
+      "python",
+      "javascript",
+      "typescript",
+      "go",
+      "ruby",
+      "react"
+    ]
+  }
+]

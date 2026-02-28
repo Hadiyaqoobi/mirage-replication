@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "LLM Prompting/System Prompt",
+      "description": "When switching from GPT-3.5 Turbo to GPT-4.0, the AI started to forget the system prompt or provide unwanted answers, leading to a regression in scores. This was due to prompts being too fine-tuned for the previous model."
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI (specifically GPT-4.0) forgot the system prompt, leading to incorrect outputs."
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "fOtTHWeU6B8",
+    "title": "How Zapier Builds AI Products and Features with the Help of Braintrust: Ankur Goyal & Olmo Maldonado",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 3797,
+    "output_tokens": 307,
+    "total_tokens": 4104
+  }
+}

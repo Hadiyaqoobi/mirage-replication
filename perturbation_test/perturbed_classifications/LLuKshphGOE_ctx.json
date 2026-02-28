@@ -1,0 +1,31 @@
+{
+  "video_metadata": {
+    "agent_used": "Neo4j",
+    "primary_language_or_framework": "null"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer expressed frustration with the AI's inability to answer questions about the Jackson library, even after correcting the typo.",
+      "developer_frustration_quote": "I made a typo, I should have said Jackson. Let's see what we get when we ask about the Jackson library."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "You run into complicated setup and maintenance. Right. You need to go and find GPU somewhere. You need to figure out which frameworks to run on those. You need to download the models, maybe do some performance optimization in tune.",
+    "quote_start_position": 123
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "You need to have contextual awareness. So if I ask it to add particular, if I asked it to add Oracle to the graph, it needs to understand what I'm referring to. And like, still keeps the previous context and region rates image.",
+    "quote_start_position": 1034
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both 'Phantom Environment Bug' and 'Context Amnesia' are mentioned in the transcript. The speaker describes a situation where an AI coding agent tries to fix code when the real issue is environmental, which matches the definition of 'Phantom Environment Bug'. Additionally, the speaker discusses the importance of contextual awareness in function calling, which aligns with the concept of 'Context Amnesia'.",
+  "youtube_id": "C1CXwRYbwuQ",
+  "title": "Making Open Models 10x faster and better for Modern Application Innovation: Dmytro (Dima) Dzhulgakov",
+  "elapsed_s": 16.9
+}

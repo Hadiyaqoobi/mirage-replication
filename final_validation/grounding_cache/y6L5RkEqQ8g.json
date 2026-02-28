@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "There's two things I want to change about chat GPT today, allowing voice and text at the same time, and smartly choosing the right model depending on your ask.",
+    "quote_start_position": 454
+  },
+  "context_amnesia": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "The speaker explicitly mentions wanting to change chat GPT's functionality, which suggests they are aware of its limitations and want to improve it. However, there is no direct evidence of context amnesia in the transcript.",
+  "youtube_id": "y6L5RkEqQ8g",
+  "title": "ChatGPT is poorly designed. So I fixed it",
+  "elapsed_s": 10.0
+}

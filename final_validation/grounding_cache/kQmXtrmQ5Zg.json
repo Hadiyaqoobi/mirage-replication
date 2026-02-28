@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "One team would kind of create this AI app that hooks into their context with this custom implementation that has its own custom prompt logic with different ways of bringing in tools and data and then different ways of federating access to those tools and data to the agents and if different teams inside of company are doing this, you can imagine that the entire industry is probably doing this as well.",
+    "quote_start_position": 1065
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence for a Phantom Environment Bug. The only mention of an AI app creating its own custom implementation is in the context of describing fragmentation and lack of standardization, rather than an AI agent trying to fix code when the real issue was environmental.",
+  "youtube_id": "kQmXtrmQ5Zg",
+  "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+  "elapsed_s": 13.5
+}

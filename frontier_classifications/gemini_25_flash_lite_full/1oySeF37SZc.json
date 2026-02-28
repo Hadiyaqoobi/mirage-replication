@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Co-pilot Workspace",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI's suggested command for installing and running the repository in the integrated terminal was incorrect, requiring manual correction by the developer.",
+      "developer_frustration_quote": "I will open up this integrated terminal, and I will say install and run this repo. So what's going to happen is that a suggestion is going to load, and apparently not the right thing. But I can quickly go and edit it and say that, all right, this is the command that I'm specifically looking for, and I can go and run."
+    }
+  },
+  "_source": {
+    "youtube_id": "1oySeF37SZc",
+    "title": "GitHub Next Explorations: Rahul Pandita",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4323,
+    "output_tokens": 335,
+    "total_tokens": 4658
+  }
+}

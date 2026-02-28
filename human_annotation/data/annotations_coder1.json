@@ -1,0 +1,2852 @@
+{
+  "P047": {
+    "passage_id": "P047",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:56:26.845056+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 18258,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 1,
+      "evidence": "The AI-generated code for a letter counting app passed the developer's initial tests but failed for a user in production. A user reported that when asked for the number of 'r's in 'strawberry', the app incorrectly answered 'two'.; Application Logic",
+      "prefill_was": 1,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P019": {
+    "passage_id": "P019",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:56:28.528893+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P037": {
+    "passage_id": "P037",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:56:30.222721+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P009": {
+    "passage_id": "P009",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:56:31.658747+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P008": {
+    "passage_id": "P008",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:56:37.105819+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 5,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 1,
+      "evidence": "The AI incorrectly applied context from a previous conversation (the location 'Half Moon Bay') to a new, unrelated request, effectively forgetting the boundary between conversations.",
+      "prefill_was": 1,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P060": {
+    "passage_id": "P060",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:56:38.055788+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P072": {
+    "passage_id": "P072",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:56:40.243479+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P061": {
+    "passage_id": "P061",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:07.741991+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 88,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P044": {
+    "passage_id": "P044",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:08.882793+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P040": {
+    "passage_id": "P040",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:10.503640+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P016": {
+    "passage_id": "P016",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:11.676599+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P066": {
+    "passage_id": "P066",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:13.294898+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P058": {
+    "passage_id": "P058",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:14.212069+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 1,
+      "evidence": "The AI forgot multiple constraints: the specific airlines (United, JetBlue, American), the need to avoid rush hour traffic, and the requirement for specific seat selection.",
+      "prefill_was": 1,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 1,
+      "evidence": "The agent failed to find a suitable flight that met the user's specified constraints across two attempts, ignoring rules about airlines, traffic, and seat selection.; that's a pretty frustrating experience.",
+      "prefill_was": 1,
+      "status": "confirmed"
+    }
+  },
+  "P031": {
+    "passage_id": "P031",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:16.551001+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P056": {
+    "passage_id": "P056",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:17.599198+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P030": {
+    "passage_id": "P030",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:19.792236+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P050": {
+    "passage_id": "P050",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:20.681760+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P053": {
+    "passage_id": "P053",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:22.359872+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P064": {
+    "passage_id": "P064",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:23.313540+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P020": {
+    "passage_id": "P020",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:25.022144+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P021": {
+    "passage_id": "P021",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:26.066753+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P041": {
+    "passage_id": "P041",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:27.372378+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P052": {
+    "passage_id": "P052",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:28.715028+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P003": {
+    "passage_id": "P003",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:30.288113+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P057": {
+    "passage_id": "P057",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:31.161418+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P065": {
+    "passage_id": "P065",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:33.302849+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P067": {
+    "passage_id": "P067",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:34.226538+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P051": {
+    "passage_id": "P051",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:36.151329+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P024": {
+    "passage_id": "P024",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:37.806148+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P059": {
+    "passage_id": "P059",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:39.455581+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P026": {
+    "passage_id": "P026",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:40.892316+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P017": {
+    "passage_id": "P017",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:42.673274+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P034": {
+    "passage_id": "P034",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:44.611508+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P023": {
+    "passage_id": "P023",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:46.352561+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P049": {
+    "passage_id": "P049",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:47.737923+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 1,
+      "evidence": "The stateful, long-running agents were deployed on a stateless, time-limited serverless environment (AWS Lambda), causing timeouts that were an architectural issue, not a code logic bug.",
+      "prefill_was": 1,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 1,
+      "evidence": "The developer realized the chosen serverless architecture was fundamentally incompatible with the stateful, long-running nature of the agents, leading to timeouts and necessitating a complete manual re-architecture.; ah crap, I got to re-architect this whole thing",
+      "prefill_was": 1,
+      "status": "confirmed"
+    }
+  },
+  "P025": {
+    "passage_id": "P025",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:49.364448+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P006": {
+    "passage_id": "P006",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:51.232944+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P007": {
+    "passage_id": "P007",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:58:52.787411+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P043": {
+    "passage_id": "P043",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:43.846637+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 51,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P063": {
+    "passage_id": "P063",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:45.418911+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P010": {
+    "passage_id": "P010",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:46.462109+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P048": {
+    "passage_id": "P048",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:47.904423+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 1,
+      "evidence": "While being used to enforce markdown formatting, the AI introduced a new error by unexpectedly switching the language of the content.; UI",
+      "prefill_was": 1,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P022": {
+    "passage_id": "P022",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:49.366494+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P028": {
+    "passage_id": "P028",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:50.780363+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P054": {
+    "passage_id": "P054",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:51.910315+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P011": {
+    "passage_id": "P011",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:53.685500+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P001": {
+    "passage_id": "P001",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:54.791600+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P070": {
+    "passage_id": "P070",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:57.171342+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P038": {
+    "passage_id": "P038",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T03:59:59.079895+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P071": {
+    "passage_id": "P071",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:00.889092+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P062": {
+    "passage_id": "P062",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:02.139731+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P027": {
+    "passage_id": "P027",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:03.917826+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P035": {
+    "passage_id": "P035",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:05.042658+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P045": {
+    "passage_id": "P045",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:08.221059+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 3,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P042": {
+    "passage_id": "P042",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:09.363406+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P046": {
+    "passage_id": "P046",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:11.434659+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P013": {
+    "passage_id": "P013",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:12.875813+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P073": {
+    "passage_id": "P073",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:15.061105+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P002": {
+    "passage_id": "P002",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:17.466626+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 3,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P039": {
+    "passage_id": "P039",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:19.606360+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P033": {
+    "passage_id": "P033",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:21.233339+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P075": {
+    "passage_id": "P075",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:23.260482+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P069": {
+    "passage_id": "P069",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:24.726393+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P068": {
+    "passage_id": "P068",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:26.849698+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P074": {
+    "passage_id": "P074",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:28.413082+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P005": {
+    "passage_id": "P005",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:30.126322+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P055": {
+    "passage_id": "P055",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:31.862895+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P012": {
+    "passage_id": "P012",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:34.580409+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P014": {
+    "passage_id": "P014",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:37.152634+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 3,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 1,
+      "evidence": "The quality of the LLM's output degrades as the context window fills. The speaker reports observing this degradation starting around 120k-130k tokens in a 200k context window model.",
+      "prefill_was": 1,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P018": {
+    "passage_id": "P018",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:38.845941+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 1,
+    "death_loops": {
+      "present": 1,
+      "evidence": "Logic bug where fixing the AI's output for one financial use case would cause a regression in a previously working use case, creating a cycle of fixes and breaks.",
+      "prefill_was": 1,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 1,
+      "evidence": "When a prompt was tweaked to fix the AI's output for one scenario, it would silently break the logic for a different, previously functional scenario.; Business Logic",
+      "prefill_was": 1,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P029": {
+    "passage_id": "P029",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:40.174676+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P032": {
+    "passage_id": "P032",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:42.400357+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P036": {
+    "passage_id": "P036",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:43.853594+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 2,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P004": {
+    "passage_id": "P004",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:00:46.772326+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 3,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  },
+  "P015": {
+    "passage_id": "P015",
+    "coder": "coder1",
+    "timestamp": "2026-02-28T04:03:15.524102+00:00",
+    "confidence": 2,
+    "notes": "",
+    "time_spent_seconds": 149,
+    "death_loops": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "phantom_environment_bugs": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "silent_regressions": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "context_amnesia": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    },
+    "human_bail_out": {
+      "present": 0,
+      "evidence": "",
+      "prefill_was": 0,
+      "status": "confirmed"
+    }
+  }
+}

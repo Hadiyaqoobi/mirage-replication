@@ -1,0 +1,31 @@
+{
+  "video_metadata": {
+    "agent_used": "Amazon Q developer",
+    "primary_language_or_framework": "Python, FastAPI"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "Yes, the AI tried to fix code when the real issue was the environment (e.g., server reboot needed, bad DB state, occupied port)"
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "the whole thing was moved to the development folder"
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  }
+}

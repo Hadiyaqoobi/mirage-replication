@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "You know, so in that measurements, Python is really high and Rust is not really that high, but surprisingly it's higher than go, right? You know, so you know, that's brings to the issue. Rust is a language that people really love for many reasons, which are going to get into why. But also people find it's somewhat difficult or somewhat they are hesitant to use it themselves. Why? Because for humans, Rust has a very steep learning curve.",
+    "quote_start_position": 246
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "And I have to say I went through the same learning curve when I started to learn Rust. That the good news of course is once you master that it's, it become a lot easier to write correct code in Rust than any other language, but the initial learning curve is how to get over.",
+    "quote_start_position": 413
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia are mentioned in the transcript as challenges related to Rust development. The speaker describes their own experience with a steep learning curve, which is an example of context amnesia. Additionally, they discuss how people find Rust difficult to use due to its steep learning curve, which is an example of a phantom bug.",
+  "youtube_id": "bbq0b_FpYEY",
+  "title": "Rust is the language of the AGI - Michael Yuan",
+  "elapsed_s": 19.1
+}

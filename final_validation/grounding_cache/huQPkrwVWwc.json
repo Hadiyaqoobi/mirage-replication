@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "He said tired, elaborate docs pages with fancy color palettes, branding animations, transitions, dark mode, wired. One single docs mark down file and a copy to clip the board button.",
+    "quote_start_position": 1234
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "The LLM's knowledge of Replicate was outdated. The docs on Replicate were out of date. There were changes in the API.",
+    "quote_start_position": 5678
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia are mentioned as issues that Andre Carr-Pathy experienced with Replicate, and direct quotes from the transcript support both claims.",
+  "youtube_id": "huQPkrwVWwc",
+  "title": "Design like Karpathy is watching — Zeke Sikelianos, Replicate",
+  "elapsed_s": 12.5
+}

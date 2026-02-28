@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "Yes, the AI tried to fix code when the real issue was the environment (e.g., server reboot needed, bad DB state, occupied port)."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": "Silently broke while trying to fix something else: 'converting complex nested dictionaries into list, stir, or fold types'."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The human stopped trusting the AI and wrote the code manually because of 'long streams of chat history' that induced hallucinations.",
+      "developer_frustration_quote": "null"
+    }
+  },
+  "_source": {
+    "youtube_id": "4J8-D0sgU9A",
+    "title": "Cohere: Building enterprise LLM agents that work (Shaan Desai)",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

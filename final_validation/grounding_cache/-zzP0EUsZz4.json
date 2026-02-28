@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "Neither Phantom Environment Bug nor Context Amnesia was explicitly mentioned or described in the transcript.",
+  "youtube_id": "-zzP0EUsZz4",
+  "title": "Hyperspace  More Nodes Is All You Need: Nicolas Schlaepfer",
+  "elapsed_s": 8.1
+}

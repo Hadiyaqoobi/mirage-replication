@@ -1,0 +1,7 @@
+domain,llm_3b,llm_3b_pct,llm_8b,llm_8b_pct,dict_strict,dict_strict_pct,dict_moderate,dict_moderate_pct,topic,topic_pct
+environment_issues,133,22.9,28,4.8,68,11.7,314,54.0,71,12.2
+context_loss,75,12.9,32,5.5,148,25.4,490,84.2,0,0.0
+repetitive_failure,85,14.6,1,0.2,142,24.4,214,36.8,0,0.0
+silent_breakage,193,33.2,106,18.2,94,16.2,118,20.3,0,0.0
+trust_loss,325,55.8,403,69.2,59,10.1,162,27.8,351,60.3
+hallucination,0,0.0,0,0.0,168,28.9,99,17.0,0,0.0

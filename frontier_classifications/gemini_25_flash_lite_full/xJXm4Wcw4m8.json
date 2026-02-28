@@ -1,0 +1,40 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "xJXm4Wcw4m8",
+    "title": "Taming Rogue AI Agents with Observability-Driven Evaluation — Jim Bennett, Galileo",
+    "model": "gemini-2.5-flash-lite"
+  },
+  "_usage": {
+    "input_tokens": 4525,
+    "output_tokens": 229
+  }
+}

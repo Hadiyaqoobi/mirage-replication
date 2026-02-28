@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude Code",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI could not untangle dependencies and preserve existing logic during a refactoring task, leading to a spiral of errors or an inability to proceed.",
+      "developer_frustration_quote": "The agent would start refactoring, get a few files in and hit a dependency couldn't untangle and just spiral out of control and give up or worse it would try and preserve some existing logic that from the old system and recreating it using the new system which I think is not great too."
+    }
+  },
+  "_source": {
+    "youtube_id": "eIoohUmYpGI",
+    "title": "\"I shipped code I don't understand and I bet you have too\" – Jake Nations, Netflix",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 5051,
+    "output_tokens": 319,
+    "total_tokens": 5370
+  }
+}

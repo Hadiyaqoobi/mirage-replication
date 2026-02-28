@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "CalPally (wrapped by Strand's agent)",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI model (CalPally) consumed excessive memory when processing images with a batch size of 12, causing the developer's laptop to crash and reboot. The developer manually intervened by adjusting the batch size in the code to a smaller value (2 or 3) to prevent further system instability.",
+      "developer_frustration_quote": "In fact, when I first ran this, I did not check the processing time and all that. It just went on, you know, crashing and it rebooted my laptop."
+    }
+  },
+  "_source": {
+    "youtube_id": "hwCmfThIiS4",
+    "title": "VoiceVision RAG - Integrating Visual Document Intelligence with Voice Response — Suman Debnath, AWS",
+    "model": "gemini-2.5-flash",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 15223,
+    "output_tokens": 338,
+    "total_tokens": 19138
+  }
+}

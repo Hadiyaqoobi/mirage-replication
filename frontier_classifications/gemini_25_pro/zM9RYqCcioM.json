@@ -1,0 +1,42 @@
+{
+  "video_metadata": {
+    "agent_used": "GPT",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "Logic bug where fixing the AI's output for one financial use case would cause a regression in a previously working use case, creating a cycle of fixes and breaks.",
+      "turns_wasted": 3
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Business Logic",
+      "description": "When a prompt was tweaked to fix the AI's output for one scenario, it would silently break the logic for a different, previously functional scenario."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "zM9RYqCcioM",
+    "title": "Finetuning: 500m AI agents in production with 2 engineers — Mustafa Ali & Kyle Corbitt",
+    "model": "gemini-2.5-pro",
+    "temperature": 0.0
+  },
+  "_usage": {
+    "input_tokens": 933,
+    "output_tokens": 295,
+    "total_tokens": 2501
+  }
+}

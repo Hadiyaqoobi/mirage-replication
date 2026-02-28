@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annotation Tool{% if blind %} &mdash; BLIND MODE{% endif %}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <button id="btn-prev" class="nav-btn" title="Previous (Arrow-Left or P)">&larr; Prev</button>
+            <span id="passage-counter" class="passage-counter">Loading&hellip;</span>
+            <button id="btn-next" class="nav-btn" title="Next (Arrow-Right or N)">Next &rarr;</button>
+        </div>
+        <div class="top-bar-center">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <span id="progress-pct" class="progress-pct"></span>
+        </div>
+        <div class="top-bar-right">
+            {% if blind %}
+            <span class="blind-badge">BLIND MODE</span>
+            {% endif %}
+            <a href="/progress" class="nav-link">Progress</a>
+            <span id="coder-label" class="coder-badge">{{ coder }}</span>
+            <a href="/logout" class="nav-link">Logout</a>
+        </div>
+    </header>
+
+    <div class="critical-banner">
+        &#9888; <strong>CRITICAL:</strong> Classify ONLY specific incidents, NOT general discussion.
+        A speaker DISCUSSING failure modes in abstract &rarr; code as <strong>ABSENT</strong>.
+        A speaker REPORTING a specific incident &rarr; code as <strong>PRESENT</strong>.
+        When in doubt, code as ABSENT.
+    </div>
+
+    {% if not blind %}
+    <!-- Quick Confirm All button (shown when AI says all absent — Standard mode only) -->
+    <div id="quick-confirm-bar" class="quick-confirm-bar hidden">
+        <button id="btn-quick-confirm" class="quick-confirm-btn" disabled>
+            &#10003; Confirm All as Absent &mdash; AI found no failure modes in this passage
+        </button>
+        <span id="quick-confirm-timer" class="quick-confirm-timer"></span>
+    </div>
+    {% endif %}
+
+    <main class="annotate-main">
+        <section class="passage-section">
+            <div class="passage-header">
+                <h2 id="passage-title" class="passage-title"></h2>
+                <span id="passage-stratum" class="stratum-badge"></span>
+            </div>
+            <div id="passage-text" class="passage-text"></div>
+            <p class="passage-tip">&#128161; Select text with your mouse to capture evidence</p>
+        </section>
+
+        <section class="modes-section" id="modes-section">
+            <!-- Rendered by JS -->
+        </section>
+
+        <section class="bottom-controls">
+            <div class="confidence-group">
+                <span class="control-label">Confidence:</span>
+                <button class="conf-btn" data-conf="1" id="conf-1">1 Low</button>
+                <button class="conf-btn" data-conf="2" id="conf-2">2 Med</button>
+                <button class="conf-btn" data-conf="3" id="conf-3">3 High</button>
+            </div>
+            <div class="notes-group">
+                <label class="control-label" for="notes-input">Notes:</label>
+                <input type="text" id="notes-input" class="notes-input" placeholder="Optional notes&hellip;">
+            </div>
+            <div class="bottom-nav">
+                <button id="btn-prev-bottom" class="nav-btn">&larr; Prev</button>
+                <button id="btn-save-now" class="nav-btn save-now-btn">&check; Save Now</button>
+                <button id="btn-skip" class="nav-btn skip-btn">Skip</button>
+                <button id="btn-next-bottom" class="nav-btn confirm-next-btn">Confirm &amp; Next &rarr;</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating selection bar -->
+    <div id="selection-bar" class="selection-bar hidden">
+        <span id="selection-text" class="selection-text"></span>
+        <div class="selection-buttons" id="selection-buttons"></div>
+    </div>
+
+    <!-- Codebook modal -->
+    <div id="codebook-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="modal-close" class="modal-close">&times;</button>
+            <h3 id="modal-title"></h3>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <div id="save-indicator" class="save-indicator hidden">Saved &#10003;</div>
+
+    <script>
+        window.CODER = "{{ coder }}";
+        window.JUMP_TO = "{{ jump_to | default('') }}";
+        window.BLIND = {{ 'true' if blind else 'false' }};
+    </script>
+    <script src="/static/app.js"></script>
+</body>
+
+</html>

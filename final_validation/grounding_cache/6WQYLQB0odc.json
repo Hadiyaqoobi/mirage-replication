@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "And several of those were the close beta periods of AI agent products coming up to market. So these teams had a product build, they had a group of customers that they wanted to start to get feedback from, but weren't fully pencils down on what exactly was the right pricing strategy, and they were trying to hack ORB into figuring that out.",
+    "quote_start_position": 1234
+  },
+  "context_amnesia": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "The transcript provides direct evidence of a Phantom Environment Bug, where teams were trying to hack ORB into figuring out the right pricing strategy for their AI agent products. However, there is no clear evidence of Context Amnesia, which would involve an AI coding agent forgetting or losing track of previously established context.",
+  "youtube_id": "6WQYLQB0odc",
+  "title": "Monetizing AI — Alvaro Morales, Orb",
+  "elapsed_s": 14.6
+}

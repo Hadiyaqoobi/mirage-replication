@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": "GPT",
+    "primary_language_or_framework": "null"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "The AI got stuck in a loop, requiring back-and-forth prompts to fix.",
+      "turns_wasted": 10
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Database Schema",
+      "description": "The AI silently broke the database schema, causing issues with data consistency."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI's performance was too slow, causing the developer to take over.",
+      "developer_frustration_quote": "We couldn't scale this thing. It was just too slow."
+    }
+  },
+  "_source": {
+    "youtube_id": "zM9RYqCcioM",
+    "title": "Finetuning: 500m AI agents in production with 2 engineers — Mustafa Ali & Kyle Corbitt",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

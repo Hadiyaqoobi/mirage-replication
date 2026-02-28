@@ -1,0 +1,2371 @@
+[
+  {
+    "youtube_id": "-hYqt8M9u_M",
+    "title": "The GenAI Maturity Curve or  You Probably Don't Need Fine Tuning: Kyle Corbitt",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "infrastructure",
+      "version",
+      "pip",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "mentioned earlier"
+    ],
+    "transcript_snippet": "ve happened.\n\nOne is, you have a better answer to that question for yourself. Does this make sense for me? Is this going to apply? And then just as importantly, if it does make sense, what is the right moment? How will I know that this is something that I should be doing that's actually going to help my company, whatever I'm trying to do, get the o",
+    "transcript_length": 20020
+  },
+  {
+    "youtube_id": "-mRi-B3t6fA",
+    "title": "Llamafile: bringing AI to the masses with fast CPU inference: Stephen Hood and Justine Tunney",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version",
+      "connection"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "ding locally running LLM applications on your machine, you got everything you need in the box.\n\nAnd they're readily available. So Hugging Face now supports LamaFile as a file type, so you can search and filter by LamaFile. You can also just search Mozilla on Hugging Face. You'll find we have a bunch of LamaFiles that we've already published. And wi",
+    "transcript_length": 14972
+  },
+  {
+    "youtube_id": "-zzP0EUsZz4",
+    "title": "Hyperspace  More Nodes Is All You Need: Nicolas Schlaepfer",
+    "echo_score": 1.0,
+    "classification": "TRUE_ECHO",
+    "phantom_keywords_found": [],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "",
+    "transcript_length": 3599
+  },
+  {
+    "youtube_id": "0NHCyq8bBcM",
+    "title": "Remote MCPs: What we learned from shipping — John Welsh, Anthropic",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "infrastructure",
+      "package",
+      "pip",
+      "connection",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [
+      "token limit"
+    ],
+    "transcript_snippet": "the same language and so it's really nitty but there's not a lot of like most of the juice of MCP is in the message specification in the way that the servers are interacting.\n\nAnd so we started asking ourselves like can we just see for everything and we said yes with the caveat that yes is for everything involved in presiding model context to model",
+    "transcript_length": 14178
+  },
+  {
+    "youtube_id": "0ZPAvzhpGjw",
+    "title": "The Agent Native Company — Rick Blalock, Agentuity",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "infrastructure"
+    ],
+    "amnesia_keywords_found": [
+      "from scratch"
+    ],
+    "transcript_snippet": "ined to just one team or a feature or one aspect of a company's culture, it's everywhere and it's everything.\n\nThink of product, think of customer support, think of ops, and an AI native company, the expectation is each of these departments have agents doing some of the routine and key daily work all the time. The departments would have agent inter",
+    "transcript_length": 20444
+  },
+  {
+    "youtube_id": "12v5S1n1eOY",
+    "title": "Building an Agentic Platform — Ben Kus, CTO Box",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "deploy",
+      "infrastructure",
+      "version",
+      "database",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "ers they can think about how to make it better make it better for them so things like uh really doubling down on the idea of um we would publish mpcb servers what are the tools like for them what can we do to make it easier how can we do our age to age of communications and so on so um this is uh all kind of summed up with is if you're confronted w",
+    "transcript_length": 19276
+  },
+  {
+    "youtube_id": "2CXn-CByNoo",
+    "title": "The RAG Stack We Landed On After 37 Fails - Jonathan Fernandes",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "deploy",
+      "docker",
+      "pip",
+      "database",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "use the likes of any of the models from Meta or I'll use a Quen 3 model.\n\nAnd I'll do exactly the same thing when working in production within a doc environment. I normally use O Lama or Huggingface Text Generation inference to allow me to serve the Lama 3.2 models or the Quen 3.4 billion models from Alibaba Cloud. Now, it's really important to be",
+    "transcript_length": 19137
+  },
+  {
+    "youtube_id": "3E7VAZaTG9M",
+    "title": "Scaling AI in Education: A Khanmigo case study: Shawn Jansepar",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "infrastructure",
+      "version",
+      "package"
+    ],
+    "amnesia_keywords_found": [
+      "mentioned earlier",
+      "from scratch"
+    ],
+    "transcript_snippet": "e question, we wouldn't just dive into this.\n\nThings, general chat bots are great, but there's a lot of UX affordances that are always, that's very important for education. Things like having a great math input widget for doing complex equations, specialized graph rendering, etc. And then also UX for use cases like essay writing, which I'm going to",
+    "transcript_length": 23987
+  },
+  {
+    "youtube_id": "42q8OmAF_Gw",
+    "title": "What It Actually Takes to Deploy GenAI Applications to Enterprises: Arjun Bansal and Trey Doig",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "deploy",
+      "version",
+      "pip",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "So Echo AI is a bringing this like fundamental new technology into the world of customer support and customer facing teams. You've probably all seen this metaphor once before, you know, just the tip of the iceberg. There's so much that lies underneath and this is especially true with compani",
+    "transcript_length": 19365
+  },
+  {
+    "youtube_id": "4Xe_iMYxBQc",
+    "title": "Information Retrieval from the Ground Up - Philipp Krenn, Elastic",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "cache",
+      "api key",
+      "version",
+      "pip",
+      "database",
+      "connection"
+    ],
+    "amnesia_keywords_found": [
+      "forgot",
+      "deleted",
+      "previous",
+      "from scratch"
+    ],
+    "transcript_snippet": "e process we have the performance in any way is more so. I mean it's only one single query that you need to run and like one single round trip to the server that you need to do. Yeah. But like I'm just curious, comparing to the two queries method will be better. I mean if you still need to do the retrieval, like you do the retrieval, like all the i",
+    "transcript_length": 87363
+  },
+  {
+    "youtube_id": "5rMc-moNVx0",
+    "title": "Stateful environments for vertical agents — Josh Purtell, Synth Labs",
+    "echo_score": 0.366,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "version"
+    ],
+    "amnesia_keywords_found": [
+      "reset"
+    ],
+    "transcript_snippet": "ild effective agents, especially for vertical applications like finance, accounting, health, and so on and so forth. So I like to call these stateful environments because they're environments that capture state for the agent. So let's define terms. What is an environment? It feels like a loose term but it actually has quite a long history.\n\nPeople",
+    "transcript_length": 5917
+  },
+  {
+    "youtube_id": "5s6Q-y42ZZA",
+    "title": "The Many Ends of Programming - Ray Myers",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "ignored",
+      "previous",
+      "repeated",
+      "again and again"
+    ],
+    "transcript_snippet": "t you do, if you're operationalizing this in an enterprise scenario, is you ultimately are investing in creating a particular specialized programming environment that optimizes for the kinds of thoughts you usually need to express in your business domain, right? And that is this upfront investment that can yield great reliability, great quality, gr",
+    "transcript_length": 22614
+  },
+  {
+    "youtube_id": "6d60zVdcCV4",
+    "title": "Principles for Prompt Engineering - Karina Nguyen (Claude Instant @ Anthropic)",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "on specific parts of the input text. And so, if actual prompts ensure that the attention is directed appropriately for desired outputs. And so it's important to incorporate task-specific keywords and context and examples within the prompt to activate the relevant portions of the model's internal knowledge. And lastly, prompting leads to better resu",
+    "transcript_length": 38147
+  },
+  {
+    "youtube_id": "6WQYLQB0odc",
+    "title": "Monetizing AI — Alvaro Morales, Orb",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version",
+      "package",
+      "path",
+      "proxy"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "d AI. This conference has introduced to be amazing, we're walking down the hall and seeing innovation everywhere and an idea that I think is really important is for there to be a successful innovation ecosystem. We also have to think about how we capture that value and monetize effectively to reach the right group of folks and make sure that this b",
+    "transcript_length": 17102
+  },
+  {
+    "youtube_id": "7MiFIhlkBoE",
+    "title": "Patrick Dougherty: How to Build AI Agents that Actually Work",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "permissions",
+      "connection",
+      "path",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "s. So in this prompt, I'm providing 4-0 with a table schema that is pretty standard from Salesforce, so there's a table for accounts, contacts, and opportunities. And these aren't all the columns in each of those tables. I'm just oversimplifying for representative purposes. At the bottom, I've asked GPT-400 a question. Write a query to see how many",
+    "transcript_length": 14990
+  },
+  {
+    "youtube_id": "89NuzmKokIk",
+    "title": "Strategies for LLM Evals (GuideLLM, lm-eval-harness, OpenAI Evals Workshop) — Taylor Jordan Smith",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "config",
+      "deploy",
+      "pip",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "we prevented ahead of time before a model release or before an application release. So how do we prevent these kinds of issues at scale in production environments? I want to just look at a couple of definitions because sometimes evaluation and benchmarking are terms used kind of they kind of conflate a little bit and people kind of use them for wha",
+    "transcript_length": 28144
+  },
+  {
+    "youtube_id": "8k848OeLc9E",
+    "title": "Hypermode Launch: Kevin Van Gundy",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "ts own personality, and we make it really easy for you to quickly compare different inferences, different tunes, different models, and you can then export this data set to fine tune.\n\nOn Monday, your boss is going to ask you, what did you learn at AI World Fair? If you come by or workshop after lunch, I'll prove you that you can make AI, sorry, I'l",
+    "transcript_length": 4527
+  },
+  {
+    "youtube_id": "a0NwFm5NxGo",
+    "title": "How to Become an AI Engineer from a Fullstack Background - Reid Mayo",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "infrastructure",
+      "version",
+      "pip",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "from scratch"
+    ],
+    "transcript_snippet": "and efficient. First, stay focused and limit distractions. There's a lot of low information out there with diminished returns. Stay focused on the important topics. Speaking of important topics, we're going to invest heavily in the fundamentals in this course. By understanding fundamental building blocks well, we'll be able to build sophisticated",
+    "transcript_length": 10573
+  },
+  {
+    "youtube_id": "a4BV0gGmXgA",
+    "title": "Five hard earned lessons about Evals — Ankur Goyal, Braintrust",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version",
+      "path",
+      "proxy"
+    ],
+    "amnesia_keywords_found": [
+      "ignored",
+      "previous"
+    ],
+    "transcript_snippet": "Let's talk about some of the interesting things we've learned over time. So the first thing is I think it's super important for you to understand and define whether evels are actually providing value for your organization or not. And I tried to come up with three signs that you should look for that are good. So the",
+    "transcript_length": 17629
+  },
+  {
+    "youtube_id": "aopgVJBQC0o",
+    "title": "Excalidraw: AI and Human Whiteboarding Partnership - Christopher Chedeau",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "en I did the dry run for this talk like the people were telling me like there's no way like even MS paint in like 30 years ago had like a keyboard support but this was the state of the art at the time. And one thing to remember is nobody like thought about online whiteboarding at the time so like all the project were pretty small and like not very",
+    "transcript_length": 15950
+  },
+  {
+    "youtube_id": "apZXpgU_klw",
+    "title": "Second Order Effects of AI: Cheng Lou",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "connection",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "there and see what kind of new things we can get from this. So if anyone's doing into programming languages, this is small talk, programming language environment from the 70s, that's the grandfather of the original object oriented programming, which inspire objective C and other languages. One of its main characteristic is message passing, as in se",
+    "transcript_length": 20264
+  },
+  {
+    "youtube_id": "AUuktOQPWYg",
+    "title": "Decoding Mistral AI's Large Language Models: Devendra Chaplot",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "deploy",
+      "version"
+    ],
+    "amnesia_keywords_found": [
+      "context window",
+      "from scratch"
+    ],
+    "transcript_snippet": "on Azure, AWS, GCP, virtual private cloud and also they can be deployed on-prem which means you can license the model weights and use it on your own servers with full control over security and privacy of your data.\n\nWe try to optimize for the performance to speed ratio and models are particularly good at getting the best performance out of a parti",
+    "transcript_length": 13741
+  },
+  {
+    "youtube_id": "bbq0b_FpYEY",
+    "title": "Rust is the language of the AGI - Michael Yuan",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "docker",
+      "infrastructure",
+      "package",
+      "database",
+      "proxy"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "les in a vector database.\n\nNow we want to do something that is more advanced. That is to help humans code in Rust in IDE. So for that, we made an MCP server in the Rust coder. So in the same approach, we can integrate MCP server into cursor IDE. So we provide several MCP tools that allow cursor to generate a new project and compile and fix existing",
+    "transcript_length": 24890
+  },
+  {
+    "youtube_id": "Bf71xMwd-Y0",
+    "title": "Buy Now, Maybe Pay Later: Dealing with Prompt-Tax While Staying at the Frontier - Andrew Thomspson",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "robabilistic system that can behave in ways that are unexpected. Ultimately, shipping product at the frontier has this constant tension between the opportunities that new AI models can give versus the risks that you could introduce either regressions or unintended consequences to your products. Let's look at what's shipping at the frontier of AI is",
+    "transcript_length": 23883
+  },
+  {
+    "youtube_id": "blrovBxxN9o",
+    "title": "Turning Fails into Features: Zapier’s Hard-Won Eval Lessons — Rafal Willinski, Vitor Balocco, Zapier",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "deploy",
+      "database",
+      "path",
+      "root cause"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "an eval, you definitely don't want to send an email on behalf of the customer once again. So we had a fundamental question whether we should the mock environment or not, and we decided that we are not going to mock the environment, because otherwise you are going to get data that is just not reflecting the reality.\n\nSo what we started doing is just",
+    "transcript_length": 16295
+  },
+  {
+    "youtube_id": "BZtD0yYAgCQ",
+    "title": "The Bitter Layout or: How I Learned to Love the Model Picker — Maximillian Piras, Yutori",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "o illustrate this point. This is a bit old. It's the older version chat GBT, but you can see I'm trying to use certain modes. And the model is not supporting it. So I have to go through this menu and find which model allows me to use this mode. And so the argument here is like we're kind of putting modes on top of modes, right? You now have to matc",
+    "transcript_length": 15329
+  },
+  {
+    "youtube_id": "C13jiFWNuo8",
+    "title": "Google Photos Magic Editor: GenAI Under the Hood of a Billion-User App - Kelvin Ma, Google Photos",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "version",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "ation. You capture a photo of a portrait. Oh, you decided I actually want more bokeh in the background. I didn't have a lens I could do bokeh in that environment. We're able to just do it for you after the fact. Another one, you capture a nice portrait. The lighting's not perfect. Maybe the sun's in your eyes. It's kind of like making you wash down",
+    "transcript_length": 22196
+  },
+  {
+    "youtube_id": "C1CXwRYbwuQ",
+    "title": "Making Open Models 10x faster and better for Modern Application Innovation: Dmytro (Dima) Dzhulgakov",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "deploy",
+      "infrastructure",
+      "version",
+      "cors"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "from scratch"
+    ],
+    "transcript_snippet": "tion, we are the fastest provider serving SDXL, we also the only provider serving SD3, stability is new model, because the API actually routes to our servers. And finally, as I mentioned, we have like LMS, like customizing, especially for LMS, customization matters a lot.\n\nOne problem is how to think about performance of LMS, often it's useful for",
+    "transcript_length": 17510
+  },
+  {
+    "youtube_id": "CiMVKnX-CNI",
+    "title": "Form factors for your new AI coworkers — Craig Wattrus, Flatfile",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "deploy",
+      "infrastructure"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "going to work and what wasn't what we need to do now is go feel the material feel feel how these models work.\n\nMy new north star is like creating an environment for these elements to shine right what's what's this form factor that can help them nail their assignment stay aligned and grow as the models get better right that's that's my new goal. Ba",
+    "transcript_length": 14388
+  },
+  {
+    "youtube_id": "ckLXb15BnM8",
+    "title": "The Adversarial Path to the Personal Assistant: Sumit Agarwal",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version",
+      "package",
+      "pip"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "rio.com. You can download it now. You can download it tonight and you can play with these capabilities. So let's start with the very first and most important thing, getting the data out and understanding the user. I'm going to show you a few examples of what we do and how we orchestrate this data from data sources like Google Calendar, Amazon, or D",
+    "transcript_length": 20383
+  },
+  {
+    "youtube_id": "D6v5rlqUIc8",
+    "title": "Keynote: Why people think \"agent\" is a buzzword but it isn't",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "infrastructure",
+      "database",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "t's like really resonating with me is from the book by Stuart Russell's Imperial Novic.\n\nSo, then you find an agent as anything that can perceive the environment and then acts on the environment. So, let's say that you have an agent that plays chess. That the chess board is is environment, and its actions are the chess moves. Charity beauty, right?",
+    "transcript_length": 26187
+  },
+  {
+    "youtube_id": "DId2KP8Ykz4",
+    "title": "Navigating RAG Optimization with an Evaluation Driven Compass: Atita Arora and Deanna Emery",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "version",
+      "pip",
+      "database",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "from scratch"
+    ],
+    "transcript_snippet": "abase. One of the most common use cases for building rag is for knowledge management. There are aspects like retrieval performance, scalability to support large data volume, and resource optimization are paramount. Speaking of vector database, quadrant is open source vector source database built on Rust, and is purpose-built to support your generat",
+    "transcript_length": 16836
+  },
+  {
+    "youtube_id": "DuZXbinJ4Uc",
+    "title": "How Codeium Breaks Through the Ceiling for Retrieval: Kevin Hou",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "infrastructure",
+      "package"
+    ],
+    "amnesia_keywords_found": [
+      "mentioned earlier",
+      "we discussed"
+    ],
+    "transcript_snippet": "n by developers in the most recent Stack Overflow Survey and you'll note that this is even higher than tools like chat GPT and GitHub Co-Pilot. And importantly, we are trusted by Fortune 500s to deliver high-quality code that actually makes it into production. And we do this with top-grade security, licensing, attribution for some of the largest en",
+    "transcript_length": 19529
+  },
+  {
+    "youtube_id": "E0k9Ppq6yXY",
+    "title": "Stateful Agents — Full Workshop with Charles Packer of Letta and MemGPT",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "docker",
+      "api key",
+      "version",
+      "package",
+      "pip",
+      "database",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window",
+      "no memory",
+      "from scratch",
+      "wiped",
+      "reset"
+    ],
+    "transcript_snippet": "tand like if there's a differentiation in your space, Whereas maybe we're just talking about like a local machine, I don't know if it's an enterprise environment with thousands of employees, like maybe truth is bad, where it's only like wide-school, that first of all, and first of all, this data game of this relationship is worse or different than",
+    "transcript_length": 80786
+  },
+  {
+    "youtube_id": "eDr0m6R7fI4",
+    "title": "AI Engineering Without Borders — swyx",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "real problem"
+    ],
+    "amnesia_keywords_found": [
+      "context window",
+      "repeated"
+    ],
+    "transcript_snippet": "out the nine tracks in AI engineers. It's always about the network, the community, the network that we're building.\n\nThat's probably be single most important part of this conference, and that's the part that we cannot sell. I cannot put on the website, hey, we have good community, because no one will believe us. You have to come and see for yoursel",
+    "transcript_length": 11714
+  },
+  {
+    "youtube_id": "eJOjdjO45Sc",
+    "title": "How Deep Research Works - Mukund Sridhar & Aarush Selvan, Google DeepMind",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "pend its time and compute during this time effectively. So what are those challenges there? And it has to do this while interacting with a very noisy environment that is the web. And as you do this and read through information, very quickly you can start seeing your context grow and how do you effectively manage context. So if you think about a job",
+    "transcript_length": 14545
+  },
+  {
+    "youtube_id": "EnT4Wej5M5k",
+    "title": "The Benchmarks Game: Why It's Rigged and How You Can (Really) Win - Darius Emrani",
+    "echo_score": 0.23,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "deploy",
+      "version",
+      "chasing"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "mposed of three components, a model you're testing, a set of questions we call the test set, and a metric, how we keep the score. But here's what's important to understand. A benchmark is actually composed of many individual eVal's bundled together. And the key insight is that benchmarks standardize the test set and metrics across these models. And",
+    "transcript_length": 9914
+  },
+  {
+    "youtube_id": "EUHx5ooJHuQ",
+    "title": "How Coding Agents change Software Development Forever - Hailong Zhang",
+    "echo_score": 0.278,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "infrastructure"
+    ],
+    "amnesia_keywords_found": [
+      "from scratch"
+    ],
+    "transcript_snippet": "fic tasks. For example, here in unit test, we build the context for each of the languages and frameworks. And we also gather all the information from environment. For example, the GitHub issues code reviews, commits, requests, readme code itself, and all these information need to be gathered together and to be filtered and to be selected to fit int",
+    "transcript_length": 6784
+  },
+  {
+    "youtube_id": "EyZiAp0pelw",
+    "title": "Letting AI Interface with your App with MCP — Kent C Dodds",
+    "echo_score": 0.367,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "config",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "o it doesn't need to have any special integration with anything. There's a standard interface for this. And then the service provider creates the MCP servers and those servers interface with tools, resources, prompts, sampling, like lots of really cool features on that end of the spectrum.\n\nAnd this is what makes it so great is that the service pro",
+    "transcript_length": 18337
+  },
+  {
+    "youtube_id": "fOtTHWeU6B8",
+    "title": "How Zapier Builds AI Products and Features with the Help of Braintrust: Ankur Goyal & Olmo Maldonado",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "mentioned earlier"
+    ],
+    "transcript_snippet": "over seven years. I apologize for all the bugs that I've introduced that may have affected you, and if you happen to have any bugs that you want to report, I'd be happy to take that in and start working on them. You name it, I've been part of the team, so feel free to come by and talk to me about it. I'm a lucky husband and father, and I've been pl",
+    "transcript_length": 13393
+  },
+  {
+    "youtube_id": "F_RyElT_gJk",
+    "title": "The emerging skillset of wielding coding agents — Beyang Liu, Sourcegraph / Amp",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "config",
+      "docker",
+      "wrong thing",
+      "connection",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window",
+      "from scratch"
+    ],
+    "transcript_snippet": "en to the AMP code base and what I want to do is implement like a simple change to this application so the change that I'm going to make is AMP has a server component. And the server exists as a way to provide the L inference point it also provides like team functionality we have a way to share like what different teams are doing what different use",
+    "transcript_length": 34299
+  },
+  {
+    "youtube_id": "g03m-WFEu1U",
+    "title": "How to Improve your Vibe Coding — Ian Butler",
+    "echo_score": 0.133,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "connection"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "tually find the specific bugs. Here's the hard truth. Three out of six agents on our benchmark had a 10% or less true positive rate out of 900 plus reports. One agent actually gave us 70 issues for a single task and all of them were false and no developers are going to go through all of those. You're not going to sit there and try to figure out wha",
+    "transcript_length": 7491
+  },
+  {
+    "youtube_id": "Ghc-qalQFLw",
+    "title": "My AI Thinks I'm Eating My Feelings (and Other Nutritional Insights) - Rami Alhamad",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "ilding an AI though I think that's what we're ultimately all here for. So one of the biggest lessons we learned during the beta is that it's really important to rely on user feedback. I know we're all obsessed with e-vows right now. We're certainly looking at summer. We experimented with summer the last few months but fundamentally nothing beats re",
+    "transcript_length": 11614
+  },
+  {
+    "youtube_id": "gL9kfxt6uo0",
+    "title": "Accelerate your AI journey with Azure AI model catalog: Sharmila Chokalingam",
+    "echo_score": 0.323,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "deploy",
+      "pip",
+      "connection",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "t says you're a helpful assistant that helps users find how much they have to pay. And we also make sure that we tell it that you also care about the environment and you also have to help users understand possible things they should be careful of when using these items.\n\nSo this is just to add more context to the response and see how the model can",
+    "transcript_length": 22971
+  },
+  {
+    "youtube_id": "gmTHs5T_YAE",
+    "title": "Optimizing inference for voice models in production - Philip Kiely, Baseten",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "cache",
+      "infrastructure",
+      "package",
+      "pip",
+      "connection"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "tartups and enterprises. I'm based in here in SF. I actually just moved here. It's really awesome. My favorite part about being in SF is much better sports teams than I had in Chicago.\n\nOne of my favorite voice models is OBS TTS, which we're going to be talking about a whole bunch today. Quick agenda. We're going to talk about TTS model architectur",
+    "transcript_length": 14636
+  },
+  {
+    "youtube_id": "gWLVu9OGvBg",
+    "title": "Understanding AI Stakes to Break Production Code: Philip Rathle",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "pip",
+      "database",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "n, it comes back to stakes and understanding what those are up front for different applications. So we've heard a lot today about iteration and how important that is. So definitely iterate, don't overthink things initially, but also think and plan ahead.\n\nAnd that can guide things like what tools you use. Also, the locus of reasoning is something I",
+    "transcript_length": 21569
+  },
+  {
+    "youtube_id": "h5ItAJuB3Fc",
+    "title": "Perceptual Evaluations: Evals for Aesthetics — Diego Rodriguez, Krea.ai",
+    "echo_score": 0.143,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "infrastructure"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "'s a, we all know about Clark. Clark Shannon, that is the father of information theory.\n\nAnd according to many, his master, this is one of the most important master's thesis in the world, where he lay foundations for digital circuits and then eventually communication and all. And to a degree, we can say that even LLMs nowadays, right, if we fast fo",
+    "transcript_length": 12374
+  },
+  {
+    "youtube_id": "H6MrR5NbTZA",
+    "title": "Don’t get one-shotted: Use AI to test, review, merge, and deploy code — Tomas Reimers, Graphite",
+    "echo_score": 0.319,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "deploy",
+      "infrastructure",
+      "pip"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "code working, they get the feature the way they want it, and then they go ahead and they move to the outer loop where it's tested, reviewed, merged, deployed.\n\nWe're seeing the inner loop change right now more than we've ever seen it. More developers are using AI than ever. I think right here we have some statistics from the GitHub Developer Surve",
+    "transcript_length": 5997
+  },
+  {
+    "youtube_id": "himhGiWJXjo",
+    "title": "Realtime Data Connectivity for AI: Tanmai Gopal",
+    "echo_score": 0.326,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "pip",
+      "database"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "ted to the internet which I am, all right, I want to zoom this up, all right, so I'm a blockbuster because obviously services business are the most important businesses now and like movie streaming businesses are going to go nowhere in the AI world that is to come.\n\nAnd so in my blockbuster database and transactions and all of this stuff that I hav",
+    "transcript_length": 6127
+  },
+  {
+    "youtube_id": "Hp4MzVTXcKw",
+    "title": "The Model Isn’t Wrong—You’re Just Bad at Prompting",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "t should be hopefully pretty helpful that you can go and take in Starmas and around with.\n\nAnd so, we'll talk about why prompt engineering is still important. Why chain of thought prompting has been so revolutionary, especially when it comes to test time compute. Push up prompting, using LLMs to help you write prompts via meta prompting. How prompt",
+    "transcript_length": 9880
+  },
+  {
+    "youtube_id": "huQPkrwVWwc",
+    "title": "Design like Karpathy is watching — Zeke Sikelianos, Replicate",
+    "echo_score": 0.47,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "deploy",
+      "docker",
+      "api key",
+      "version",
+      "package",
+      "path",
+      "chasing"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "is basically a way of taking an open API schema and stuffing it into a format where a language model knows what to do with it.\n\nSo we now have an MCP server for replicate, which you can install very easily. You basically open up cloud code, for example, cloud desktop, not the web app. Go into your developer settings, add this tiny little line of JS",
+    "transcript_length": 16121
+  },
+  {
+    "youtube_id": "hxFpUcvWPcU",
+    "title": "How to build Enterprise Aware Agents - Chau Tran, Glean",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "l from a human and then it sort of enters this iterative loop where it plan what to do and then execute the action and then read the results from the environment and sort of iterate until it gets all the results one and then respond to the user. So what are the trade off between workflows and agents? Work flows are sort of like the Toyota AI system",
+    "transcript_length": 14672
+  },
+  {
+    "youtube_id": "I8fs4omN1no",
+    "title": "Hard Won Lessons from Building Effective AI Coding Agents – Nik Pash, Cline",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "docker",
+      "dependency",
+      "version",
+      "package",
+      "pip",
+      "path",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "from scratch"
+    ],
+    "transcript_snippet": "rks that determine what frontier models learn to do next. And models didn't magically get better at tool use. They got better because people built RL environments that forced them to practice certain actions. Handling failure modes, retrying, and for example, agents improve only when the model learns inside the right environment. Every jump in reas",
+    "transcript_length": 12474
+  },
+  {
+    "youtube_id": "IbJ40EwaNlM",
+    "title": "Navigating Challenges and Technical Debt in LLMs Deployment: Ahmed Menshawy",
+    "echo_score": 0.924,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "deploy",
+      "infrastructure",
+      "pip"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "yone needs for building a successful genie application so basically you need to have access to a variety of foundation models and you need to have an environment to customize contextual lm's and you need to have an easy-to-use tool to build and deploy applications so basically all the you know the widely used tools that we have seen before genie i",
+    "transcript_length": 14246
+  },
+  {
+    "youtube_id": "iheWKg2Tkrk",
+    "title": "Ship Production Software in Minutes, Not Months — Eno Reyes, Factory",
+    "echo_score": 0.939,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "api key",
+      "infrastructure",
+      "path",
+      "not the code"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "f what it's like to delegate a task to an agentic system. You can watch the droid, as we call them, ingest the task and start grounding itself in the environment. It uses tools to search through the code base, determine the Git branch, check out what the machine has available to it. It looks through recent changes to the code base. It looks at memo",
+    "transcript_length": 14906
+  },
+  {
+    "youtube_id": "IoiHI7p12Ao",
+    "title": "No More Slop – swyx",
+    "echo_score": 0.348,
+    "classification": "TRUE_ECHO",
+    "phantom_keywords_found": [],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "",
+    "transcript_length": 8967
+  },
+  {
+    "youtube_id": "Iw_3cRf3lnM",
+    "title": "Self Coding Agents — Colin Flaherty, Augment Code",
+    "echo_score": 0.318,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "cache",
+      "version",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "ideas we have this kind of master level agent that's doing all the planning and it acts access to certain tools that it can use to interact with its environment whether that's the third party integrations I talked about like Google or it's editing a file in the user's repository. And then it wants to confirm that this Google search tool is working",
+    "transcript_length": 16577
+  },
+  {
+    "youtube_id": "JbyictbPFV0",
+    "title": "We accidentally made an AI platform: Jamie Turner",
+    "echo_score": 0.853,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "cache",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "dated, re-rendered, refreshed.\n\nAnd so, in this case, our app would have high Olivia, and all caps. The problem is this paradigm breaks down when the server gets involved. The server doesn't play the game this way. You still have to pull the server, you have to invalidate caches, you have to event your own push mechanisms. So, Convex fixes that. So",
+    "transcript_length": 5229
+  },
+  {
+    "youtube_id": "joHR2pmxDQE",
+    "title": "OpenAI for VP's of AI + Advice for Building Agents",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "s help figure out where does a technology meet that broader business strategy, first and foremost. That top-down strategy to get guidance is really important to start with. Then once you start with that top-down guidance, you then move to use cases. Let's identify one or two media use cases that are high-impact to start with and scope those out to",
+    "transcript_length": 16350
+  },
+  {
+    "youtube_id": "JV-wY5pxXLo",
+    "title": "From Vibe Coding To Vibe Engineering – Kitze, Sizzy",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "version",
+      "package",
+      "pip",
+      "connection"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "It's still there. It's still painful. And uh yeah, we cannot agree on a way to increase a counter. This is a demo from Ryan Florence.\n\nThis is remix version two, the version three, the remix or the version 4. Whatever they're doing, it's a counter. How complex is it to increase a counter? It's incredible. And don't shoot the messenger here, but th",
+    "transcript_length": 31420
+  },
+  {
+    "youtube_id": "jvKf6zXrNO4",
+    "title": "Prompt Engineering is Dead — Nir Gazit, Traceloop",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "deploy",
+      "pip",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "again and again"
+    ],
+    "transcript_snippet": "to ask questions about our documentation and gives you answers. Super simple, super straightforward, the easiest rug you can think about. And when I deployed it the first time, it worked kind of okay. And I tried to make it work better and you can see some examples here. I tried to on, I needed to have him only answer things that related to trace",
+    "transcript_length": 14118
+  },
+  {
+    "youtube_id": "JVuNPL5QO8Q",
+    "title": "Windsurf everywhere, doing everything, all at once - Kevin Hou, Windsurf",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "api key",
+      "infrastructure",
+      "database",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [
+      "repeated"
+    ],
+    "transcript_snippet": "We call them waves. And in case you missed it, we are now 10 waves in. And some of the key waves we've been really excited about, web search, MCP support, auto-generated memories, oh, I was supposed to do that, auto-generated memories, deploys, and parallel agents, to name just a few. And as the waves keep growing, as do the number of people that",
+    "transcript_length": 15064
+  },
+  {
+    "youtube_id": "k8cnVCMYmNc",
+    "title": "OpenAI + @Temporalio : Building Durable, Production Ready Agents - Cornelia Davis, Temporal",
+    "echo_score": 0.296,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "docker",
+      "cache",
+      "version",
+      "database",
+      "timeout",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "running in on Kubernetes with autoscalers. So a lot of that or you know that like it orchestration stuff probably would come through your operational environment.\n\nUm you are that's actually a really good point is that we host the server but we do not host the workloads for you. So you're hosting the work workloads yourself. Most people love that b",
+    "transcript_length": 70803
+  },
+  {
+    "youtube_id": "Kcka7rzcxLk",
+    "title": "Books reimagined: AI to create new experiences for things you know — Lukasz Gandecki, TheBrain.pro",
+    "echo_score": 0.352,
+    "classification": "TRUE_ECHO",
+    "phantom_keywords_found": [],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "",
+    "transcript_length": 8117
+  },
+  {
+    "youtube_id": "KnndhPSVF3E",
+    "title": "Storyteller: Building Multi-modal Apps with TS & ModelFusion - Lars Grammel, PhD",
+    "echo_score": 0.525,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "rees are dying, and we don't know what to do. How does this work? Let's dive into the details of the Storyteller application. Storyteller is a client server application. The client is written using React, and the server has a custom fastify implementation. The main challenges were responsiveness, meaning getting results to the user as quickly as po",
+    "transcript_length": 5973
+  },
+  {
+    "youtube_id": "kQmXtrmQ5Zg",
+    "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "docker",
+      "infrastructure",
+      "version",
+      "package",
+      "npm",
+      "pip",
+      "permissions",
+      "database",
+      "connection",
+      "path",
+      "chasing",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window",
+      "again and again",
+      "fresh start",
+      "from scratch"
+    ],
+    "transcript_snippet": "that allows them to translate requests from the back end to the front end and vice versa. And this allows the front end to get access to things like servers and databases and services. LSP came later and that standardizes how IDEs interact with language specific tools. LSP is a big part of our inspiration and it's called language server protocol a",
+    "transcript_length": 82833
+  },
+  {
+    "youtube_id": "kwnCvA9l-TY",
+    "title": "AI Frontiers in Trust and Safety  Combatting Multifaceted Harm on Tinder at Scale: Vibhor Kumar",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "pip",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "from scratch"
+    ],
+    "transcript_snippet": "complex interaction between generative AI and trust and safety, some of the problems which most people think about, but also some of the tremendous opportunities, which will fundamentally change the space. Next we'll dive specifically into how to actually use LLMs for detecting trust and safety violations in text, covering the end end stack from tr",
+    "transcript_length": 14684
+  },
+  {
+    "youtube_id": "L0kBWyziFlc",
+    "title": "Disrupting the $15 Trillion Construction Industry with Autonomous Agents: Dr. Sarah Buchner",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "pip",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "ght now, I'm showing you an example from the actual construction site. That's door number 2,100 and 3.2 needs power-actuated hardware.\n\nYes, a very important question on a construction site. The way this works for us, you throw this question against the system via text message or via web app. Within a few seconds we give you the enterprise search r",
+    "transcript_length": 5439
+  },
+  {
+    "youtube_id": "l614N5W60ls",
+    "title": "Foundry Local: Cutting-Edge AI experiences on device with ONNX Runtime/Olive — Emma Ning, Microsoft",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "deploy",
+      "cache",
+      "dependency",
+      "version",
+      "package",
+      "npm",
+      "connection"
+    ],
+    "amnesia_keywords_found": [
+      "forgot",
+      "previous",
+      "from scratch"
+    ],
+    "transcript_snippet": "eed local AI? So here are four key reasons based on our conversations and observations with our customers. So first of all, how does cloud AI work in environments with low-led work bandwidth or even offline access? Many of you have experienced the bad internet during this conference, right?\n\nAnd our common sentence we have heard from many speakers",
+    "transcript_length": 14512
+  },
+  {
+    "youtube_id": "L6_NiGIEXZQ",
+    "title": "Production software keeps breaking and it will only get worse — Anish Agarwal, Traversal.ai",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "config",
+      "deploy",
+      "infrastructure",
+      "database",
+      "root cause"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window"
+    ],
+    "transcript_snippet": "that it's now reality. So, thank you. But this is not just happening for digital ocean, we're working across a very heterogeneous group of enterprise environments. So, you'll see here, the thing that I want you to focus on here is that we're talking to basically every observability tool out there, and we're talking to them on a massive scale. We're",
+    "transcript_length": 21059
+  },
+  {
+    "youtube_id": "Lcqat4iP_lE",
+    "title": "The State of MCP observability: Observable.tools — Alex Volkov and Benjamin Eckel, W&B and Dylibso",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "database",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [
+      "went back"
+    ],
+    "transcript_snippet": "ore their customers do. And that's why they invest a ton of money in observability platforms.\n\nAnd so if you're going to ship MCP to these production environments, you must seamlessly integrate these observability platforms. So because we care deeply about developer experience at W&B Weave, I'm happy to announce here on stage that Weave supports MC",
+    "transcript_length": 17142
+  },
+  {
+    "youtube_id": "LLuKshphGOE",
+    "title": "Context Engineering: Connecting the Dots with Graphs — Stephen Chin, Neo4j",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "config",
+      "version",
+      "pip",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window"
+    ],
+    "transcript_snippet": "mechanism which you can use to do memory retrieval as well so we can do search in memory use graph memory retrieval tools we have an open source MCP server which does a lot of this for graph retrievals and now you can query the graph not only for knowledge graphs but also vectors as we did in the last example we can also use graph data science alg",
+    "transcript_length": 24930
+  },
+  {
+    "youtube_id": "lp0pswT_FEI",
+    "title": "Just do it. (let your tools think for themselves) - Robert Chandler",
+    "echo_score": 0.402,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "api key",
+      "real problem"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "ns of requests. Authentication's a pain, it's got a little bit easier to get these hosted MCPs, but still a lot of the time you need to have your own API keys, need to be modifying, creating bots and things.\n\nI'm sure that will go away over the next few months, but right now it's a bit of a pain. And yeah, just in general, the agent struggle when t",
+    "transcript_length": 6966
+  },
+  {
+    "youtube_id": "Lqq_LcBaJCc",
+    "title": "How agents will unlock the $500B promise of AI - Donald Hruska, Retool",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "infrastructure"
+    ],
+    "amnesia_keywords_found": [
+      "from scratch"
+    ],
+    "transcript_snippet": "ccess to. You have to be cognizant of cost over runs. It can be really easy to accidentally burn up a bunch of tokens. Overall, evals are really an important safeguard here and making your non-deterministic agent as deterministic as you can. So, how do you solve that problem?\n\nI would kind of group the options into approximately four buckets. The f",
+    "transcript_length": 15003
+  },
+  {
+    "youtube_id": "LU9KgcZDRfY",
+    "title": "Small Bets, Big Impact Building GenBI at a Fortune 100 – Asaf Bord, Northwestern Mutual",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "package",
+      "pip",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "again and again",
+      "from scratch"
+    ],
+    "transcript_snippet": "e doing. And part of what we did, it's kind of listed out here. But obviously, you know, we did all the regular stuff, right?\n\nWe worked in a sandbox environment. We made sure that we're not using actual client data. We made sure to put in all the security risks aside. But one of the first approaches that we said we're going to take is we're not ju",
+    "transcript_length": 21055
+  },
+  {
+    "youtube_id": "m0dxZ-NDKHo",
+    "title": "Multi Agent AI and Network Knowledge Graphs for Change — Ola Mabadeje, Cisco",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "pip",
+      "firewall",
+      "database"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "we ask customers a lot of questions, and we come up with prototypes, we do A-testing, B-testing, and then we kind of deliver an MVP into a production environment, and once we get product market feeds, that product graduates into Cisco's businesses.\n\nSo this customer had this issue to say, when we do change management, we have a lot of challenges wi",
+    "transcript_length": 19851
+  },
+  {
+    "youtube_id": "m6MF1OR_9kM",
+    "title": "Z.ai GLM 4.6: What We Learned From 100 Million Open Source Downloads — Yuxuan Zhang, Z.ai",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "deploy",
+      "version"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "h request, and in the middle, the data buffer act that the share name assistance, the one side connect training and the other side different to agent environments, where regular reinforced military plots, we keep training and interest on the same GPU pool, using with a similar mode, and the dynamic sampling, instant update, and the maximum throughp",
+    "transcript_length": 14172
+  },
+  {
+    "youtube_id": "M6Vbaig1TsM",
+    "title": "Why We Don’t Need More Data Centers - Dr. Jasper Zhang, Hyperbolic",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "version"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "ot of energy. So, currently, we're spending 4% of the total electricity consumption in the US for just GPUs and data centers. And also, it's not very environmental sustainable. If you can look at the number, that's crazy CO2 emissions annually. And even say, if we're going to deliver all the data centers on time, there's still a data center supply",
+    "transcript_length": 10751
+  },
+  {
+    "youtube_id": "mdEh4lBO_R0",
+    "title": "Welcome to AIE CODE - Jed Borovik, Google DeepMind",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port"
+    ],
+    "amnesia_keywords_found": [
+      "again and again"
+    ],
+    "transcript_snippet": "any of you are familiar with Richard Hamming's famous, you and your research talk. In that talk he describes asking his colleagues, what's the most important problem in your field? And then right after that he asks, so why aren't you working on that?\n\nI spend a lot of time hiring and this idea comes up again and again. If you're working in technolo",
+    "transcript_length": 3323
+  },
+  {
+    "youtube_id": "MDxEXKkxf2Q",
+    "title": "Supabase Vector: The Postgres Vector database: Paul Copplestone",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "database"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "nges coming out of your database, your Postgres database. You can also use it to build live like cursor movements, things like this. And then, most importantly, for this talk, we have a vector offering. This is for storing embeddings. This is powered by PGVector, and that's the topic of this talk. I want to sort of make the case for PGVector. So, f",
+    "transcript_length": 13252
+  },
+  {
+    "youtube_id": "MLhAA9yguwM",
+    "title": "The 3 Pillars of Autonomy – Michele Catasta, Replit",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "version",
+      "database",
+      "chasing"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window"
+    ],
+    "transcript_snippet": "s a painted door out there.\n\nSo, how do we solve this problem? Fundamentally, we need an agent must gather all the feedback that they need from their environment, right? It's easier said than done. Um again nontechnical users not only cannot make technical decisions but also they cannot provide the technical feedback that you know an agent is requi",
+    "transcript_length": 25100
+  },
+  {
+    "youtube_id": "MWTJIAwAAnk",
+    "title": "Trust, but Verify: Knowledge Agents for Finance Workflows - Mike Conover",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version",
+      "pip",
+      "connection",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window",
+      "wiped"
+    ],
+    "transcript_snippet": "ligence and you've got 80, 800 vendor contracts. And you need to spot early termination clauses. You need to understand thematically how is my entire portfolio negotiating their vendor contracts. It's frankly not a human level intelligence task. The reality as we've stepped into this space is that these professionals just get put in a meet grinder.",
+    "transcript_length": 19608
+  },
+  {
+    "youtube_id": "n6wHJDqlS1I",
+    "title": "How to Build Trustworthy AI — Allie Howe",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "pip",
+      "database"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "'re how you're taking care of supply chain risk, AI is only going to magnify that and make that worse. And we're also seeing an increasing regulatory environment for compliance expect compliance perspective.\n\nWe're seeing ISO 42001 crop up, which is the first international standard around AI regulation or compliance frameworks. And then the EU AI A",
+    "transcript_length": 24821
+  },
+  {
+    "youtube_id": "nxuTVd7v7dg",
+    "title": "Full Workshop: Realtime Voice AI — Mark Backman, Daily",
+    "echo_score": 0.352,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "api key",
+      "version",
+      "package",
+      "pip",
+      "firewall",
+      "database",
+      "connection",
+      "timeout",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "forgot",
+      "previous",
+      "context window",
+      "from scratch",
+      "reset"
+    ],
+    "transcript_snippet": "is, so you don't need to sign up for a daily account. You do need to sign up for a Gemini account. I don't have a key, I can just give out. So in the environment.example, you'll see there's already a daily key, which you can use. Do people know how to sign up for a Gemini? I have it in the read me.\n\nIt's through AI Studio. Is that a good spot to do",
+    "transcript_length": 55524
+  },
+  {
+    "youtube_id": "nZEaxaKmTG0",
+    "title": "Copilots Everywhere: Thomas Dohmke and Eugene Yan",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "config",
+      "infrastructure",
+      "version"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "is the first challenge you have.\n\nFiguring out what's the current behavior and what's the new behavior. So you're having a co-pilot native developer environment that helps you along that journey that you're naturally also doing in your IDE. And that really is the key here. It's not about building an autonomous agent. I'm sure you've heard a lot ab",
+    "transcript_length": 18593
+  },
+  {
+    "youtube_id": "PAy_GHUAICw",
+    "title": "Climbing the Ladder of Abstraction: Amelia Wattenberger",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "connection"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "one of the things I'm most interested in is what are the best ways to combine our new AI superpowers with the interfaces that we use today, or more importantly, the interfaces that we want to use tomorrow. So often when people talk about building interfaces with AI, they refer to these two distinct goals, whether it's automation or augmentation. In",
+    "transcript_length": 15478
+  },
+  {
+    "youtube_id": "PHBGhUKAM-w",
+    "title": "Building Protected MCP Servers — Den Delimarsky and Julia Kasper, MCP Steering Committee & Microsoft",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "permissions",
+      "connection",
+      "certificate",
+      "proxy",
+      "real problem"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "from scratch"
+    ],
+    "transcript_snippet": "Welcome, folks, to the Building Protected MCP Server's session. I'm Dendell Amarski. I'm a Product Engineer and Microsoft and a member of the MCP Steering Committee. And I'm Julia. I work in Azure API Management at Microsoft. And the both of us a",
+    "transcript_length": 19739
+  },
+  {
+    "youtube_id": "pijYURicI1Y",
+    "title": "Building efficient hybrid context query for LLM grounding: Simrat Hanspal",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "config",
+      "api key",
+      "pip",
+      "permissions",
+      "database"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "gotten a fairly decent sense of what Hasura console is like, we can move to the streamlined app that I have created. As you can see, there are a few configurations on the left hand side panel. So you have Hasura's endpoint and admin secret. This is required to connect with Hasura securely and then I also have OpenAI's API key. This is required for",
+    "transcript_length": 8545
+  },
+  {
+    "youtube_id": "pj_hKFhnJCw",
+    "title": "How to evaluate a model for your use case: Emmanuel Turlay",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "pip"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "t of your development workflow to guarantee performance and safety. You can compare evaluation to running a test suite in your continuous integration pipeline. In traditional supervised machine learning, there is a whole host of well-defined metrics to clearly grade a model's performance.\n\nFor example, for regressions, we have the root mean squared",
+    "transcript_length": 6535
+  },
+  {
+    "youtube_id": "pRM_P6UfdIc",
+    "title": "Low Level Technicals of LLMs: Daniel Han",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "cache",
+      "dependency",
+      "version",
+      "package",
+      "pip",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "forgot",
+      "previous",
+      "we discussed",
+      "reverted",
+      "context window",
+      "from scratch"
+    ],
+    "transcript_snippet": "like okay yes it's a bit less well known. I'm actually a bit confused why people don't know SVD it's actually the algorithm that's one of the most important algorithms and all of like maps and computer science.\n\nIt literally underpins like many applications and it is extremely important. Maybe we talk about that but yes I'm a huge component of lik",
+    "transcript_length": 151369
+  },
+  {
+    "youtube_id": "pzmbleiOfCM",
+    "title": "Voice Agents: the good, the bad, and the ugly",
+    "echo_score": 0.379,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "config",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "lems, plus, you're trying to deal with things like transcription, which is not as straightforward as you might think. You're dealing with a streaming environment instead of the sort of bashed back and forth kind of interaction that you get with text, and this all makes it really, really hard to do development.\n\nSo let's go into a case study with an",
+    "transcript_length": 20244
+  },
+  {
+    "youtube_id": "q8zoXAbmJdI",
+    "title": "Rethinking Team Building: how a 30-person Startup serves 50 Million Users — Grant Lee, Gamma",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "infrastructure",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "ess. The second notion is just introducing the notion of player coach and some of you may have heard of this before this metaphor analogy comes from sports and American football you have a sport that there's so much action going on all the time.\n\nThe game on the field is moving incredibly fast and what you can do is rather than just having the head",
+    "transcript_length": 20031
+  },
+  {
+    "youtube_id": "R3hTescenDw",
+    "title": "Which Jobs Can Be Replaced Today:  Fryderyk Wiatrowski and Peter Albert",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "pip"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "tions, we can distinguish two modes of human work. One is reactive and the other one is proactive. A great example of a reactive job is a customer support. What happens in customer support is that when you get an email, for example asking for a refund, you do a very well defined task. So what you do is you go to your logging system or whatever, you",
+    "transcript_length": 18473
+  },
+  {
+    "youtube_id": "R7xlYs5p0yA",
+    "title": "Git push get an AI API: Ryan Fox-Tyler",
+    "echo_score": 0.427,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "api key",
+      "version",
+      "package",
+      "permissions",
+      "database",
+      "connection",
+      "real issue"
+    ],
+    "amnesia_keywords_found": [
+      "repeated",
+      "from scratch"
+    ],
+    "transcript_snippet": "ed out how to avoid. At this stage you need to open a TypeScript file but you can do a few different things.\n\nYou can restart the TypeScript language server and the red will go away. This is a VS code issue that I've got an open issue on with that team but it doesn't install correctly. Sure the question was if you are on just ship AI should you dep",
+    "transcript_length": 44783
+  },
+  {
+    "youtube_id": "RhfqQKe22ZA",
+    "title": "Why Agent Hype can fall short of reality – Joel Becker, METR",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "deploy",
+      "version",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "utions. Hcast which is a collection of um softwarebased tasks seemingly requiring autonomy you know interacting with tools um uh interacting with the environments thinking thinking through the problem not not just this kind of Q&A style um style data set um the SWAR suite which are these atomic problems these are problems that you know maybe GBT2 c",
+    "transcript_length": 22491
+  },
+  {
+    "youtube_id": "ro5HkZvzfiQ",
+    "title": "The LLM Triangle: Engineering Principles for Robust AI Applications - Almog Baku:",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "infrastructure",
+      "package"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "so it won't, I don't know, get lost or get unwrapped, right?\n\nBecause if a package gets unwrapped, that's cause them a lot of money like customer support, the price of goods, the name, etc. So instead of that, they just hire a lot of interns and tell them exactly what to do. First, you need to check all the items out there and you need to mark the",
+    "transcript_length": 18735
+  },
+  {
+    "youtube_id": "rT2Del5pwg4",
+    "title": "Developer Experience in the Age of AI Coding Agents – Max Kanat-Alexander, Capital One",
+    "echo_score": 0.332,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "package",
+      "pip",
+      "real problem"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "ere is things that are inputs to the agents. Things around the agents that help them be more effective. And one of the biggest one is the development environment. What are the tools that you use to build your code? What package manager do you use? What linters do you run? Those sorts of things. You want to use the industry standard tools in the sam",
+    "transcript_length": 18202
+  },
+  {
+    "youtube_id": "RVN9HWKmkNU",
+    "title": "Will Agent evaluation via MCP Stabilize Agent Networks? - Ari Heljakka",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "version",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "ble when you try to solve increasingly complex problems.\n\nAnd the reasons relate to both for our inability to observe them perfectly, and the dynamic environment, difficulties of testing them comprehensively beforehand, etc. And also, it is often not the year whether agents are making progress consistently to work to go, in the cases where they jus",
+    "transcript_length": 10787
+  },
+  {
+    "youtube_id": "sl3icG-IjHo",
+    "title": "How to Build Planning Agents without losing control - Yogendra Miraje, Factset",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "version",
+      "pip",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window",
+      "repeated"
+    ],
+    "transcript_snippet": "rict compliance and the septic critical context, you should probably should not go with agentic workflow. And in case of low latency and cost content environment also, you should probably try to avoid agentic workflow. So wrapping up some learnings. Start with simple blueprint, work way up building a complex rack system for the blueprints. Use blue",
+    "transcript_length": 12168
+  },
+  {
+    "youtube_id": "sXXl3YMU7ZI",
+    "title": "Building Reliable Support Agents Using the Effect Typescript Library - Michael Fester",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "dependency",
+      "version",
+      "database",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "t frontend that powers everything from dashboards to the agent's ID, knowledge management insights, analytics, and SDKs. Then we have an internal RPC server that handles app logic, built-on effect RPC, and a modified version of 10 stack query on the frontend.\n\nOur public API server uses effect HTTP. With an open API docs or a generated from annotat",
+    "transcript_length": 7175
+  },
+  {
+    "youtube_id": "sYgE4ppDFOQ",
+    "title": "Code World Model: Building World Models for Computation – Jacob Kahn, FAIR Meta",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "pip"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "It takes an action in the world. We get some feedback. Maybe we fail. We think again. And we iteratively continue this process with feedback from the environment. Maybe in the sense of code, that environment is just an execution in a in a code setting, right?\n\nBut with a world model, maybe we can actually simulate. We can imagine that action. we ca",
+    "transcript_length": 15708
+  },
+  {
+    "youtube_id": "SZStlIhyTCY",
+    "title": "Moving away from Agile: What's Next – Martin Harrysson & Natasha Maniar, McKinsey & Company",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "path",
+      "proxy"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "reset"
+    ],
+    "transcript_snippet": "in a in a pretty manual way in in many companies, right? And then we also have this this theme which was recently highlighted in in even a research report from from Carnegie Melon uh about how all the new code that is being generated is also amplifying uh the generation of tech debt in some in some cases and actually generating complexity.\n\nAnd so",
+    "transcript_length": 19766
+  },
+  {
+    "youtube_id": "T5IMo5ntyhA",
+    "title": "Stop Using RAG as Memory — Daniel Chalef, Zep",
+    "echo_score": 0.218,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "database",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "h to generating facts. If you're using a framework that has memory capabilities, agent framework, it's generating facts and throwing it into a vector database. And unfortunately, the facts dumped into the vector database or redis mean that when you're recalling that memory, it's difficult to differentiate what should be returned. We're going to ret",
+    "transcript_length": 4958
+  },
+  {
+    "youtube_id": "tbDDYKRFjhk",
+    "title": "Does AI Actually Boost Developer Productivity? (100k Devs Study) - Yegor Denisov-Blanch, Stanford",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "forgot",
+      "context window",
+      "from scratch"
+    ],
+    "transcript_snippet": "ith thousands of engineers. Part of the team is also Professor Kaczynski, who is at Stanford, and his research focuses on human behavior in a digital environment. And basically, he was the Cambridge Analytica whistle-glower back in the day if you recall that. So today we're going to be talking about three things. We're going to start off with the l",
+    "transcript_length": 16210
+  },
+  {
+    "youtube_id": "Th5e4h-oVmc",
+    "title": "Real AI Agents Need Planning, Not Just Prompting - Yuval Belfer",
+    "echo_score": 0.355,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "version",
+      "path"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "ve some sort of a trade-off between speed and cost. For instance, you can use branch prediction for faster systems. Let's take a look of a simplified version of AI21 master, which is a system that uses both a planner and smart execution engine.\n\nSo you can see here the very simple case of instruction falling. Really, we have a prompt which is essen",
+    "transcript_length": 7022
+  },
+  {
+    "youtube_id": "tHJSZ1-ZqcA",
+    "title": "The Agent Awakens: Collaborative Development with Copilot - Christopher Harrison, GitHub",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "version",
+      "package",
+      "firewall",
+      "connection"
+    ],
+    "amnesia_keywords_found": [
+      "from scratch"
+    ],
+    "transcript_snippet": "we need to do.\n\nHi. Yep. No. So, yep. Perfect. So go ahead and hit enter. And so go ahead and scroll down. And you see the step zero here, something environment. Let's go ahead and just hit that. And then now we're going to follow the instructions from here. So you'll notice that you're going to want to open up the that URL in a new tab. And then",
+    "transcript_length": 49273
+  },
+  {
+    "youtube_id": "tQTB4MU_z8w",
+    "title": "Accelerating Mixture of Experts Training With Rail Optimized InfiniBand Networking in Crusoe Cloud",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "infrastructure",
+      "version",
+      "firewall",
+      "path",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "rking. That's the network, sometimes we call it front end network that is used to deliver the customer traffic from the internet or from the customer environment, wherever the customer might have the data sources, to deliver that towards the VM, so that's your kind of main connectivity path to the outside world. Now, we do offer a number of the add",
+    "transcript_length": 14444
+  },
+  {
+    "youtube_id": "UcW_s4BmuD0",
+    "title": "The Demo I Wish I'd Had: OpenAI's Agents SDK... serverless! - Brook Riggio",
+    "echo_score": 0.563,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "api key",
+      "infrastructure",
+      "npm",
+      "database",
+      "connection",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "What is full stack AI engineering even look like today in the serverless environment? Let's talk about it. My name is Brooke Regio. I'm a technology partner with thrive.com and excited to share with you some things I've learned about running production AI engineering workl",
+    "transcript_length": 15430
+  },
+  {
+    "youtube_id": "uiq95JYpBGY",
+    "title": "Productionizing GenAI Models – Lessons from the world's best AI teams: Lukas Biewald",
+    "echo_score": 0.382,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version",
+      "chasing"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "But GNI is in production right now in a lot of applications that she used today. But I think the challenge everybody has and people keep saying it important to say, AI is so easy to demo and so hard to productionize.\n\nYou see this with a lot of AI apps getting released. There's something about AI that makes CEO stupid. It makes them stop listening",
+    "transcript_length": 23963
+  },
+  {
+    "youtube_id": "uLrOI65XbDw",
+    "title": "Everything you need to know about Fine-tuning and Merging LLMs: Maxime Labonne",
+    "echo_score": 0.423,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "version"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window",
+      "repeated",
+      "from scratch"
+    ],
+    "transcript_snippet": "tion framework that you created to evaluate the model.\n\nSo that was the technical answer but you also have a non-technical answer to that, here's a report from A16Z, and the question is why do enterprises care about open source, you can see that the two main items are actually control and customizability, and customizability is mostly about fine tu",
+    "transcript_length": 15733
+  },
+  {
+    "youtube_id": "utxVvGJ4bcg",
+    "title": "Supercharging developer workflow with Amazon Q Developer - Vikash Agrawal",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "deploy",
+      "version",
+      "root cause"
+    ],
+    "amnesia_keywords_found": [
+      "forgot"
+    ],
+    "transcript_snippet": "I go into my cloud watch. Let's first look at the lambda where I deployed through SAM. And I'm looking at the logs. And I quickly see there's some import error happening in the lambda itself. Now, I can start investigating the application directly in the console itself using Amazon Q developer. The Amazon Q developer AI operations automatically st",
+    "transcript_length": 13329
+  },
+  {
+    "youtube_id": "v3u8xc0zLec",
+    "title": "Proactive Agents – Kath Korevec, Google Labs",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "config",
+      "deploy",
+      "version",
+      "database",
+      "ssl"
+    ],
+    "amnesia_keywords_found": [
+      "forgot"
+    ],
+    "transcript_snippet": "ans collaborating together across the full life cycle of your project. So right now Jules is focused on this code awareness piece. It understands the environment, the frameworks and the project structures and we're moving towards more of that system awareness.\n\nSo things that we're introducing in Jules now, we've added something called memory which",
+    "transcript_length": 16436
+  },
+  {
+    "youtube_id": "wAQK7O3WGEE",
+    "title": "Agents reported thousands of bugs, how many were real? - Ian Butler and Nick Gregory",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "deploy",
+      "dependency"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "mentioned earlier"
+    ],
+    "transcript_snippet": "l of beating some of the biggest companies and labs in the world? So basic implementations are trivial.\n\nGive it a shell tool, store replace, thank report bug, you know a finished tool, put it in a loop and press play. So you do have an agent here, it's running, it's looking at code files and you might even find some bugs. We actually found five or",
+    "transcript_length": 18939
+  },
+  {
+    "youtube_id": "WJjInLeaJjo",
+    "title": "Building Agents at Cloud Scale — Antje Barth, AWS",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "permissions",
+      "ssl",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "ut AmazonBetrock? CLI is integrated with MCP. So what it does, it actually figures out there's a tool. Our AWS documentation team has released an MCP server. It's connecting to it. You see the tool is happening. And it's asking for permissions. I give it the permissions, and then it comes back with a response that is grounded in the official AWS do",
+    "transcript_length": 15763
+  },
+  {
+    "youtube_id": "wNH3q9pqn0U",
+    "title": "Real-time Experiments with an AI Co-Scientist - Stefania Druga, fmr. Google Deepmind",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "deploy",
+      "version",
+      "pip"
+    ],
+    "amnesia_keywords_found": [
+      "forgot",
+      "previous"
+    ],
+    "transcript_snippet": "to analyze the data and kind of give me an answer in real time. So it's telling me like okay the ambient conditions indicate like stable dark, quiet environments because it has like you know as it can measure all these different sensors, no buttons, but it sees that the temperature is 26 degrees and then I can actually give it more context.\n\nI can",
+    "transcript_length": 15777
+  },
+  {
+    "youtube_id": "wXVvfFMTyzY",
+    "title": "A2A & MCP Workshop: Automating Business Processes with LLMs — Damien Murphy, Bench",
+    "echo_score": 0.341,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "cache",
+      "api key",
+      "version",
+      "package",
+      "pip",
+      "database",
+      "connection"
+    ],
+    "amnesia_keywords_found": [
+      "deleted",
+      "previous",
+      "context window"
+    ],
+    "transcript_snippet": "is pretty good. But similar on the financial applications as well as some department of different software, some kind of applications.\n\nHighly secure environment, very solid, both combination of asymmetric and symmetric. You're probably going to want to run the LLM yourself, and you're more than likely not going to want to interact with anybody out",
+    "transcript_length": 65050
+  },
+  {
+    "youtube_id": "WXy8Yy9xGss",
+    "title": "CI in the Era of AI: From Unit Tests to Stochastic Evals — Nathan Sobo, Zed",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "cache",
+      "infrastructure",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "deleted",
+      "from scratch"
+    ],
+    "transcript_snippet": "f thousands of tests at this point, and here's an example of the extreme to which we take empirical software development. We literally are starting a server, creating two clients, and we have a simulated scheduler that gets passed in here, and we run 50 different iterations of this with every random interleaving of anything that could possibly be c",
+    "transcript_length": 13368
+  },
+  {
+    "youtube_id": "W_5tzQY-hVs",
+    "title": "Mastering Engineering Flow with Windsurf - Eashan Sinha, Windsurf",
+    "echo_score": 0.298,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "agent to really perform that multi-step, iterative set of tasks, where it's not just limited to that single response nature. It can actually call MCP servers.\n\nIt can leverage workflows, something we recently introduced, where now we are bringing together, bridging that gap between the unpredictability of an agent and more of that deterministic nat",
+    "transcript_length": 14506
+  },
+  {
+    "youtube_id": "XNneh6-eyPg",
+    "title": "Practical GraphRAG: Making LLMs smarter with Knowledge Graphs — Michael, Jesus, and Stephen, Neo4j",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "config",
+      "package",
+      "pip",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "the system. So we need answer, lifeline, graph rag. And what graph rag is is we're bringing the, we're bringing the knowledge and the context and the environment to what LMs are good at. So you can think of this kind of like the human brain. Our left brain is, our right brain is more creative.\n\nIt does more like building things. It does more extrap",
+    "transcript_length": 19181
+  },
+  {
+    "youtube_id": "xzJdSi2Tsqw",
+    "title": "Why your product needs an AI product manager, and why it should be you — James Lowe, i.AI",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "version",
+      "package",
+      "pip",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "went back"
+    ],
+    "transcript_snippet": "is talk, I'm going to build on this post and I'm going to make the case for the AI product manager.\n\nI'm going to argue that AI expertise is really important for this role. I'm going to deliver three hard-won lessons from the Incubator for AI. So I hope that whether you're a product manager, whether you're an AI engineer or whether you're a founder",
+    "transcript_length": 17488
+  },
+  {
+    "youtube_id": "xzXdLRUyjUg",
+    "title": "Lets Build An Agent from Scratch",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "config",
+      "api key",
+      "version",
+      "database",
+      "underlying"
+    ],
+    "amnesia_keywords_found": [
+      "context window"
+    ],
+    "transcript_snippet": "onents, recognize it an AI agent is a language model capable of tool use and maintaining conversational context, define tools, tools or functions for environmental interaction, like database queries, web search.\n\nOkay, that's tools, that's memory, a loop, input processing tool decision, execution, response formulation, prompt engineering, direct AP",
+    "transcript_length": 14896
+  },
+  {
+    "youtube_id": "Y2qc0UhDSnc",
+    "title": "Hacking the Inference Pareto Frontier - Kyle Kranen, NVIDIA",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "config",
+      "deploy",
+      "cache"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "mentioned earlier"
+    ],
+    "transcript_snippet": "ity you need? And how can you minimize cost for that? Now, this really actually depends on the application you're talking about. So one of the most important things you're doing when you're thinking about breaking the Pareto-Frontier is you're thinking about your application. So for example, if we're talking about personal cancer cures, which is a",
+    "transcript_length": 19332
+  },
+  {
+    "youtube_id": "y6L5RkEqQ8g",
+    "title": "ChatGPT is poorly designed. So I fixed it",
+    "echo_score": 0.346,
+    "classification": "AMBIGUOUS",
+    "phantom_keywords_found": [
+      "environment"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "if we want to ask something that requires more detail? This is something we explore at Warp Terminal, which is a developer tool to write code in any environment. I have a project pulled up here, and I can ask it for simple things like undo my last commit. This hands off to a coding agent and decides to help me out by running commands in my termina",
+    "transcript_length": 5165
+  },
+  {
+    "youtube_id": "ypyvj_56sBU",
+    "title": "Top Ten Challenges to Reach AGI — Stephen Chin, Andreas Kollegger",
+    "echo_score": 1.0,
+    "classification": "TRUE_ECHO",
+    "phantom_keywords_found": [],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "",
+    "transcript_length": 3077
+  },
+  {
+    "youtube_id": "YYcNm2RexnY",
+    "title": "Lessons from building GenAI based applications — Juan Peredo",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "config",
+      "deploy",
+      "infrastructure",
+      "version",
+      "database",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "g, and which one you need to use, will have a big impact on your application. So at the end of the day, right? Small is beautiful, and better for the environment, and better for your wallet. So let's go back to our example, right? Now, what happens if we replace OpenAI01 with LAMA 3.370B, just from a price perspective, right? You may need to use Op",
+    "transcript_length": 24474
+  },
+  {
+    "youtube_id": "zfvEMNmVlNY",
+    "title": "The Unbearable Lightness of Agent Optimization — Alberto Romero, Jointly",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "port",
+      "pip"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "context window",
+      "same mistake"
+    ],
+    "transcript_snippet": "cremental updates. AC uses incremental delta updates, and I grow and refine mechanism to prevent context collapse and maintain relevance. Now, most importantly, it can improve without labeled data by learning directly from execution feedback. Now, so AC has been quite successful and has achieved substantial gains across some of the most popular H.M",
+    "transcript_length": 12827
+  },
+  {
+    "youtube_id": "zK9lYrLbjSg",
+    "title": "AI Engineering with the Google Gemini 2.5 Model Family - Philipp Schmid, Google DeepMind",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "cache",
+      "api key",
+      "version",
+      "database"
+    ],
+    "amnesia_keywords_found": [
+      "deleted",
+      "previous"
+    ],
+    "transcript_snippet": "So the good part about the workshop is that we have Google colapse. So there's not a lot of downloading happening. And it will all run in the colapse environment if you have a Google account. And the other thing is what we need to do is in the AI Studio to generate an AI key. So the GitHub repository is now loaded. In the GitHub repository, we have",
+    "transcript_length": 73615
+  },
+  {
+    "youtube_id": "zM9RYqCcioM",
+    "title": "Finetuning: 500m AI agents in production with 2 engineers — Mustafa Ali & Kyle Corbitt",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "deploy",
+      "infrastructure",
+      "version",
+      "pip",
+      "connection"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "we help you build, train and deploy open source models for actual usage. We also let you use in production your signals you get from users, from the environment, to improve your model continuously over time. And that's some of the things we'll be talking about what we did with Method. Nice. So one of the early challenges that we faced with Method",
+    "transcript_length": 20171
+  },
+  {
+    "youtube_id": "Zniw5c9_jx8",
+    "title": "Mentoring the Machine — Eric Hou, Augment Code",
+    "echo_score": 0.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "server",
+      "port",
+      "deploy",
+      "infrastructure",
+      "version",
+      "path"
+    ],
+    "amnesia_keywords_found": [
+      "previous",
+      "reverted",
+      "repeated"
+    ],
+    "transcript_snippet": "y, they lack years of experience working with systems.\n\nIn your systems. So they're able to implement an isolation but they kind of need a structured environment to work in to perform best. These three pieces make up what we call the context or knowledge gap. Now in learning and speed is kind of where they differ really drastically. A junior engine",
+    "transcript_length": 17849
+  },
+  {
+    "youtube_id": "Zqu0VaJw3vo",
+    "title": "How to Hire AI Engineers when EVERYONE is cheating with AI — Beth Glenfield, DevDay",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port"
+    ],
+    "amnesia_keywords_found": [
+      "mentioned earlier"
+    ],
+    "transcript_snippet": "recognition, you can demonstrate to a candidate at the beginning of a process what your engineering culture is and see how they would perform in your environment. So, at DevDay, we are completely reimagining the technical hiring process in the AI era.\n\nHere are some examples of what we're seeing today, like I mentioned earlier, and then we'll get i",
+    "transcript_length": 5545
+  },
+  {
+    "youtube_id": "_-oIuRH4oGA",
+    "title": "How agents broke app-level infrastructure - Evan Boyle",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "server",
+      "port",
+      "config",
+      "deploy",
+      "cache",
+      "infrastructure",
+      "version",
+      "database",
+      "connection"
+    ],
+    "amnesia_keywords_found": [
+      "previous"
+    ],
+    "transcript_snippet": "eveloper.\n\nI'm a full stack engineer. And frankly, I don't want to use anything that was designed by a Java engineer. No offense. I'd much rather use serverless. What about existing serverless providers? They aren't really well suited for these kinds of long running workflows. Most of them time out after five minutes. And some of them even limit ou",
+    "transcript_length": 13693
+  },
+  {
+    "youtube_id": "_IzZWeuTx7I",
+    "title": "RL Environments at Scale – Will Brown, Prime Intellect",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "config",
+      "deploy",
+      "infrastructure",
+      "version",
+      "package",
+      "red herring"
+    ],
+    "amnesia_keywords_found": [
+      "from scratch"
+    ],
+    "transcript_snippet": "Today, we're talking about RL environments and how to scale them. But the title is a little bit of a red herring. We'll talk a bit about the engineering pieces and running these with thousands of parallel or allows and sandboxes a",
+    "transcript_length": 20466
+  },
+  {
+    "youtube_id": "_pBfv1rbLBU",
+    "title": "Privacy First Enterprise AI: Building AI Agents that Never Leave Your Security Boundary",
+    "echo_score": 1.0,
+    "classification": "COINCIDENTAL_MATCH",
+    "phantom_keywords_found": [
+      "environment",
+      "port",
+      "deploy",
+      "infrastructure",
+      "permissions"
+    ],
+    "amnesia_keywords_found": [],
+    "transcript_snippet": "y what's needed, and being monitored and audited just like human employees. The good news, enterprises already have everything needed. Secure compute environments, identity management, data governance, compliance frameworks and audit capabilities. These systems have been refined and hardened over decades, and most companies, most enterprises, have",
+    "transcript_length": 6770
+  }
+]

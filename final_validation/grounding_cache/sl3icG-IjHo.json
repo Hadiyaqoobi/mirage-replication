@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "And in case of enterprises, often it means that it does not have knowledge of enterprise-specific workflows.",
+    "quote_start_position": 246
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript mentions context amnesia as a general issue with AI applications in enterprises, but there is no direct evidence of the speaker experiencing or describing an instance where they forgot previously established context.",
+  "youtube_id": "sl3icG-IjHo",
+  "title": "How to Build Planning Agents without losing control - Yogendra Miraje, Factset",
+  "elapsed_s": 10.3
+}

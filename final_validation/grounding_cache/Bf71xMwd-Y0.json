@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "You go for a ride, you don't know how to ride a bike, and you fall over and you hurt yourself. Like to AI models, there's an incredible amount of new functionality that you can bolt into your own applications, but there are also unintended consequences by using this probabilistic system that can behave in ways that are unexpected.",
+    "quote_start_position": 123
+  },
+  "context_amnesia": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "The speaker explicitly mentions the 'phantom bug' of unintended consequences in AI models, but does not discuss context amnesia. The transcript does not provide direct evidence for context amnesia.",
+  "youtube_id": "Bf71xMwd-Y0",
+  "title": "Buy Now, Maybe Pay Later: Dealing with Prompt-Tax While Staying at the Frontier - Andrew Thomspson",
+  "elapsed_s": 13.7
+}

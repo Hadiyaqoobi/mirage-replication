@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "So when we set this one above, I think that just says hello, that's going to pass that into, basically push that into the pipeline, which then it will make it to Gemini to initialize the conversation.",
+    "quote_start_position": 1145
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript contains evidence of context amnesia in a first-person account from the speaker. However, there is no direct evidence of a phantom environment bug.",
+  "youtube_id": "nxuTVd7v7dg",
+  "title": "Full Workshop: Realtime Voice AI — Mark Backman, Daily",
+  "elapsed_s": 11.5
+}

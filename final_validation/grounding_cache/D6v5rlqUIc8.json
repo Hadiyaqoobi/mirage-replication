@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "So, the environment is like determines the kind of actions that the model can perform. So, if you are in a game, if an agent is in the game, it can only perform the action that the game allows.",
+    "quote_start_position": 123
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug, but there are some hints about how the environment affects an agent's actions. On the other hand, the speaker mentions that the environment determines the kind of actions a model can perform, which is related to Context Amnesia.",
+  "youtube_id": "D6v5rlqUIc8",
+  "title": "Keynote: Why people think \"agent\" is a buzzword but it isn't",
+  "elapsed_s": 13.8
+}

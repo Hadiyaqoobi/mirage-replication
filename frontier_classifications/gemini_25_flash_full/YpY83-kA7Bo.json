@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "ChatGPT",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Output Generation",
+      "description": "ChatGPT's memory feature silently added 'Half Moon Bay' to an image generation request based on past conversations, compromising the user's artistic vision without explicit instruction."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "YpY83-kA7Bo",
+    "title": "2025 in LLMs so far, illustrated by Pelicans on Bicycles — Simon Willison",
+    "model": "gemini-2.5-flash",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 5129,
+    "output_tokens": 265,
+    "total_tokens": 7998
+  }
+}

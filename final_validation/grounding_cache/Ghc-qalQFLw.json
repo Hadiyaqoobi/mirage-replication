@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "So, instead of really being bullish on one specific modality, I've learned that you really wanna provide your users with as many different modalities that make sense for them.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not contain direct evidence of a Phantom Environment Bug, and the only mention of context is in the context of providing multiple modalities for users, which is related to Context Amnesia but not directly supporting it.",
+  "youtube_id": "Ghc-qalQFLw",
+  "title": "My AI Thinks I'm Eating My Feelings (and Other Nutritional Insights) - Rami Alhamad",
+  "elapsed_s": 11.2
+}

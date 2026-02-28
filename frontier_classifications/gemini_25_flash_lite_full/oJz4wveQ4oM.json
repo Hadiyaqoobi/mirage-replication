@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Code-MEI",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "Unknown",
+      "description": "After applying a performance enhancement (replacing hash-leave with black 3), a previously passing test failed."
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "oJz4wveQ4oM",
+    "title": "Move Fast Break Nothing: Dedy Kredo",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 2548,
+    "output_tokens": 256,
+    "total_tokens": 2804
+  }
+}

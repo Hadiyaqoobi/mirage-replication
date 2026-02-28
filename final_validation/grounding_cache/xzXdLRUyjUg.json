@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "It looks like we failed there due to validation constraint on the location parameter. It doesn't take just any string, it takes a specific set of strings.",
+    "quote_start_position": 1234
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "first_person",
+    "transcript_quote": "So I feel like this is pretty decent. Where I've started to see some real interest in this LLM or this agent that I built is doing some things like, I am planning a date with my life this Saturday and near, yeah, please help me find some activities and dinner.",
+    "quote_start_position": 5678
+  },
+  "co_occurrence_verified": true,
+  "confidence": "high",
+  "reasoning": "Both phantom bug and context amnesia are evident in the transcript. The speaker describes a specific failure due to a validation constraint, which is indicative of a phantom bug. Additionally, the speaker's agent appears to have forgotten previously established context when planning a date, indicating context amnesia.",
+  "youtube_id": "xzXdLRUyjUg",
+  "title": "Lets Build An Agent from Scratch",
+  "elapsed_s": 14.2
+}

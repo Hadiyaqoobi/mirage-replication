@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The agent failed to run due to insufficient memory configuration, and the speaker indicated this was something they were still working on.",
+      "developer_frustration_quote": "It's like, nope, that's something we're working on too."
+    }
+  },
+  "_source": {
+    "youtube_id": "yASxPZ-tZe0",
+    "title": "Conquering Agent Chaos — Rick Blalock, Agentuity",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4225,
+    "output_tokens": 272,
+    "total_tokens": 4497
+  }
+}

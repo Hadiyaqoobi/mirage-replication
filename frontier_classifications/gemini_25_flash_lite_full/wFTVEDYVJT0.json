@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Nova Act",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "The agent encountered a CAPTCHA page and became stuck in a loop, repeatedly attempting to interact with it without success.",
+      "turns_wasted": 5
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI agent got stuck in a CAPTCHA loop and was unable to proceed, requiring manual intervention to stop the process.",
+      "developer_frustration_quote": "So it's, it got stuck doing that. It looked like it's stuck in a loop now. So it sees the capture again. So I just kept the clip button to skip the capture window. The capture is still open. So it's probably going to be stuck here. And as I closed it, so you can see there are limitations, it's not going to pass captures and whatnot. But that was a good query to share that it, oh, did it feel it? It's still open. So it's going to be stuck here. So I'm not going to close it out."
+    }
+  },
+  "_source": {
+    "youtube_id": "wFTVEDYVJT0",
+    "title": "Building Agents with Amazon Nova Act and MCP - Du'An Lightfoot, Amazon (Full Workshop)",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 17457,
+    "output_tokens": 411,
+    "total_tokens": 17868
+  }
+}

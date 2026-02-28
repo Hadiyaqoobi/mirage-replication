@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Jules",
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer found the process of prompting the AI, waiting, and repeating tedious, and wanted the AI to handle the debugging and research of fixing bugs so they could focus on creative aspects.",
+      "developer_frustration_quote": "And I found that process very very tedious. And what I wanted was actually Jules to do the research. I wanted it to handle the the ugly parts where it was researching how to fix a bug. Uh doing the debugging itself."
+    }
+  },
+  "_source": {
+    "youtube_id": "v3u8xc0zLec",
+    "title": "Proactive Agents – Kath Korevec, Google Labs",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4246,
+    "output_tokens": 315,
+    "total_tokens": 4561
+  }
+}

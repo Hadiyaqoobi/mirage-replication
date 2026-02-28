@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The human stopped trusting the AI because it didn't provide useful information for decision-making.",
+      "developer_frustration_quote": "It's super valuable to have domain experts sit at that point, doing both of these. Because then you can understand things like this."
+    }
+  },
+  "_source": {
+    "youtube_id": "MRM7oA3JsFs",
+    "title": "Make your LLM app a Domain Expert: How to Build an Expert System — Christopher Lovejoy, Anterior",
+    "model": "llama3.1:8b",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

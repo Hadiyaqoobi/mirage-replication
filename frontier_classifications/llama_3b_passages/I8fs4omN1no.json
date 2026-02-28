@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": "Gemini",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": true,
+      "root_cause": "The AI tried to fix code when the real issue was the environment (e.g., server reboot needed, bad DB state, occupied port)."
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The developer stopped trusting the AI and wrote the code manually due to frustration with its limitations.",
+      "developer_frustration_quote": "I feel like this entire conversation is a little played out. So I'm not really even going to cover this in depth because the tweaks here are trivial and the gains are marginal."
+    }
+  },
+  "_source": {
+    "youtube_id": "I8fs4omN1no",
+    "title": "Hard Won Lessons from Building Effective AI Coding Agents – Nik Pash, Cline",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

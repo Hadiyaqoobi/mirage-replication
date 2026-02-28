@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": null,
+    "primary_language_or_framework": "Python"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "The AI was taking too long to respond during a task delegation, leading to a poor user experience.",
+      "developer_frustration_quote": "This is obviously a bad experience. Right? Like, you don't want to be waiting here. You essentially want to keep doing other stuff."
+    }
+  },
+  "_source": {
+    "youtube_id": "KUEmEb71vzQ",
+    "title": "Function Calling is All You Need — Full Workshop, with Ilan Bigio of OpenAI",
+    "model": "gemini-2.5-flash-lite",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 18282,
+    "output_tokens": 280,
+    "total_tokens": 18562
+  }
+}

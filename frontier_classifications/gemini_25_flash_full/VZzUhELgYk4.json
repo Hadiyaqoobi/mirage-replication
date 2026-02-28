@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Bits AI (internal agents)",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": true,
+      "trigger_error_signature": "Agent making decisions about tools, leading to repeated, unproductive calls.",
+      "turns_wasted": 100
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "VZzUhELgYk4",
+    "title": "The Devops Engineer Who Never Sleeps — Diamond Bishop, Datadog",
+    "model": "gemini-2.5-flash",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 4345,
+    "output_tokens": 249,
+    "total_tokens": 6618
+  }
+}

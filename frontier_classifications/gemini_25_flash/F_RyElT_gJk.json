@@ -1,0 +1,43 @@
+{
+  "video_metadata": {
+    "agent_used": "Claude Sonnet 4",
+    "primary_language_or_framework": null
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": false,
+      "architectural_layer_broken": null,
+      "description": null
+    },
+    "context_amnesia": {
+      "occurred": true,
+      "what_was_forgotten": "The AI's quality of understanding and response degrades as the context window fills, specifically noted around 120-130k tokens for Sonnet 4, indicating a loss of effective context."
+    },
+    "human_bail_out": {
+      "occurred": false,
+      "exact_reason_for_takeover": null,
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "F_RyElT_gJk",
+    "title": "The emerging skillset of wielding coding agents — Beyang Liu, Sourcegraph / Amp",
+    "model": "gemini-2.5-flash",
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "_usage": {
+    "input_tokens": 914,
+    "output_tokens": 276,
+    "total_tokens": 2330
+  }
+}

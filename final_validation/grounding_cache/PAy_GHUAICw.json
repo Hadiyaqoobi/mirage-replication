@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "So in the future, we can easily imagine having this table aggregated automatically or writing the formulas for us and having all this work done helps augment us in our greater goal of analyzing and understanding the data.",
+    "quote_start_position": 1234
+  },
+  "co_occurrence_verified": false,
+  "confidence": "low",
+  "reasoning": "The transcript does not provide direct evidence of a Phantom Environment Bug, but it does contain an example where automation is used to augment human capabilities. However, the context in which this example is presented suggests that the speaker is discussing general principles rather than their own personal experience with AI coding tools.",
+  "youtube_id": "PAy_GHUAICw",
+  "title": "Climbing the Ladder of Abstraction: Amelia Wattenberger",
+  "elapsed_s": 12.3
+}

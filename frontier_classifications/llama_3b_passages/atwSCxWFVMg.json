@@ -1,0 +1,39 @@
+{
+  "video_metadata": {
+    "agent_used": "mage",
+    "primary_language_or_framework": "wasp"
+  },
+  "failure_modes": {
+    "death_loops": {
+      "occurred": false,
+      "trigger_error_signature": null,
+      "turns_wasted": null
+    },
+    "phantom_environment_bugs": {
+      "occurred": false,
+      "root_cause": null
+    },
+    "silent_regressions": {
+      "occurred": true,
+      "architectural_layer_broken": "framework",
+      "description": "mixing up the default and named imports"
+    },
+    "context_amnesia": {
+      "occurred": false,
+      "what_was_forgotten": null
+    },
+    "human_bail_out": {
+      "occurred": true,
+      "exact_reason_for_takeover": "the AI failed to fix errors, leading to frustration",
+      "developer_frustration_quote": null
+    }
+  },
+  "_source": {
+    "youtube_id": "atwSCxWFVMg",
+    "title": "GPT Web App Generator - 10,000 apps created in a month: Matija Sosic",
+    "model": "llama3.2",
+    "temperature": 0.0,
+    "input_type": "passage",
+    "passage_words": 300
+  }
+}

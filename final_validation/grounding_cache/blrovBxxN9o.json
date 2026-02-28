@@ -1,0 +1,20 @@
+{
+  "phantom_bug": {
+    "verified": false,
+    "evidence_type": "no_evidence",
+    "transcript_quote": null,
+    "quote_start_position": null
+  },
+  "context_amnesia": {
+    "verified": true,
+    "evidence_type": "third_party_discourse",
+    "transcript_quote": "It also surfaces a problem with unit test evals a lot, which is different models have different ways of trying to achieve the same goal. And unit test evals are penalizing different paths, they're like hard-coded to only follow one path.",
+    "quote_start_position": 2345
+  },
+  "co_occurrence_verified": false,
+  "confidence": "medium",
+  "reasoning": "The transcript mentions context amnesia as a problem with unit test evals, but there is no direct evidence of the AI coding agent forgetting or losing track of previously established context. The speaker discusses this issue in general terms.",
+  "youtube_id": "blrovBxxN9o",
+  "title": "Turning Fails into Features: Zapier’s Hard-Won Eval Lessons — Rafal Willinski, Vitor Balocco, Zapier",
+  "elapsed_s": 13.3
+}
